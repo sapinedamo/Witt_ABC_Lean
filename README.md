@@ -73,7 +73,9 @@ lake env leanchecker -v WittABC.Project11
 lake env leanchecker -v WittABC.Campana
 ```
 
-These commands check the Lean sources and print the local theorem signatures and axiom dependencies. To check the combined proofs, extract the companion `Witt_ABC_Lean-0.3.1-proofs.zip` **alongside the source ZIP into the same parent directory**. Both archives have the same top-level directory, `Witt_ABC_Lean/`. For a Git checkout, copy the extracted `tmp/` directory into the checkout root. Use Python 3.11 or later, the `zstandard` package, and the path to the Nanoda executable shipped with Lean 4.36.0.
+These commands check the Lean sources and print the local theorem signatures and axiom dependencies. For complete replay from GitHub, extract the v0.3.1 source ZIP, the new Campana certificates and the shared proof inputs into the same parent directory. All three archives use the same top-level `Witt_ABC_Lean/` directory. [Campana proof ZIP](https://github.com/sapinedamo/Witt_ABC_Lean/releases/download/v0.3.1/Witt_ABC_Lean-0.3.1-campana-proofs.zip) · [Shared proof inputs](https://github.com/sapinedamo/Witt_ABC_Lean/releases/download/v0.3.0/Witt_ABC_Lean-0.3.0-proofs.zip)
+
+Use Python 3.11 or later, the `zstandard` package, and the path to the Nanoda executable shipped with Lean 4.36.0.
 
 ```sh
 python -m pip install zstandard
