@@ -1,0 +1,109 @@
+Combined SHA-256 b638b1ae937324b2a08796ccd4d658f503e5615c39e04a83709c1711d363c4cd
+def WittABC.tower (a._@._internal._hyg.0 : Nat) (a._@._internal._hyg.0 : Real) : Real :=
+  Nat.brecOn a._@._internal._hyg.0 WittABC.tower._f a._@._internal._hyg.0
+
+def WittABC.Campana.Full (x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50
+    x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24 :
+    Nat) :
+  Sort 0 :=
+  And (LT.lt (OfNat.ofNat 0) x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24)
+    (forall (p : Nat),
+    Nat.Prime p → Dvd.dvd p
+        x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24 →
+    Dvd.dvd
+      (HPow.hPow p
+        x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50)
+      x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24)
+
+def WittABC.Campana.PrimitiveSum (x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47
+    x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50
+    x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24 :
+    Nat) :
+  Sort 0 :=
+  And
+    (Nat.Coprime x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47
+      x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50)
+    (And
+      (Nat.Coprime
+        x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47
+        x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24)
+      (And
+        (Nat.Coprime
+          x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50
+          x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24)
+        (Or
+          (Eq
+            (HAdd.hAdd
+              x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47
+              x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50)
+            x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24)
+          (Or
+            (Eq
+              (HAdd.hAdd
+                x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47
+                x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24)
+              x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50)
+            (Eq
+              (HAdd.hAdd
+                x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50
+                x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24)
+              x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47)))))
+
+def WittABC.Campana.Hyperbolic (x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47
+    x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50
+    x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24 :
+    Nat) :
+  Sort 0 :=
+  And
+    (LE.le (OfNat.ofNat 2)
+      x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47)
+    (And
+      (LE.le x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47
+        x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50)
+      (And
+        (LE.le x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50
+          x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24)
+        (LT.lt
+          (HAdd.hAdd
+            (HAdd.hAdd
+              (HDiv.hDiv (OfNat.ofNat 1)
+                (Nat.cast
+                  x._@.Init.Data.Nat.Basic.3525184520._hygCtx.20.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.47))
+              (HDiv.hDiv (OfNat.ofNat 1)
+                (Nat.cast
+                  x._@.Init.Data.Nat.Basic.3525184520._hygCtx.21.Init.Data.Nat.Basic.3525184520._hygCtx._hyg.50)))
+            (HDiv.hDiv (OfNat.ofNat 1)
+              (Nat.cast x._@.Init.Prelude.3715277255._hygCtx.13.Init.Prelude.3715277255._hygCtx._hyg.24)))
+          (OfNat.ofNat 1))))
+
+theorem WittABCIndependent.campana245 :
+  forall {a b c : Nat},
+  WittABC.Campana.PrimitiveSum a b c → WittABC.Campana.Full (OfNat.ofNat 2) a → WittABC.Campana.Full
+      (OfNat.ofNat 4) b →
+  WittABC.Campana.Full (OfNat.ofNat 5) c → LT.lt (Nat.cast (Max.max (Max.max a b) c))
+    (WittABC.tower (OfNat.ofNat 3) (OfScientific.ofScientific 53754 Bool.true 3)) :=
+  _
+
+theorem WittABCIndependent.campana237 :
+  forall {a b c : Nat},
+  WittABC.Campana.PrimitiveSum a b c → WittABC.Campana.Full (OfNat.ofNat 2) a → WittABC.Campana.Full
+      (OfNat.ofNat 3) b →
+  WittABC.Campana.Full (OfNat.ofNat 7) c → LT.lt (Nat.cast (Max.max (Max.max a b) c))
+    (WittABC.tower (OfNat.ofNat 3) (OfScientific.ofScientific 54065 Bool.true 3)) :=
+  _
+
+theorem WittABCIndependent.hyperbolic :
+  forall {x y z u v w : Nat},
+  WittABC.Campana.Hyperbolic u v w → WittABC.Campana.PrimitiveSum x y z → WittABC.Campana.Full u x →
+  WittABC.Campana.Full v y → WittABC.Campana.Full w z → LT.lt (Nat.cast (Max.max (Max.max x y) z))
+    (WittABC.tower (OfNat.ofNat 3) (OfScientific.ofScientific 54065 Bool.true 3)) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 136247 declarations with no errors

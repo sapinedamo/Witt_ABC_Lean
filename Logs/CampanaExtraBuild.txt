@@ -1,0 +1,1489 @@
+ℹ [2244/2268] Replayed WittABC.Foundations.Towers
+info: WittABC/Foundations/Towers.lean:66:0: 'WittABC.tower_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Foundations/Towers.lean:67:0: 'WittABC.Triple.deficit42' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Foundations/Towers.lean:68:0: 'WittABC.Triple.integer42' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2259/2307] Replayed WittABC.Foundations.Logs
+info: WittABC/Foundations/Logs.lean:43:0: 'WittABC.Analysis.twoBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Foundations/Logs.lean:50:0: 'WittABC.Analysis.prefactorBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Foundations/Logs.lean:57:0: 'WittABC.Analysis.weightHBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Foundations/Logs.lean:64:0: 'WittABC.Analysis.scaleHBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Foundations/Logs.lean:71:0: 'WittABC.Analysis.weightGBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2260/2307] Replayed WittABC.ABC.Effective
+info: WittABC/ABC/Effective.lean:136:0: 'WittABC.Transport.lengthBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Effective.lean:137:0: 'WittABC.Transport.h16_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Effective.lean:138:0: 'WittABC.Transport.g16_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Effective.lean:139:0: 'WittABC.Transport.winner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Effective.lean:140:0: 'WittABC.Transport.realEnclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Effective.lean:141:0: 'WittABC.Transport.towerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Effective.lean:142:0: 'WittABC.Transport.abc1561' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2261/2307] Replayed WittABC.ABC.Compare
+info: WittABC/ABC/Compare.lean:48:0: 'WittABC.Transport.allRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Compare.lean:49:0: 'WittABC.Transport.sameDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2262/2307] Replayed WittABC.ABC.Sharp
+info: WittABC/ABC/Sharp.lean:38:0: 'WittABC.Transport.sharpTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Sharp.lean:39:0: 'WittABC.Transport.integerCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Sharp.lean:40:0: 'WittABC.Transport.abcSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2619/2638] Replayed WittABC.Campana.IntegerBounds
+info: WittABC/Campana/IntegerBounds.lean:46:0: 'WittABC.Campana.check334' does not depend on any axioms
+info: WittABC/Campana/IntegerBounds.lean:47:0: 'WittABC.Campana.check245' does not depend on any axioms
+info: WittABC/Campana/IntegerBounds.lean:48:0: 'WittABC.Campana.check237' does not depend on any axioms
+info: WittABC/Campana/IntegerBounds.lean:49:0: 'WittABC.Campana.upper' depends on axioms: [propext, Quot.sound]
+ℹ [2620/2638] Replayed WittABC.ExplicitConstants.Height
+info: WittABC/ExplicitConstants/Height.lean:108:0: 'WittABC.Height.finiteTable' does not depend on any axioms
+info: WittABC/ExplicitConstants/Height.lean:109:0: 'WittABC.Height.baselines' does not depend on any axioms
+info: WittABC/ExplicitConstants/Height.lean:110:0: 'WittABC.Height.bits_spec' depends on axioms: [propext]
+info: WittABC/ExplicitConstants/Height.lean:111:0: 'WittABC.Height.mesh42' does not depend on any axioms
+info: WittABC/ExplicitConstants/Height.lean:112:0: 'WittABC.Height.finiteH16' does not depend on any axioms
+ℹ [2621/2638] Replayed WittABC.Project11.Cost
+info: WittABC/Project11/Cost.lean:128:0: 'WittABC.Project11.cost_bound' depends on axioms: [propext, Quot.sound]
+info: WittABC/Project11/Cost.lean:129:0: 'WittABC.Project11.campanaCost' depends on axioms: [propext, Quot.sound]
+ℹ [2622/2638] Replayed WittABC.ABC.Third
+info: WittABC/ABC/Third.lean:81:0: 'WittABC.fromIntegerCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Third.lean:82:0: 'WittABC.Height.finite525495' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Third.lean:83:0: 'WittABC.Campana.cap334' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Third.lean:84:0: 'WittABC.Campana.cap245' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Third.lean:85:0: 'WittABC.Campana.cap237' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2623/2638] Replayed WittABC.ExcessMultiplicities.Integer
+info: WittABC/ExcessMultiplicities/Integer.lean:74:0: 'WittABC.Excess.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Integer.lean:75:0: 'WittABC.Excess.integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2624/2638] Replayed WittABC.ExcessMultiplicities.Factorization
+info: WittABC/ExcessMultiplicities/Factorization.lean:120:0: 'WittABC.Excess.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Factorization.lean:121:0: 'WittABC.Excess.disjointFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Factorization.lean:122:0: 'WittABC.Excess.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Factorization.lean:123:0: 'WittABC.Excess.logFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Factorization.lean:124:0: 'WittABC.Excess.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Factorization.lean:125:0: 'WittABC.Excess.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2630/2677] Replayed WittABC.Project11.Application
+info: WittABC/Project11/Application.lean:75:0: 'WittABC.Project11.System.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/Application.lean:76:0: 'WittABC.Project11.smallCoeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2631/2677] Replayed WittABC.Campana.Hyperbolic
+info: WittABC/Campana/Hyperbolic.lean:80:0: 'WittABC.Campana.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Hyperbolic.lean:81:0: 'WittABC.Campana.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Hyperbolic.lean:82:0: 'WittABC.Campana.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2632/2677] Replayed WittABC.Campana.Coordinates334
+info: WittABC/Campana/Coordinates334.lean:99:0: 'WittABC.Campana.coord_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Coordinates334.lean:100:0: 'WittABC.Campana.bundle_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Coordinates334.lean:101:0: 'WittABC.Campana.coord_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Coordinates334.lean:102:0: 'WittABC.Campana.bundle_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Coordinates334.lean:103:0: 'WittABC.Campana.coord_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Coordinates334.lean:104:0: 'WittABC.Campana.log_coord_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Coordinates334.lean:105:0: 'WittABC.Campana.bundle_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Coordinates334.lean:106:0: 'WittABC.Campana.lastValue_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Coordinates334.lean:107:0: 'WittABC.Campana.lastValue_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2633/2677] Replayed WittABC.Campana.Columns334
+info: WittABC/Campana/Columns334.lean:126:0: 'WittABC.Campana.eval_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Columns334.lean:127:0: 'WittABC.Campana.eval_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Columns334.lean:128:0: 'WittABC.Campana.eval_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Columns334.lean:129:0: 'WittABC.Campana.degree_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Columns334.lean:130:0: 'WittABC.Campana.degree_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Columns334.lean:131:0: 'WittABC.Campana.degree_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Columns334.lean:132:0: 'WittABC.Campana.coeff_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Columns334.lean:133:0: 'WittABC.Campana.coeff_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2634/2677] Replayed WittABC.ExcessMultiplicities.Rows
+info: WittABC/ExcessMultiplicities/Rows.lean:145:0: 'WittABC.Excess.improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Rows.lean:146:0: 'WittABC.Excess.strictImprovement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Rows.lean:147:0: 'WittABC.Excess.crossFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Rows.lean:148:0: 'WittABC.Excess.logRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Rows.lean:149:0: 'WittABC.Excess.pairwise' depends on axioms: [propext, Quot.sound]
+info: WittABC/ExcessMultiplicities/Rows.lean:150:0: 'WittABC.Excess.tripleRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Rows.lean:151:0: 'WittABC.Excess.scoreLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Rows.lean:152:0: 'WittABC.Excess.firstRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Rows.lean:153:0: 'WittABC.Excess.secondRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2637/2677] Replayed WittABC.Campana.Determinant334
+info: WittABC/Campana/Determinant334.lean:274:0: 'WittABC.Campana.Determinant.coefficient_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Determinant334.lean:275:0: 'WittABC.Campana.Determinant.exists_integral_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Determinant334.lean:276:0: 'WittABC.Campana.Determinant.carry_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Determinant334.lean:277:0: 'WittABC.Campana.Determinant.derivative_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Determinant334.lean:278:0: 'WittABC.Campana.Determinant.det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Determinant334.lean:279:0: 'WittABC.Campana.Determinant.translated_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Determinant334.lean:280:0: 'WittABC.Campana.Determinant.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Determinant334.lean:281:0: 'WittABC.Campana.Determinant.one_power_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Determinant334.lean:282:0: 'WittABC.Campana.Determinant.exists_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2639/2677] Replayed WittABC.ExplicitConstants.Deletion
+info: WittABC/ExplicitConstants/Deletion.lean:121:0: 'WittABC.Height.minBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Deletion.lean:122:0: 'WittABC.Height.divBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Deletion.lean:123:0: 'WittABC.Height.downBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Deletion.lean:124:0: 'WittABC.Height.blockBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Deletion.lean:125:0: 'WittABC.Height.deletionCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Deletion.lean:136:0: 'WittABC.Height.deletionH16' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2640/2677] Replayed WittABC.ExcessMultiplicities.Slack
+info: WittABC/ExcessMultiplicities/Slack.lean:129:0: 'WittABC.Excess.interiorData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Slack.lean:130:0: 'WittABC.Excess.weightBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Slack.lean:131:0: 'WittABC.Excess.endpointWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Slack.lean:132:0: 'WittABC.Excess.weightLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Slack.lean:133:0: 'WittABC.Excess.primeSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Slack.lean:134:0: 'WittABC.Excess.primeLogSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2641/2677] Replayed WittABC.ExcessMultiplicities.Scaling
+info: WittABC/ExcessMultiplicities/Scaling.lean:47:0: 'WittABC.Excess.scaledNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Scaling.lean:48:0: 'WittABC.Excess.clearWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Scaling.lean:49:0: 'WittABC.Excess.blockSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Scaling.lean:50:0: 'WittABC.Excess.scaledCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2642/2677] Replayed WittABC.ExcessMultiplicities.Marking
+info: WittABC/ExcessMultiplicities/Marking.lean:131:0: 'WittABC.Excess.sumGridQuotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Marking.lean:132:0: 'WittABC.Excess.markStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Marking.lean:133:0: 'WittABC.Excess.markFrequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Marking.lean:134:0: 'WittABC.Excess.markBinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Marking.lean:135:0: 'WittABC.Excess.markNeighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Marking.lean:136:0: 'WittABC.Excess.markZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Marking.lean:137:0: 'WittABC.Excess.markCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Marking.lean:138:0: 'WittABC.Excess.markTotalLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Marking.lean:139:0: 'WittABC.Excess.marking' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2643/2677] Replayed WittABC.ExcessMultiplicities.Threshold
+info: WittABC/ExcessMultiplicities/Threshold.lean:99:0: 'WittABC.Excess.constructRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Threshold.lean:100:0: 'WittABC.Excess.strictThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Threshold.lean:101:0: 'WittABC.Excess.strictAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Threshold.lean:102:0: 'WittABC.Excess.full525867' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2644/2677] Replayed WittABC.ExcessMultiplicities.Reduced
+info: WittABC/ExcessMultiplicities/Reduced.lean:166:0: 'WittABC.Excess.thinBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Reduced.lean:167:0: 'WittABC.Excess.thinScoreLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Reduced.lean:168:0: '_private.WittABC.ExcessMultiplicities.Reduced.0.WittABC.Excess.reducedScalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: WittABC/ExcessMultiplicities/Reduced.lean:169:0: 'WittABC.Excess.constructReducedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Reduced.lean:170:0: 'WittABC.Excess.count_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Reduced.lean:171:0: 'WittABC.Excess.reduced525495' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2645/2677] Replayed WittABC.ExcessMultiplicities.Reassign
+info: WittABC/ExcessMultiplicities/Reassign.lean:90:0: 'WittABC.Excess.blockDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Reassign.lean:91:0: 'WittABC.Excess.regroupPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Reassign.lean:92:0: 'WittABC.Excess.regroupCoprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Reassign.lean:93:0: 'WittABC.Excess.regroupProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Reassign.lean:94:0: 'WittABC.Excess.regroupScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Reassign.lean:95:0: 'WittABC.Excess.reassign' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2646/2677] Replayed WittABC.ExcessMultiplicities.Score
+info: WittABC/ExcessMultiplicities/Score.lean:46:0: 'WittABC.Excess.factorSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Score.lean:47:0: 'WittABC.Excess.combinedSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2647/2677] Replayed WittABC.ExcessMultiplicities.Indices
+info: WittABC/ExcessMultiplicities/Indices.lean:58:0: 'WittABC.Excess.chooseIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2649/2677] Replayed WittABC.Applications.Fullness
+info: WittABC/Applications/Fullness.lean:70:0: 'WittABC.Campana.Full.radicalPow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Applications/Fullness.lean:71:0: 'WittABC.Campana.anyOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Applications/Fullness.lean:72:0: 'WittABC.Campana.hyperbolicSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Applications/Fullness.lean:73:0: 'WittABC.Campana.hyperbolic1561' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2651/2677] Replayed WittABC.Project11.Specialization
+info: WittABC/Project11/Specialization.lean:208:0: 'WittABC.Project11.Specialization.map_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/Specialization.lean:209:0: 'WittABC.Project11.Specialization.map_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/Specialization.lean:210:0: 'WittABC.Project11.Specialization.map_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/Specialization.lean:211:0: 'WittABC.Project11.Specialization.specialize_null_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2652/2699] Replayed WittABC.Campana.Transfer334
+info: WittABC/Campana/Transfer334.lean:112:0: 'WittABC.Campana.OneRow.oneRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2653/2699] Replayed WittABC.Campana.Jets334
+info: WittABC/Campana/Jets334.lean:99:0: 'WittABC.Campana.OneRow.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Jets334.lean:100:0: 'WittABC.Campana.OneRow.base_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Jets334.lean:101:0: 'WittABC.Campana.OneRow.eval_lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2654/2699] Replayed WittABC.Campana.Bound334
+info: WittABC/Campana/Bound334.lean:81:0: 'WittABC.Campana.OneRow.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Bound334.lean:82:0: 'WittABC.Campana.OneRow.campana53449' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2655/2699] Replayed WittABC.Campana.LowOrders334
+info: WittABC/Campana/LowOrders334.lean:288:0: 'WittABC.Campana.OneRow.direct_order' depends on axioms: [propext, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:289:0: 'WittABC.Campana.OneRow.carry_order' depends on axioms: [propext, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:290:0: 'WittABC.Campana.OneRow.no_carry_order' depends on axioms: [propext, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:291:0: 'WittABC.Campana.OneRow.LowOrder.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:292:0: 'WittABC.Campana.OneRow.LowOrder.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:293:0: 'WittABC.Campana.OneRow.LowOrder.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:294:0: 'WittABC.Campana.OneRow.LowOrder.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:295:0: 'WittABC.Campana.OneRow.low_binomial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:296:0: 'WittABC.Campana.OneRow.low_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:297:0: 'WittABC.Campana.OneRow.LowOrder.carry_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:298:0: 'WittABC.Campana.OneRow.low_jet_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:299:0: 'WittABC.Campana.OneRow.direct_column_term' depends on axioms: [propext, Quot.sound]
+info: WittABC/Campana/LowOrders334.lean:300:0: 'WittABC.Campana.OneRow.sum_column_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2656/2699] Replayed WittABC.ExcessMultiplicities.Common
+info: WittABC/ExcessMultiplicities/Common.lean:61:0: 'WittABC.Excess.weightZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Common.lean:62:0: 'WittABC.Excess.blockTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Common.lean:63:0: 'WittABC.Excess.commonMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2657/2699] Replayed WittABC.ExcessMultiplicities.Selection
+info: WittABC/ExcessMultiplicities/Selection.lean:88:0: 'WittABC.Excess.separatedBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Selection.lean:89:0: 'WittABC.Excess.selectUpTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Selection.lean:90:0: 'WittABC.Excess.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Selection.lean:91:0: 'WittABC.Excess.selectedH16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Selection.lean:92:0: 'WittABC.Excess.height525495' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2659/2699] Replayed WittABC.ABC.Ordered
+info: WittABC/ABC/Ordered.lean:58:0: 'WittABC.Upstream.radical_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Ordered.lean:59:0: 'WittABC.Upstream.ordered_forget' depends on axioms: [propext, Quot.sound]
+info: WittABC/ABC/Ordered.lean:60:0: 'WittABC.Upstream.ordered_c' depends on axioms: [propext, Quot.sound]
+info: WittABC/ABC/Ordered.lean:61:0: 'WittABC.Upstream.ordered_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Ordered.lean:62:0: 'WittABC.Upstream.ordered_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/Ordered.lean:63:0: 'WittABC.Upstream.cutoff_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2660/2699] Replayed WittABC.ABC.HeightCutoff
+info: WittABC/ABC/HeightCutoff.lean:40:0: 'WittABC.Excess.strictMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/HeightCutoff.lean:41:0: 'WittABC.Excess.cutoff525495' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/HeightCutoff.lean:42:0: 'WittABC.Excess.fullTriple525495' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2662/2699] Replayed WittABC.Project11.HeightCost
+info: WittABC/Project11/HeightCost.lean:78:0: 'WittABC.Project11.H16.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/HeightCost.lean:79:0: 'WittABC.Project11.H16.size_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2663/2699] Replayed WittABC.Project11.Elimination
+info: WittABC/Project11/Elimination.lean:46:0: 'WittABC.Project11.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2664/2699] Replayed WittABC.Project11.Derivative
+info: WittABC/Project11/Derivative.lean:186:0: 'WittABC.Project11.localForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2667/2699] Replayed WittABC.Project11.Harmonic
+info: WittABC/Project11/Harmonic.lean:29:0: 'WittABC.Project11.harmonic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2668/2699] Replayed WittABC.Project11.LogSeries
+info: WittABC/Project11/LogSeries.lean:11:0: 'WittABC.Project11.log_series_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2669/2699] Replayed WittABC.Project11.Width
+info: WittABC/Project11/Width.lean:63:0: 'WittABC.Project11.width_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2671/2699] Replayed WittABC.Campana.Products334
+info: WittABC/Campana/Products334.lean:99:0: 'WittABC.Campana.OneRow.Assembly.gen_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Products334.lean:100:0: 'WittABC.Campana.OneRow.Assembly.gen_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Products334.lean:101:0: 'WittABC.Campana.OneRow.Assembly.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2672/2699] Replayed WittABC.Campana.Slots334
+info: WittABC/Campana/Slots334.lean:160:0: 'WittABC.Campana.OneRow.add_one_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Slots334.lean:161:0: 'WittABC.Campana.OneRow.rel_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Slots334.lean:162:0: 'WittABC.Campana.OneRow.mul_one_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Slots334.lean:163:0: 'WittABC.Campana.OneRow.mono_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Slots334.lean:164:0: 'WittABC.Campana.OneRow.base_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Slots334.lean:165:0: 'WittABC.Campana.OneRow.slotOne_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Slots334.lean:166:0: 'WittABC.Campana.OneRow.rel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2674/2699] Replayed WittABC.Campana.Moving334
+info: WittABC/Campana/Moving334.lean:89:0: 'WittABC.Campana.OneRow.Assembly.Moving.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Moving334.lean:90:0: 'WittABC.Campana.OneRow.Assembly.Moving.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2675/2699] Replayed WittABC.Campana.Charts334
+info: WittABC/Campana/Charts334.lean:125:0: 'WittABC.Campana.OneRow.hom_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Charts334.lean:126:0: 'WittABC.Campana.OneRow.eval_sumCarry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Charts334.lean:127:0: 'WittABC.Campana.OneRow.hom_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Charts334.lean:128:0: 'WittABC.Campana.OneRow.hom_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Charts334.lean:129:0: 'WittABC.Campana.OneRow.carry_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Charts334.lean:130:0: 'WittABC.Campana.OneRow.hom_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Charts334.lean:131:0: 'WittABC.Campana.OneRow.hom_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2676/2699] Replayed WittABC.Campana.RowsExtra
+info: WittABC/Campana/RowsExtra.lean:42:0: 'WittABC.Campana.Extra.Row.t_pos' does not depend on any axioms
+info: WittABC/Campana/RowsExtra.lean:43:0: 'WittABC.Campana.Extra.Row.k_pos' does not depend on any axioms
+info: WittABC/Campana/RowsExtra.lean:44:0: 'WittABC.Campana.Extra.Row.scale_pos' does not depend on any axioms
+info: WittABC/Campana/RowsExtra.lean:45:0: 'WittABC.Campana.Extra.Signature.lower' depends on axioms: [propext]
+info: WittABC/Campana/RowsExtra.lean:46:0: 'WittABC.Campana.Extra.Signature.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2677/2699] Replayed WittABC.Campana.TransferExtra
+info: WittABC/Campana/TransferExtra.lean:183:0: 'WittABC.Campana.Extra.columnLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/TransferExtra.lean:184:0: 'WittABC.Campana.Extra.oneRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2679/2705] Replayed WittABC.ExcessMultiplicities.PrimeColumns
+info: WittABC/ExcessMultiplicities/PrimeColumns.lean:167:0: 'WittABC.Excess.ReducedArray.card_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeColumns.lean:168:0: 'WittABC.Excess.ReducedArray.card_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeColumns.lean:169:0: 'WittABC.Excess.ReducedArray.input_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeColumns.lean:170:0: 'WittABC.Excess.ReducedArray.eval_summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeColumns.lean:171:0: 'WittABC.Excess.ReducedArray.eval_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeColumns.lean:172:0: 'WittABC.Excess.ReducedArray.degree_summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeColumns.lean:173:0: 'WittABC.Excess.ReducedArray.degree_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeColumns.lean:174:0: 'WittABC.Excess.ReducedArray.coeff_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeColumns.lean:175:0: 'WittABC.Excess.ReducedArray.degree_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeColumns.lean:176:0: 'WittABC.Excess.ReducedArray.coeff_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2680/2705] Replayed WittABC.Project11.OriginalTest
+info: WittABC/Project11/OriginalTest.lean:46:0: 'WittABC.Project11.original_test_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2681/2705] Replayed WittABC.Campana.Direct334
+info: WittABC/Campana/Direct334.lean:74:0: 'WittABC.Campana.OneRow.direct_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Direct334.lean:75:0: 'WittABC.Campana.OneRow.sum_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2682/2705] Built WittABC.Campana.MovingExtra (65s)
+info: WittABC/Campana/MovingExtra.lean:92:0: 'WittABC.Campana.Extra.Assembly.Moving.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/MovingExtra.lean:93:0: 'WittABC.Campana.Extra.Assembly.Moving.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/MovingExtra.lean:94:0: 'WittABC.Campana.Extra.Assembly.Moving.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/MovingExtra.lean:95:0: 'WittABC.Campana.Extra.Assembly.Moving.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/MovingExtra.lean:96:0: 'WittABC.Campana.Extra.Assembly.Moving.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/MovingExtra.lean:97:0: 'WittABC.Campana.Extra.Assembly.Moving.var' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/MovingExtra.lean:98:0: 'WittABC.Campana.Extra.Assembly.Moving.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/MovingExtra.lean:99:0: 'WittABC.Campana.Extra.Assembly.Moving.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/MovingExtra.lean:101:0: 'WittABC.Campana.Extra.Assembly.Moving.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2683/2705] Replayed WittABC.Campana.Relations334
+info: WittABC/Campana/Relations334.lean:100:0: 'WittABC.Campana.OneRow.Assembly.column_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Relations334.lean:101:0: 'WittABC.Campana.OneRow.Assembly.high_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Relations334.lean:102:0: 'WittABC.Campana.OneRow.Assembly.high_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Relations334.lean:103:0: 'WittABC.Campana.OneRow.Assembly.split_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Relations334.lean:104:0: 'WittABC.Campana.OneRow.Assembly.split_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2684/2705] Replayed WittABC.Campana.Weights334
+info: WittABC/Campana/Weights334.lean:101:0: 'WittABC.Campana.OneRow.lifted_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Weights334.lean:102:0: 'WittABC.Campana.OneRow.lifted_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2685/2705] Built WittABC.Campana.OrdersExtra (69s)
+info: WittABC/Campana/OrdersExtra.lean:289:0: 'WittABC.Campana.Extra.Assembly.direct_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/OrdersExtra.lean:290:0: 'WittABC.Campana.Extra.Assembly.sum_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2687/2707] Replayed WittABC.ExcessMultiplicities.PrimeRows
+info: WittABC/ExcessMultiplicities/PrimeRows.lean:173:0: 'WittABC.Excess.ReducedArray.eval_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeRows.lean:174:0: 'WittABC.Excess.ReducedArray.value_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeRows.lean:175:0: 'WittABC.Excess.ReducedArray.row_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeRows.lean:176:0: 'WittABC.Excess.ReducedArray.multiplicity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeRows.lean:177:0: 'WittABC.Excess.ReducedArray.coordinate_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeRows.lean:178:0: 'WittABC.Excess.ReducedArray.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/PrimeRows.lean:179:0: 'WittABC.Excess.ReducedArray.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2688/2707] Replayed WittABC.ExcessMultiplicities.Restricted
+info: WittABC/ExcessMultiplicities/Restricted.lean:145:0: 'WittABC.Excess.ReducedArray.restrict_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Restricted.lean:146:0: 'WittABC.Excess.ReducedArray.restrict_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Restricted.lean:147:0: 'WittABC.Excess.ReducedArray.restrict_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Restricted.lean:148:0: 'WittABC.Excess.ReducedArray.restricted_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2689/2707] Replayed WittABC.ExcessMultiplicities.Nonzero
+info: WittABC/ExcessMultiplicities/Nonzero.lean:44:0: 'WittABC.Excess.ReducedArray.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2690/2707] Replayed WittABC.ExcessMultiplicities.Bound525495
+info: WittABC/ExcessMultiplicities/Bound525495.lean:62:0: 'WittABC.Excess.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExcessMultiplicities/Bound525495.lean:63:0: 'WittABC.Excess.H16Bound.height525495' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2691/2707] Replayed WittABC.Campana.Sum334
+info: WittABC/Campana/Sum334.lean:110:0: 'WittABC.Campana.OneRow.Assembly.sum_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2692/2707] Replayed WittABC.Campana.Closure334
+warning: WittABC/Campana/Closure334.lean:81:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+info: WittABC/Campana/Closure334.lean:90:0: 'WittABC.Campana.OneRow.jetMembership' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/Closure334.lean:91:0: 'WittABC.Campana.OneRow.campanaClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2693/2707] Built WittABC.Campana.RelationsExtra (31s)
+info: WittABC/Campana/RelationsExtra.lean:97:0: 'WittABC.Campana.Extra.Assembly.gen_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/RelationsExtra.lean:98:0: 'WittABC.Campana.Extra.Assembly.gen_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/RelationsExtra.lean:99:0: 'WittABC.Campana.Extra.Assembly.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/RelationsExtra.lean:184:0: 'WittABC.Campana.Extra.Assembly.column_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/RelationsExtra.lean:185:0: 'WittABC.Campana.Extra.Assembly.high_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/RelationsExtra.lean:186:0: 'WittABC.Campana.Extra.Assembly.high_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/RelationsExtra.lean:187:0: 'WittABC.Campana.Extra.Assembly.split_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/RelationsExtra.lean:188:0: 'WittABC.Campana.Extra.Assembly.split_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2699/2724] Replayed WittABC.WittVectors.Base
+info: WittABC/WittVectors/Base.lean:52:0: 'WittABC.Witt.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/WittVectors/Base.lean:53:0: 'WittABC.Witt.sumChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/WittVectors/Base.lean:54:0: 'WittABC.Witt.firstPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/WittVectors/Base.lean:55:0: 'WittABC.Witt.sumPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2710/2724] Replayed WittABC.Jets.Weight
+info: WittABC/Jets/Weight.lean:65:0: 'WittABC.slotWeight_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Jets/Weight.lean:66:0: 'WittABC.wrapperBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Jets/Weight.lean:67:0: 'WittABC.jetCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Jets/Weight.lean:68:0: 'WittABC.powerCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2816/2874] Replayed WittABC.AuxiliaryForms.Generic
+info: WittABC/AuxiliaryForms/Generic.lean:47:0: 'WittABC.Generic.prescribedSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2823/2874] Replayed WittABC.AuxiliaryForms.Simultaneous
+info: WittABC/AuxiliaryForms/Simultaneous.lean:108:0: 'WittABC.Generic.omitScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/Simultaneous.lean:109:0: 'WittABC.Generic.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/Simultaneous.lean:110:0: 'WittABC.Generic.constrained_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/Simultaneous.lean:111:0: 'WittABC.Generic.simultaneousWitt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2824/2874] Replayed WittABC.AuxiliaryForms.SimultaneousProjection
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:157:0: 'WittABC.Generic.projectCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:158:0: 'WittABC.Generic.projectCoeffScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:159:0: 'WittABC.Generic.projectDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:160:0: 'WittABC.Generic.projectDeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:161:0: 'WittABC.Generic.residue_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:162:0: 'WittABC.Generic.lastResidue_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:163:0: 'WittABC.Generic.complementProject' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:164:0: 'WittABC.Generic.residue_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:165:0: 'WittABC.Generic.restoreProject' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:166:0: 'WittABC.Generic.residueSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:167:0: 'WittABC.Generic.nonvanishingProject' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:168:0: 'WittABC.Generic.projectRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousProjection.lean:169:0: 'WittABC.Generic.uniqueRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2825/2874] Replayed WittABC.AuxiliaryForms.SimultaneousOrders
+info: WittABC/AuxiliaryForms/SimultaneousOrders.lean:76:0: 'WittABC.Generic.peelPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousOrders.lean:77:0: 'WittABC.Generic.nextOrder_bound' depends on axioms: [propext, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousOrders.lean:78:0: 'WittABC.Generic.peelOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousOrders.lean:79:0: 'WittABC.Generic.descentRecurrence' depends on axioms: [propext, Quot.sound]
+ℹ [2826/2874] Replayed WittABC.RankBounds.Three
+info: WittABC/RankBounds/Three.lean:223:0: 'WittABC.RankBounds.alt_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/RankBounds/Three.lean:224:0: 'WittABC.RankBounds.alt_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/RankBounds/Three.lean:225:0: 'WittABC.RankBounds.intersectionEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/RankBounds/Three.lean:227:0: 'WittABC.RankBounds.obstruction_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/RankBounds/Three.lean:228:0: 'WittABC.RankBounds.obstruction_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/RankBounds/Three.lean:229:0: 'WittABC.RankBounds.residueEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/RankBounds/Three.lean:230:0: 'WittABC.RankBounds.eta_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/RankBounds/Three.lean:232:0: 'WittABC.RankBounds.contained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/RankBounds/Three.lean:233:0: 'WittABC.RankBounds.threeKernels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/RankBounds/Three.lean:234:0: 'WittABC.RankBounds.memReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2829/2904] Replayed WittABC.Powers.Multiplier
+info: WittABC/Powers/Multiplier.lean:74:0: 'WittABC.Powers.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Powers/Multiplier.lean:75:0: 'WittABC.Powers.tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Powers/Multiplier.lean:76:0: 'WittABC.Powers.realCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Powers/Multiplier.lean:77:0: 'WittABC.Powers.tameCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2830/2904] Replayed WittABC.AuxiliaryForms.SimultaneousReplace
+info: WittABC/AuxiliaryForms/SimultaneousReplace.lean:154:0: 'WittABC.Generic.keepHomogMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousReplace.lean:155:0: 'WittABC.Generic.cancelSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousReplace.lean:156:0: 'WittABC.Generic.baseX_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousReplace.lean:157:0: 'WittABC.Generic.baseY_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousReplace.lean:158:0: 'WittABC.Generic.baseC_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousReplace.lean:159:0: 'WittABC.Generic.line_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousReplace.lean:160:0: 'WittABC.Generic.lineDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousReplace.lean:161:0: 'WittABC.Generic.line_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousReplace.lean:162:0: 'WittABC.Generic.lineHomog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousReplace.lean:163:0: 'WittABC.Generic.amplified_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousReplace.lean:164:0: 'WittABC.Generic.replaceLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2831/2904] Replayed WittABC.AuxiliaryForms.SimultaneousChart
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:87:0: 'WittABC.Generic.chartEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:88:0: 'WittABC.Generic.chartPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:89:0: 'WittABC.Generic.chartDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:90:0: 'WittABC.Generic.chartOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:91:0: 'WittABC.Generic.chartLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:92:0: 'WittABC.Generic.chartAdmissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:184:0: 'WittABC.Generic.moving_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:185:0: 'WittABC.Generic.directionalBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:186:0: 'WittABC.Generic.directionalSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:187:0: 'WittABC.Generic.directionalCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:188:0: 'WittABC.Generic.directionalCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:306:0: 'WittABC.Generic.spread_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:307:0: 'WittABC.Generic.spread_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:308:0: 'WittABC.Generic.spread_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:309:0: 'WittABC.Generic.spread_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:310:0: 'WittABC.Generic.gatherChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:311:0: 'WittABC.Generic.spreadChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:312:0: 'WittABC.Generic.freeBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:313:0: 'WittABC.Generic.gBaseCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:314:0: 'WittABC.Generic.multiplierCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousChart.lean:315:0: 'WittABC.Generic.tameChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2832/2904] Replayed WittABC.AuxiliaryForms.SimultaneousExpansion
+info: WittABC/AuxiliaryForms/SimultaneousExpansion.lean:144:0: 'WittABC.Generic.part_homog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousExpansion.lean:145:0: 'WittABC.Generic.part_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousExpansion.lean:146:0: 'WittABC.Generic.overBaseMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousExpansion.lean:147:0: 'WittABC.Generic.overBaseMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousExpansion.lean:148:0: 'WittABC.Generic.overBaseY' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousExpansion.lean:149:0: 'WittABC.Generic.Resolves.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousExpansion.lean:150:0: 'WittABC.Generic.Resolves.C_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousExpansion.lean:151:0: 'WittABC.Generic.Resolves.X_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousExpansion.lean:152:0: 'WittABC.Generic.Resolves.base_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousExpansion.lean:153:0: 'WittABC.Generic.resolveSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2833/2904] Replayed WittABC.AuxiliaryForms.SimultaneousDivision
+info: WittABC/AuxiliaryForms/SimultaneousDivision.lean:158:0: 'WittABC.Generic.reduceLine_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousDivision.lean:159:0: 'WittABC.Generic.reduceLine_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousDivision.lean:160:0: 'WittABC.Generic.lineDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousDivision.lean:161:0: 'WittABC.Generic.lineDivides' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousDivision.lean:162:0: 'WittABC.Generic.lineCancelY' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousDivision.lean:163:0: 'WittABC.Generic.constantsOverBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousDivision.lean:164:0: 'WittABC.Generic.baseDivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousDivision.lean:165:0: 'WittABC.Generic.divideInSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousDivision.lean:166:0: 'WittABC.Generic.evaluateOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2834/2904] Replayed WittABC.AuxiliaryForms.SimultaneousPoint
+info: WittABC/AuxiliaryForms/SimultaneousPoint.lean:52:0: 'WittABC.Generic.lineAtPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousPoint.lean:53:0: 'WittABC.Generic.amplifiedPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousPoint.lean:54:0: 'WittABC.Generic.amplifiedAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2835/2904] Replayed WittABC.AuxiliaryForms.SimultaneousDescent
+info: WittABC/AuxiliaryForms/SimultaneousDescent.lean:94:0: 'WittABC.Generic.projectOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousDescent.lean:95:0: 'WittABC.Generic.descendPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2836/2904] Replayed WittABC.AuxiliaryForms.SimultaneousLoss
+info: WittABC/AuxiliaryForms/SimultaneousLoss.lean:75:0: 'WittABC.Generic.cancelScale' depends on axioms: [propext]
+info: WittABC/AuxiliaryForms/SimultaneousLoss.lean:76:0: 'WittABC.Generic.numericLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousLoss.lean:77:0: 'WittABC.Generic.lossBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousLoss.lean:78:0: 'WittABC.Generic.amplificationSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2839/2904] Replayed WittABC.AuxiliaryForms.SimultaneousBlocks
+info: WittABC/AuxiliaryForms/SimultaneousBlocks.lean:105:0: 'WittABC.Generic.vanishBlockPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousBlocks.lean:106:0: 'WittABC.Generic.changeBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousBlocks.lean:107:0: 'WittABC.Generic.vanishPairPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousBlocks.lean:108:0: 'WittABC.Generic.negPowPred' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousBlocks.lean:109:0: 'WittABC.Generic.pairBlockCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2840/2904] Replayed WittABC.Project11.MeshH16
+info: WittABC/Project11/MeshH16.lean:84:0: 'WittABC.Project11.mesh_h16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshH16.lean:110:0: 'WittABC.Project11.mesh_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshH16.lean:182:0: 'WittABC.Project11.mesh_losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshH16.lean:225:0: 'WittABC.Project11.mesh_cdf_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2841/2904] Replayed WittABC.Project11.ReflectionH16
+info: WittABC/Project11/ReflectionH16.lean:98:0: 'WittABC.Project11.ReflectionH16.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ReflectionH16.lean:99:0: 'WittABC.Project11.ReflectionH16.double_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ReflectionH16.lean:100:0: 'WittABC.Project11.ReflectionH16.weight_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ReflectionH16.lean:163:0: 'WittABC.Project11.ReflectionH16.score_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ReflectionH16.lean:164:0: 'WittABC.Project11.ReflectionH16.leading_eq_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ReflectionH16.lean:232:0: 'WittABC.Project11.ReflectionH16.leadingEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ReflectionH16.lean:233:0: 'WittABC.Project11.ReflectionH16.leading_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ReflectionH16.lean:262:0: 'WittABC.Project11.ReflectionH16.leading_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ReflectionH16.lean:263:0: 'WittABC.Project11.ReflectionH16.leading_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ReflectionH16.lean:309:0: 'WittABC.Project11.ReflectionH16.secondary_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ReflectionH16.lean:310:0: 'WittABC.Project11.ReflectionH16.higher_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2845/2904] Replayed WittABC.Project11.TwoPointH16
+info: WittABC/Project11/TwoPointH16.lean:204:0: 'WittABC.Project11.TwoPoint.rows_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/TwoPointH16.lean:205:0: 'WittABC.Project11.TwoPoint.rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/TwoPointH16.lean:206:0: 'WittABC.Project11.TwoPoint.cutoff_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/TwoPointH16.lean:207:0: 'WittABC.Project11.TwoPoint.rank_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/TwoPointH16.lean:208:0: 'WittABC.Project11.TwoPoint.reflected_exponent' depends on axioms: [propext]
+info: WittABC/Project11/TwoPointH16.lean:210:0: 'WittABC.Project11.TwoPoint.order_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/TwoPointH16.lean:211:0: 'WittABC.Project11.TwoPoint.order_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/TwoPointH16.lean:212:0: 'WittABC.Project11.TwoPoint.input_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/TwoPointH16.lean:213:0: 'WittABC.Project11.TwoPoint.output_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/TwoPointH16.lean:214:0: 'WittABC.Project11.TwoPoint.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/TwoPointH16.lean:215:0: 'WittABC.Project11.TwoPoint.basis_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2846/2904] Replayed WittABC.H16.PairTensor
+info: WittABC/H16/PairTensor.lean:147:0: 'WittABC.H16.PairTensor.tensorBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PairTensor.lean:148:0: 'WittABC.H16.PairTensor.tensor_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2847/2904] Replayed WittABC.ExplicitConstants.Margins
+info: WittABC/ExplicitConstants/Margins.lean:25:0: 'WittABC.Margins.activation' depends on axioms: [propext, Quot.sound]
+info: WittABC/ExplicitConstants/Margins.lean:26:0: 'WittABC.Margins.price_path' depends on axioms: [propext, Quot.sound]
+info: WittABC/ExplicitConstants/Margins.lean:27:0: 'WittABC.Margins.gain' depends on axioms: [propext, Quot.sound]
+info: WittABC/ExplicitConstants/Margins.lean:28:0: 'WittABC.Margins.tail' does not depend on any axioms
+ℹ [2848/2904] Replayed WittABC.ExplicitConstants.OtherDeletions
+info: WittABC/ExplicitConstants/OtherDeletions.lean:18:0: 'WittABC.Height.deletionIII' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/OtherDeletions.lean:25:0: 'WittABC.Height.deletionF' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/OtherDeletions.lean:32:0: 'WittABC.Height.deletionH' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2849/2904] Replayed WittABC.ExplicitConstants.Transport
+info: WittABC/ExplicitConstants/Transport.lean:81:0: 'WittABC.Transport.termNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:82:0: 'WittABC.Transport.termStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:83:0: 'WittABC.Transport.remainderID' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:84:0: 'WittABC.Transport.oddEnclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:121:0: 'WittABC.Transport.tailBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:122:0: 'WittABC.Transport.oddNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:123:0: 'WittABC.Transport.signedLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:185:0: 'WittABC.Transport.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:186:0: 'WittABC.Transport.strong42' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:187:0: 'WittABC.Transport.revised42' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:188:0: 'WittABC.Transport.earlier42' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:189:0: 'WittABC.Transport.scalarFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Transport.lean:206:0: 'WittABC.Transport.heightScales' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2850/2904] Replayed WittABC.ExplicitConstants.Tables
+info: WittABC/ExplicitConstants/Tables.lean:78:0: 'WittABC.Height.h16Certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Tables.lean:79:0: 'WittABC.Height.roundedMargins' does not depend on any axioms
+info: WittABC/ExplicitConstants/Tables.lean:80:0: 'WittABC.Height.smallSamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ExplicitConstants/Tables.lean:81:0: 'WittABC.Height.largerSamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2851/2904] Replayed WittABC.TensorTransfer.Support
+info: WittABC/TensorTransfer/Support.lean:201:0: 'WittABC.Support.resultantLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Support.lean:202:0: 'WittABC.Support.directionalStack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Support.lean:204:0: 'WittABC.Support.length_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Support.lean:205:0: 'WittABC.Support.directional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Support.lean:206:0: 'WittABC.Support.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Support.lean:207:0: 'WittABC.Support.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Support.lean:208:0: 'WittABC.Support.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Support.lean:209:0: 'WittABC.Support.convexStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Support.lean:210:0: 'WittABC.Support.removeError' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2852/2904] Replayed WittABC.TensorTransfer.Truncations
+info: WittABC/TensorTransfer/Truncations.lean:204:0: 'WittABC.TensorTransfer.Expands.slot' depends on axioms: [propext, Quot.sound]
+info: WittABC/TensorTransfer/Truncations.lean:205:0: 'WittABC.TensorTransfer.beta_vanish' depends on axioms: [propext]
+info: WittABC/TensorTransfer/Truncations.lean:206:0: 'WittABC.TensorTransfer.shift_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Truncations.lean:207:0: 'WittABC.TensorTransfer.shift_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Truncations.lean:208:0: 'WittABC.TensorTransfer.weighted_add' depends on axioms: [propext]
+info: WittABC/TensorTransfer/Truncations.lean:209:0: 'WittABC.TensorTransfer.weighted_left' depends on axioms: [propext]
+info: WittABC/TensorTransfer/Truncations.lean:210:0: 'WittABC.TensorTransfer.weighted_right' depends on axioms: [propext]
+info: WittABC/TensorTransfer/Truncations.lean:211:0: 'WittABC.TensorTransfer.changeOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Truncations.lean:212:0: 'WittABC.TensorTransfer.splitEmpty' depends on axioms: [propext]
+info: WittABC/TensorTransfer/Truncations.lean:213:0: 'WittABC.TensorTransfer.twoTruncations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Truncations.lean:214:0: 'WittABC.TensorTransfer.entries_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Truncations.lean:215:0: 'WittABC.TensorTransfer.expandsMultilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/Truncations.lean:216:0: 'WittABC.TensorTransfer.twoTruncationsMultilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2855/2916] Replayed WittABC.AuxiliaryForms.SimultaneousPack
+info: WittABC/AuxiliaryForms/SimultaneousPack.lean:134:0: 'WittABC.Generic.memWords' depends on axioms: [propext, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousPack.lean:135:0: 'WittABC.Generic.wordsMono' depends on axioms: [propext, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousPack.lean:136:0: 'WittABC.Generic.finiteWindow' depends on axioms: [propext, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousPack.lean:137:0: 'WittABC.Generic.mulWords' depends on axioms: [propext, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousPack.lean:138:0: 'WittABC.Generic.packWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousPack.lean:139:0: 'WittABC.Generic.existsGenerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousPack.lean:140:0: 'WittABC.Generic.windowBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousPack.lean:141:0: 'WittABC.Generic.chooseScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2856/2916] Replayed WittABC.AuxiliaryForms.SimultaneousAmplify
+info: WittABC/AuxiliaryForms/SimultaneousAmplify.lean:88:0: 'WittABC.Generic.wordData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousAmplify.lean:89:0: 'WittABC.Generic.liftWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousAmplify.lean:90:0: 'WittABC.Generic.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2857/2916] Replayed WittABC.AuxiliaryForms.SimultaneousFinish
+info: WittABC/AuxiliaryForms/SimultaneousFinish.lean:49:0: 'WittABC.Generic.finishEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2859/2916] Replayed WittABC.AuxiliaryForms.SimultaneousBasis
+info: WittABC/AuxiliaryForms/SimultaneousBasis.lean:100:0: 'WittABC.Generic.keepResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousBasis.lean:101:0: 'WittABC.Generic.projectPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousBasis.lean:102:0: 'WittABC.Generic.indexSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousBasis.lean:103:0: 'WittABC.Generic.lastBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousBasis.lean:104:0: 'WittABC.Generic.covariantBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2860/2916] Replayed WittABC.AuxiliaryForms.SimultaneousTop
+info: WittABC/AuxiliaryForms/SimultaneousTop.lean:109:0: 'WittABC.Generic.Lead.deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousTop.lean:110:0: 'WittABC.Generic.Lead.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousTop.lean:111:0: 'WittABC.Generic.Lead.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousTop.lean:112:0: 'WittABC.Generic.Lead.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousTop.lean:113:0: 'WittABC.Generic.strictWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousTop.lean:114:0: 'WittABC.Generic.monomialFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousTop.lean:115:0: 'WittABC.Generic.projectBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousTop.lean:116:0: 'WittABC.Generic.covariantLeading' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2861/2916] Replayed WittABC.AuxiliaryForms.SimultaneousCovariance
+info: WittABC/AuxiliaryForms/SimultaneousCovariance.lean:111:0: 'WittABC.Generic.sumBlockExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousCovariance.lean:112:0: 'WittABC.Generic.determinantLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousCovariance.lean:113:0: 'WittABC.Generic.productBlockCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousCovariance.lean:114:0: 'WittABC.Generic.linearSlotCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousCovariance.lean:115:0: 'WittABC.Generic.affineSlotBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousCovariance.lean:116:0: 'WittABC.Generic.affineCovariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2864/2916] Replayed WittABC.AuxiliaryForms.SimultaneousLocal
+info: WittABC/AuxiliaryForms/SimultaneousLocal.lean:152:0: 'WittABC.Generic.localFromForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousLocal.lean:153:0: 'WittABC.Generic.rowGammaBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousLocal.lean:154:0: 'WittABC.Generic.localFromFourpairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2865/2916] Replayed WittABC.H16.FormsProduct
+info: WittABC/H16/FormsProduct.lean:126:0: 'WittABC.H16.scale_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsProduct.lean:127:0: 'WittABC.H16.bed_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsProduct.lean:128:0: 'WittABC.H16.dir_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsProduct.lean:129:0: 'WittABC.H16.test_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsProduct.lean:130:0: 'WittABC.H16.cyclic_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsProduct.lean:131:0: 'WittABC.H16.cyclicProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2867/2916] Replayed WittABC.Project11.IndependentFactor
+info: WittABC/Project11/IndependentFactor.lean:321:0: 'WittABC.Project11.IndependentFactor.truncated_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/IndependentFactor.lean:322:0: 'WittABC.Project11.IndependentFactor.col_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/IndependentFactor.lean:323:0: 'WittABC.Project11.IndependentFactor.add_independent_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/IndependentFactor.lean:324:0: 'WittABC.Project11.sharpForms_of_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2870/2916] Replayed WittABC.ABC.LogRadical
+info: WittABC/ABC/LogRadical.lean:172:0: 'WittABC.Transport.third_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/LogRadical.lean:173:0: 'WittABC.Transport.third_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/LogRadical.lean:174:0: 'WittABC.Transport.logRadical_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/LogRadical.lean:175:0: 'WittABC.Transport.third_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/LogRadical.lean:176:0: 'WittABC.Transport.row_above_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/LogRadical.lean:177:0: 'WittABC.Transport.theoremA_of_logRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/LogRadical.lean:178:0: 'WittABC.Transport.pairTransfer_of_logRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/LogRadical.lean:179:0: 'WittABC.Transport.deficit_strict_42' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/LogRadical.lean:180:0: 'WittABC.Transport.abc582_of_logRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/LogRadical.lean:181:0: 'WittABC.Transport.abc10_of_logRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/ABC/LogRadical.lean:182:0: 'WittABC.Transport.abc1561_of_logRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2871/2916] Replayed WittABC.AuxiliaryForms.SimultaneousExact
+info: WittABC/AuxiliaryForms/SimultaneousExact.lean:73:0: 'WittABC.Generic.baseOrderExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousExact.lean:74:0: 'WittABC.Generic.affineOrderFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousExact.lean:75:0: 'WittABC.Generic.transportEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2872/2916] Replayed WittABC.AuxiliaryForms.SimultaneousTransport
+info: WittABC/AuxiliaryForms/SimultaneousTransport.lean:107:0: 'WittABC.Generic.transportWithMultiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/AuxiliaryForms/SimultaneousTransport.lean:108:0: 'WittABC.Generic.transportCharts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2876/2916] Replayed WittABC.TensorTransfer.T2Decoder
+info: WittABC/TensorTransfer/T2Decoder.lean:119:0: 'WittABC.TensorTransfer.support_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:120:0: 'WittABC.TensorTransfer.beta_nonzero' depends on axioms: [propext, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:121:0: 'WittABC.TensorTransfer.survivors_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:122:0: 'WittABC.TensorTransfer.nonempty_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:221:0: 'WittABC.TensorTransfer.exceptional_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:222:0: 'WittABC.TensorTransfer.Robust.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:223:0: 'WittABC.TensorTransfer.Robust.truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:224:0: 'WittABC.TensorTransfer.Robust.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:225:0: 'WittABC.TensorTransfer.sums_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:226:0: 'WittABC.TensorTransfer.count_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:227:0: 'WittABC.TensorTransfer.letters_cons' depends on axioms: [propext, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:228:0: 'WittABC.TensorTransfer.weighted_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:229:0: 'WittABC.TensorTransfer.channelEntries' depends on axioms: [propext, Quot.sound]
+info: WittABC/TensorTransfer/T2Decoder.lean:230:0: 'WittABC.TensorTransfer.weighted_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2877/2916] Replayed WittABC.TensorTransfer.T2Design
+info: WittABC/TensorTransfer/T2Design.lean:66:0: 'WittABC.TensorTransfer.Design.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Design.lean:67:0: 'WittABC.TensorTransfer.Design.common_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Design.lean:68:0: 'WittABC.TensorTransfer.Design.individual_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Design.lean:69:0: 'WittABC.TensorTransfer.Design.width_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Design.lean:70:0: 'WittABC.TensorTransfer.Design.overhead_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Design.lean:100:0: 'WittABC.TensorTransfer.rounded_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Design.lean:101:0: 'WittABC.TensorTransfer.Design.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2878/2916] Replayed WittABC.TensorTransfer.T2Overhead
+info: WittABC/TensorTransfer/T2Overhead.lean:83:0: 'WittABC.TensorTransfer.Design.delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Overhead.lean:84:0: 'WittABC.TensorTransfer.Design.overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2883/2916] Replayed WittABC.H16.PrimitiveBezout
+info: WittABC/H16/PrimitiveBezout.lean:34:0: 'WittABC.H16.boundedBezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2891/2928] Replayed WittABC.H16.FormsSpace
+info: WittABC/H16/FormsSpace.lean:120:0: 'WittABC.H16.finiteRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsSpace.lean:121:0: 'WittABC.H16.formsFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsSpace.lean:122:0: 'WittABC.H16.formsHomog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsSpace.lean:123:0: 'WittABC.H16.finiteSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsSpace.lean:124:0: 'WittABC.H16.oneChart_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2892/2928] Replayed WittABC.H16.FormsBracket
+info: WittABC/H16/FormsBracket.lean:122:0: 'WittABC.H16.bracket_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsBracket.lean:123:0: 'WittABC.H16.signed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsBracket.lean:124:0: 'WittABC.H16.increment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsBracket.lean:125:0: 'WittABC.H16.high_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsBracket.lean:126:0: 'WittABC.H16.findLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2893/2928] Replayed WittABC.H16.FormsCount
+info: WittABC/H16/FormsCount.lean:120:0: 'WittABC.H16.filtration_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsCount.lean:121:0: 'WittABC.H16.filtration_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsCount.lean:122:0: 'WittABC.H16.intermediate_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsCount.lean:123:0: 'WittABC.H16.initial_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsCount.lean:124:0: 'WittABC.H16.partition_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsCount.lean:125:0: 'WittABC.H16.normalizer_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsCount.lean:126:0: 'WittABC.H16.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsCount.lean:127:0: 'WittABC.H16.initial_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2894/2928] Replayed WittABC.H16.FormsAmbient
+info: WittABC/H16/FormsAmbient.lean:163:0: 'WittABC.H16.indexEnergy_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsAmbient.lean:164:0: 'WittABC.H16.dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsAmbient.lean:165:0: 'WittABC.H16.bracket_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsAmbient.lean:166:0: 'WittABC.H16.ambient_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsAmbient.lean:167:0: 'WittABC.H16.entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsAmbient.lean:168:0: 'WittABC.H16.encode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsAmbient.lean:169:0: 'WittABC.H16.encode_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsAmbient.lean:170:0: 'WittABC.H16.box_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2895/2928] Replayed WittABC.H16.FormsPartition
+info: WittABC/H16/FormsPartition.lean:155:0: 'WittABC.H16.tilted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsPartition.lean:156:0: 'WittABC.H16.geom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsPartition.lean:157:0: 'WittABC.H16.pairGeom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsPartition.lean:158:0: 'WittABC.H16.reweighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsPartition.lean:159:0: 'WittABC.H16.exp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsPartition.lean:160:0: 'WittABC.H16.tilt_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsPartition.lean:161:0: 'WittABC.H16.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsPartition.lean:162:0: 'WittABC.H16.leakage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsPartition.lean:163:0: 'WittABC.H16.tail_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2896/2928] Replayed WittABC.H16.FormsApplication
+info: WittABC/H16/FormsApplication.lean:66:0: 'WittABC.H16.homogeneousH16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsApplication.lean:67:0: 'WittABC.H16.prescribedH16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsApplication.lean:68:0: 'WittABC.H16.minusForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2897/2928] Replayed WittABC.H16.FormsBlocks
+info: WittABC/H16/FormsBlocks.lean:129:0: 'WittABC.H16.bracket_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsBlocks.lean:130:0: 'WittABC.H16.bracket_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsBlocks.lean:131:0: 'WittABC.H16.joint_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsBlocks.lean:132:0: 'WittABC.H16.jointLevels_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsBlocks.lean:133:0: 'WittABC.H16.signed_eq_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsBlocks.lean:134:0: 'WittABC.H16.estimated_of_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2898/2928] Replayed WittABC.H16.FormsFinite
+info: WittABC/H16/FormsFinite.lean:128:0: 'WittABC.H16.moving_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFinite.lean:129:0: 'WittABC.H16.energy_of_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFinite.lean:130:0: 'WittABC.H16.energy_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFinite.lean:131:0: 'WittABC.H16.power_with_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFinite.lean:132:0: 'WittABC.H16.cut_in_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFinite.lean:133:0: 'WittABC.H16.threshold_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFinite.lean:134:0: 'WittABC.H16.large_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFinite.lean:135:0: 'WittABC.H16.finite_chart_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2899/2928] Replayed WittABC.H16.FormsFiniteRows
+info: WittABC/H16/FormsFiniteRows.lean:208:0: 'WittABC.H16.kernel_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteRows.lean:209:0: 'WittABC.H16.row_codimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteRows.lean:210:0: 'WittABC.H16.block_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteRows.lean:211:0: 'WittABC.H16.cumulative_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteRows.lean:212:0: 'WittABC.H16.weighted_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteRows.lean:214:0: 'WittABC.H16.univariate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteRows.lean:215:0: 'WittABC.H16.powerBlock_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteRows.lean:216:0: 'WittABC.H16.power_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteRows.lean:217:0: 'WittABC.H16.finite_block_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteRows.lean:218:0: 'WittABC.H16.rows_at_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2900/2928] Replayed WittABC.H16.FormsFiniteProfile
+info: WittABC/H16/FormsFiniteProfile.lean:132:0: 'WittABC.H16.first_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteProfile.lean:133:0: 'WittABC.H16.first_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteProfile.lean:134:0: 'WittABC.H16.no_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteProfile.lean:135:0: 'WittABC.H16.profile_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteProfile.lean:136:0: 'WittABC.H16.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteProfile.lean:137:0: 'WittABC.H16.profile_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteProfile.lean:138:0: 'WittABC.H16.row_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2901/2928] Replayed WittABC.H16.FormsFiniteDistribution
+info: WittABC/H16/FormsFiniteDistribution.lean:125:0: 'WittABC.H16.test_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteDistribution.lean:126:0: 'WittABC.H16.profile_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteDistribution.lean:127:0: 'WittABC.H16.output_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteDistribution.lean:129:0: 'WittABC.H16.slot_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteDistribution.lean:130:0: 'WittABC.H16.total_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteDistribution.lean:131:0: 'WittABC.H16.complement_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsFiniteDistribution.lean:132:0: 'WittABC.H16.normalized_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2902/2928] Replayed WittABC.H16.FormsQuintic
+info: WittABC/H16/FormsQuintic.lean:81:0: 'WittABC.H16.argument_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsQuintic.lean:82:0: 'WittABC.H16.argument_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/FormsQuintic.lean:83:0: 'WittABC.H16.square_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2903/2928] Replayed WittABC.Project11.CreditH16
+info: WittABC/Project11/CreditH16.lean:75:0: 'WittABC.Project11.squareCredit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/CreditH16.lean:76:0: 'WittABC.Project11.comparisonLoss_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/CreditH16.lean:77:0: 'WittABC.Project11.credit_degree' depends on axioms: [propext]
+info: WittABC/Project11/CreditH16.lean:78:0: 'WittABC.Project11.estimated_h16' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2904/2928] Replayed WittABC.Project11.SignedH16
+info: WittABC/Project11/SignedH16.lean:197:0: 'WittABC.Project11.Signed.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SignedH16.lean:198:0: 'WittABC.Project11.Signed.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2905/2928] Replayed WittABC.Project11.UnivariateH16
+info: WittABC/Project11/UnivariateH16.lean:200:0: 'WittABC.Project11.UniH16.mass_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/UnivariateH16.lean:201:0: 'WittABC.Project11.UniH16.base_zero' depends on axioms: [propext]
+info: WittABC/Project11/UnivariateH16.lean:202:0: 'WittABC.Project11.UniH16.unique_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/UnivariateH16.lean:203:0: 'WittABC.Project11.UniH16.decode_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/UnivariateH16.lean:204:0: 'WittABC.Project11.UniH16.decode_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/UnivariateH16.lean:205:0: 'WittABC.Project11.UniH16.energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/UnivariateH16.lean:206:0: 'WittABC.Project11.UniH16.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/UnivariateH16.lean:207:0: 'WittABC.Project11.univariate_h16' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2906/2928] Replayed WittABC.Project11.RankH16
+info: WittABC/Project11/RankH16.lean:86:0: 'WittABC.Project11.Signed.reflected_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/RankH16.lean:87:0: 'WittABC.Project11.Signed.from_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2907/2928] Replayed WittABC.Project11.InitialH16
+info: WittABC/Project11/InitialH16.lean:226:0: 'WittABC.Project11.InitialH16.sharpForms_of_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/InitialH16.lean:227:0: 'WittABC.Project11.InitialH16.sharpForms_of_estimated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2908/2928] Replayed WittABC.Project11.ComparisonH16
+info: WittABC/Project11/ComparisonH16.lean:50:0: 'WittABC.Project11.Signed.sharpForms_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4033/4068] Replayed WittABC.TensorTransfer.T2Gain
+info: WittABC/TensorTransfer/T2Gain.lean:52:0: 'WittABC.TensorTransfer.activationContradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4044/4068] Replayed WittABC.TensorTransfer.T2Activation
+info: WittABC/TensorTransfer/T2Activation.lean:103:0: 'WittABC.TensorTransfer.activationGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Activation.lean:104:0: 'WittABC.TensorTransfer.activationGainConcrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4045/4068] Replayed WittABC.TensorTransfer.PriceGeometry
+info: WittABC/TensorTransfer/PriceGeometry.lean:108:0: 'WittABC.StackPrice.leg_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceGeometry.lean:109:0: 'WittABC.StackPrice.leg_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceGeometry.lean:110:0: 'WittABC.StackPrice.unitLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceGeometry.lean:111:0: 'WittABC.StackPrice.straightLengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceGeometry.lean:112:0: 'WittABC.StackPrice.slopingLengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceGeometry.lean:113:0: 'WittABC.StackPrice.leg_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceGeometry.lean:114:0: 'WittABC.StackPrice.extendBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceGeometry.lean:115:0: 'WittABC.StackPrice.halfByCopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceGeometry.lean:116:0: 'WittABC.StackPrice.effectiveLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4046/4068] Replayed WittABC.TensorTransfer.PricePlacement
+info: WittABC/TensorTransfer/PricePlacement.lean:84:0: 'WittABC.StackPrice.pointDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PricePlacement.lean:85:0: 'WittABC.StackPrice.pointBlend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PricePlacement.lean:86:0: 'WittABC.StackPrice.sitesBlend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PricePlacement.lean:87:0: 'WittABC.StackPrice.pullConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PricePlacement.lean:88:0: 'WittABC.StackPrice.distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PricePlacement.lean:89:0: 'WittABC.StackPrice.flatDistances' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PricePlacement.lean:90:0: 'WittABC.StackPrice.slopeDistances' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PricePlacement.lean:91:0: 'WittABC.StackPrice.farDistances' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4061/4117] Replayed WittABC.TensorTransfer.PriceStack
+info: WittABC/TensorTransfer/PriceStack.lean:155:0: 'WittABC.StackPrice.carrierCopied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceStack.lean:156:0: 'WittABC.StackPrice.carrierBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceStack.lean:157:0: 'WittABC.StackPrice.valueConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceStack.lean:158:0: 'WittABC.StackPrice.logSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceStack.lean:159:0: 'WittABC.StackPrice.valueUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceStack.lean:160:0: 'WittABC.StackPrice.carrierFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceStack.lean:161:0: 'WittABC.StackPrice.carrierWire' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceStack.lean:162:0: 'WittABC.StackPrice.carrierNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceStack.lean:163:0: 'WittABC.StackPrice.projectBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4062/4117] Replayed WittABC.TensorTransfer.PriceDirection
+info: WittABC/TensorTransfer/PriceDirection.lean:78:0: 'WittABC.StackPrice.stackUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceDirection.lean:79:0: 'WittABC.StackPrice.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceDirection.lean:80:0: 'WittABC.StackPrice.directionalStack' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4071/4117] Replayed WittABC.TensorTransfer.PriceCopy
+info: WittABC/TensorTransfer/PriceCopy.lean:86:0: 'WittABC.StackPrice.relocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceCopy.lean:87:0: 'WittABC.StackPrice.copyLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceCopy.lean:88:0: 'WittABC.StackPrice.copyRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4072/4117] Replayed WittABC.TensorTransfer.PriceHalf
+info: WittABC/TensorTransfer/PriceHalf.lean:82:0: 'WittABC.StackPrice.carrierHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceHalf.lean:83:0: 'WittABC.StackPrice.stackHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceHalf.lean:84:0: 'WittABC.StackPrice.effectiveStack' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4081/4117] Replayed WittABC.TensorTransfer.PriceArray
+info: WittABC/TensorTransfer/PriceArray.lean:148:0: 'WittABC.StackPrice.arrayMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceArray.lean:149:0: 'WittABC.StackPrice.arrayCopied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceArray.lean:150:0: 'WittABC.StackPrice.balancedTuples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceArray.lean:151:0: 'WittABC.StackPrice.sizeTuples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceArray.lean:152:0: 'WittABC.StackPrice.leftInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceArray.lean:153:0: 'WittABC.StackPrice.transportInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceArray.lean:154:0: 'WittABC.StackPrice.arrayBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceArray.lean:155:0: 'WittABC.StackPrice.arrayDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceArray.lean:156:0: 'WittABC.StackPrice.arrayPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4084/4117] Replayed WittABC.TensorTransfer.PriceProbe
+info: WittABC/TensorTransfer/PriceProbe.lean:75:0: 'WittABC.StackPrice.probeRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceProbe.lean:76:0: 'WittABC.StackPrice.subtractRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceProbe.lean:77:0: 'WittABC.StackPrice.prefixRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4085/4117] Replayed WittABC.TensorTransfer.PricePrefix
+info: WittABC/TensorTransfer/PricePrefix.lean:90:0: 'WittABC.StackPrice.integralMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PricePrefix.lean:91:0: 'WittABC.StackPrice.integralPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PricePrefix.lean:92:0: 'WittABC.StackPrice.prefixPrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4089/4117] Replayed WittABC.TensorTransfer.T2Blocks
+info: WittABC/TensorTransfer/T2Blocks.lean:112:0: 'WittABC.TensorTransfer.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Blocks.lean:113:0: 'WittABC.TensorTransfer.projectionZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Blocks.lean:114:0: 'WittABC.TensorTransfer.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Blocks.lean:115:0: 'WittABC.TensorTransfer.matrixTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4090/4117] Replayed WittABC.TensorTransfer.T2Common
+info: WittABC/TensorTransfer/T2Common.lean:51:0: 'WittABC.TensorTransfer.commonTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4091/4117] Replayed WittABC.TensorTransfer.T2Refine
+info: WittABC/TensorTransfer/T2Refine.lean:72:0: 'WittABC.TensorTransfer.kept_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Refine.lean:73:0: 'WittABC.TensorTransfer.slot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Refine.lean:74:0: 'WittABC.TensorTransfer.refined_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4092/4117] Replayed WittABC.TensorTransfer.T2Masks
+info: WittABC/TensorTransfer/T2Masks.lean:114:0: 'WittABC.TensorTransfer.Masks.feed_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Masks.lean:115:0: 'WittABC.TensorTransfer.Masks.read_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Masks.lean:116:0: 'WittABC.TensorTransfer.Masks.maskedTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Masks.lean:160:0: 'WittABC.TensorTransfer.Masks.refineError' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4093/4117] Replayed WittABC.TensorTransfer.T2Recovery
+info: WittABC/TensorTransfer/T2Recovery.lean:28:0: 'WittABC.TensorTransfer.recovery_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4094/4117] Replayed WittABC.TensorTransfer.PriceResidue
+info: WittABC/TensorTransfer/PriceResidue.lean:82:0: 'WittABC.StackPrice.maskReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceResidue.lean:83:0: 'WittABC.StackPrice.decoderPull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceResidue.lean:84:0: 'WittABC.StackPrice.testBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceResidue.lean:85:0: 'WittABC.StackPrice.selectPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4098/4117] Replayed WittABC.TensorTransfer.PriceWidth
+info: WittABC/TensorTransfer/PriceWidth.lean:109:0: 'WittABC.StackPrice.siteSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceWidth.lean:110:0: 'WittABC.StackPrice.siteSupportIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceWidth.lean:111:0: 'WittABC.StackPrice.widthIncrement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceWidth.lean:112:0: 'WittABC.StackPrice.partialBonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceWidth.lean:113:0: 'WittABC.StackPrice.widthFormulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4099/4117] Replayed WittABC.TensorTransfer.PriceSharp
+info: WittABC/TensorTransfer/PriceSharp.lean:77:0: 'WittABC.StackPrice.diagonalPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceSharp.lean:78:0: 'WittABC.StackPrice.diagonalBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceSharp.lean:79:0: 'WittABC.StackPrice.halfSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4100/4117] Replayed WittABC.TensorTransfer.T2Savings
+info: WittABC/TensorTransfer/T2Savings.lean:112:0: 'WittABC.TensorTransfer.Design.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Savings.lean:113:0: 'WittABC.TensorTransfer.Design.common_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Savings.lean:114:0: 'WittABC.TensorTransfer.Design.time_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Savings.lean:115:0: 'WittABC.TensorTransfer.Design.common_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Savings.lean:116:0: 'WittABC.TensorTransfer.Design.individual_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Savings.lean:117:0: 'WittABC.TensorTransfer.Design.wordSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4101/4117] Replayed WittABC.TensorTransfer.PriceBounds
+info: WittABC/TensorTransfer/PriceBounds.lean:100:0: 'WittABC.StackPrice.excessLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceBounds.lean:101:0: 'WittABC.StackPrice.fullExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceBounds.lean:102:0: 'WittABC.StackPrice.threeExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceBounds.lean:103:0: 'WittABC.StackPrice.designGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceBounds.lean:104:0: 'WittABC.StackPrice.designWidths' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4103/4117] Replayed WittABC.TensorTransfer.PriceMarked
+info: WittABC/TensorTransfer/PriceMarked.lean:147:0: 'WittABC.StackPrice.markedDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceMarked.lean:148:0: 'WittABC.StackPrice.spikeAbv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceMarked.lean:149:0: 'WittABC.StackPrice.markedMenu' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4105/4117] Replayed WittABC.TensorTransfer.T2Budget
+info: WittABC/TensorTransfer/T2Budget.lean:122:0: 'WittABC.TensorTransfer.Design.Pattern.loss_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Budget.lean:123:0: 'WittABC.TensorTransfer.Design.pattern_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Budget.lean:124:0: 'WittABC.TensorTransfer.Design.error_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Budget.lean:126:0: 'WittABC.TensorTransfer.packet_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Budget.lean:127:0: 'WittABC.TensorTransfer.routed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4107/4154] Replayed WittABC.TensorTransfer.PriceLaw
+info: WittABC/TensorTransfer/PriceLaw.lean:47:0: 'WittABC.StackPrice.stackLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4108/4154] Replayed WittABC.TensorTransfer.PriceStep
+info: WittABC/TensorTransfer/PriceStep.lean:135:0: 'WittABC.StackPrice.widthAllowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceStep.lean:136:0: 'WittABC.StackPrice.waveCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceStep.lean:137:0: 'WittABC.StackPrice.priceStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4109/4154] Replayed WittABC.TensorTransfer.PriceFees
+info: WittABC/TensorTransfer/PriceFees.lean:76:0: 'WittABC.StackPrice.formatSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceFees.lean:77:0: 'WittABC.StackPrice.markedSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4110/4154] Replayed WittABC.TensorTransfer.PriceJump
+info: WittABC/TensorTransfer/PriceJump.lean:84:0: 'WittABC.StackPrice.priceJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4129/4154] Replayed WittABC.TensorTransfer.T2Rectangle
+info: WittABC/TensorTransfer/T2Rectangle.lean:130:0: 'WittABC.TensorTransfer.Rectangle.map_quad' depends on axioms: [propext, Quot.sound]
+info: WittABC/TensorTransfer/T2Rectangle.lean:131:0: 'WittABC.TensorTransfer.Rectangle.cheap_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Rectangle.lean:132:0: 'WittABC.TensorTransfer.Rectangle.cheap_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Rectangle.lean:133:0: 'WittABC.TensorTransfer.Rectangle.cheap_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Rectangle.lean:134:0: 'WittABC.TensorTransfer.Rectangle.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Rectangle.lean:135:0: 'WittABC.TensorTransfer.Rectangle.shortened' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4130/4154] Replayed WittABC.TensorTransfer.T2Factors
+info: WittABC/TensorTransfer/T2Factors.lean:102:0: 'WittABC.TensorTransfer.Design.Pattern.sumLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Factors.lean:103:0: 'WittABC.TensorTransfer.Design.Pattern.sumH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Factors.lean:104:0: 'WittABC.TensorTransfer.Design.Pattern.sumV' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Factors.lean:105:0: 'WittABC.TensorTransfer.Design.Pattern.horizontalRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Factors.lean:106:0: 'WittABC.TensorTransfer.Design.Pattern.verticalRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Factors.lean:108:0: 'WittABC.TensorTransfer.rankProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Factors.lean:109:0: 'WittABC.TensorTransfer.rankProductExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4131/4154] Replayed WittABC.TensorTransfer.T2Route
+info: WittABC/TensorTransfer/T2Route.lean:60:0: 'WittABC.TensorTransfer.Rectangle.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Route.lean:123:0: 'WittABC.TensorTransfer.Design.signedError' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Route.lean:125:0: 'WittABC.TensorTransfer.cheapInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4132/4154] Replayed WittABC.TensorTransfer.T2Full
+info: WittABC/TensorTransfer/T2Full.lean:92:0: 'WittABC.TensorTransfer.Masks.fullTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4133/4154] Replayed WittABC.TensorTransfer.PriceTest
+info: WittABC/TensorTransfer/PriceTest.lean:94:0: 'WittABC.StackPrice.arrayTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4354/4380] Built WittABC.Campana.DegreesExtra (42s)
+info: WittABC/Campana/DegreesExtra.lean:76:0: 'WittABC.Campana.Extra.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/DegreesExtra.lean:77:0: 'WittABC.Campana.Extra.Row.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/DegreesExtra.lean:78:0: 'WittABC.Campana.Extra.second_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/DegreesExtra.lean:79:0: 'WittABC.Campana.Extra.discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/DegreesExtra.lean:80:0: 'WittABC.Campana.Extra.unit_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/DegreesExtra.lean:81:0: 'WittABC.Campana.Extra.second_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4367/4391] Built WittABC.Campana.WeightsExtra (11s)
+info: WittABC/Campana/WeightsExtra.lean:115:0: 'WittABC.Campana.Extra.log_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/WeightsExtra.lean:116:0: 'WittABC.Campana.Extra.lifted_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/WeightsExtra.lean:117:0: 'WittABC.Campana.Extra.lifted_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4438/4476] Built WittABC.Campana.SumExtra (11s)
+info: WittABC/Campana/SumExtra.lean:89:0: 'WittABC.Campana.Extra.Assembly.motion_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/SumExtra.lean:90:0: 'WittABC.Campana.Extra.Assembly.rel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/SumExtra.lean:91:0: 'WittABC.Campana.Extra.Assembly.motion_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/SumExtra.lean:92:0: 'WittABC.Campana.Extra.Assembly.rel_slot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/SumExtra.lean:93:0: 'WittABC.Campana.Extra.Assembly.sum_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4612/4676] Replayed WittABC.H16.PrimitiveLift
+info: WittABC/H16/PrimitiveLift.lean:66:0: 'WittABC.H16.copCongr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveLift.lean:67:0: 'WittABC.H16.dvdCongr' depends on axioms: [propext]
+info: WittABC/H16/PrimitiveLift.lean:68:0: 'WittABC.H16.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveLift.lean:69:0: 'WittABC.H16.rep' depends on axioms: [propext, Quot.sound]
+info: WittABC/H16/PrimitiveLift.lean:70:0: 'WittABC.H16.lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4613/4676] Replayed WittABC.H16.PrimitiveLinear
+info: WittABC/H16/PrimitiveLinear.lean:62:0: 'WittABC.H16.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveLinear.lean:63:0: 'WittABC.H16.bezoutLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveLinear.lean:64:0: 'WittABC.H16.sumLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4614/4676] Replayed WittABC.H16.PrimitiveHigh
+info: WittABC/H16/PrimitiveHigh.lean:68:0: 'WittABC.H16.entry_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveHigh.lean:69:0: 'WittABC.H16.highCongr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveHigh.lean:70:0: 'WittABC.H16.highPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveHigh.lean:71:0: 'WittABC.H16.highLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4615/4676] Replayed WittABC.H16.PrimitivePowers
+info: WittABC/H16/PrimitivePowers.lean:131:0: 'WittABC.H16.modEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitivePowers.lean:132:0: 'WittABC.H16.divEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitivePowers.lean:133:0: 'WittABC.H16.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitivePowers.lean:134:0: 'WittABC.H16.auxPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitivePowers.lean:135:0: 'WittABC.H16.lowRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4616/4676] Replayed WittABC.H16.PrimitiveDigits
+info: WittABC/H16/PrimitiveDigits.lean:91:0: 'WittABC.H16.readReduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveDigits.lean:92:0: 'WittABC.H16.readShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveDigits.lean:93:0: 'WittABC.H16.shiftCongr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveDigits.lean:94:0: 'WittABC.H16.shiftBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4617/4676] Replayed WittABC.H16.PrimitiveHeight
+info: WittABC/H16/PrimitiveHeight.lean:101:0: 'WittABC.H16.digitSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveHeight.lean:102:0: 'WittABC.H16.modulusLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveHeight.lean:103:0: 'WittABC.H16.digitHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4618/4676] Replayed WittABC.H16.EncodingNodes
+info: WittABC/H16/EncodingNodes.lean:110:0: 'WittABC.H16.Encoding.sample_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:111:0: 'WittABC.H16.Encoding.entryPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:112:0: 'WittABC.H16.Encoding.degree_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:113:0: 'WittABC.H16.Encoding.atNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:114:0: 'WittABC.H16.Encoding.atSelf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:115:0: 'WittABC.H16.Encoding.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:116:0: 'WittABC.H16.Encoding.lowerDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:117:0: 'WittABC.H16.Encoding.atZero_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:194:0: 'WittABC.H16.Encoding.byCoeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:195:0: 'WittABC.H16.Encoding.factor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:196:0: 'WittABC.H16.Encoding.factor_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:197:0: 'WittABC.H16.Encoding.det_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:198:0: 'WittABC.H16.Encoding.det_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingNodes.lean:199:0: 'WittABC.H16.Encoding.det_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4619/4676] Replayed WittABC.H16.EncodingCost
+info: WittABC/H16/EncodingCost.lean:130:0: 'WittABC.H16.Encoding.bound_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCost.lean:131:0: 'WittABC.H16.Encoding.bound_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCost.lean:132:0: 'WittABC.H16.Encoding.bound_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCost.lean:133:0: 'WittABC.H16.Encoding.scale_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCost.lean:134:0: 'WittABC.H16.Encoding.entry_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCost.lean:135:0: 'WittABC.H16.Encoding.rowCost_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCost.lean:136:0: 'WittABC.H16.Encoding.rowCost_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4620/4676] Replayed WittABC.H16.PolarLabels
+info: WittABC/H16/PolarLabels.lean:41:0: 'WittABC.H16.Polar.labelCongr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PolarLabels.lean:42:0: 'WittABC.H16.Polar.labelDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PolarLabels.lean:43:0: 'WittABC.H16.Polar.rowBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PolarLabels.lean:44:0: 'WittABC.H16.Polar.centerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4621/4676] Replayed WittABC.H16.DecoderJetTaylor
+info: WittABC/H16/DecoderJetTaylor.lean:86:0: 'WittABC.H16.DecoderJet.mul_coeff_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetTaylor.lean:87:0: 'WittABC.H16.DecoderJet.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetTaylor.lean:88:0: 'WittABC.H16.DecoderJet.ordinary_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetTaylor.lean:89:0: 'WittABC.H16.DecoderJet.reassemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4622/4676] Replayed WittABC.H16.PolarMinor
+info: WittABC/H16/PolarMinor.lean:72:0: 'WittABC.H16.Polar.Minor.degree_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PolarMinor.lean:73:0: 'WittABC.H16.Polar.Minor.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PolarMinor.lean:74:0: 'WittABC.H16.Polar.Minor.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PolarMinor.lean:75:0: 'WittABC.H16.Polar.Minor.rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4623/4676] Replayed WittABC.H16.DecoderJetSupports
+info: WittABC/H16/DecoderJetSupports.lean:143:0: 'WittABC.H16.DecoderJet.decode_of_readable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetSupports.lean:144:0: 'WittABC.H16.DecoderJet.filter_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetSupports.lean:145:0: 'WittABC.H16.DecoderJet.readable_of_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetSupports.lean:146:0: 'WittABC.H16.DecoderJet.collapse_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetSupports.lean:147:0: 'WittABC.H16.DecoderJet.code_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetSupports.lean:148:0: 'WittABC.H16.DecoderJet.repeat_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4624/4676] Replayed WittABC.H16.DecoderSeparator
+info: WittABC/H16/DecoderSeparator.lean:63:0: 'WittABC.H16.Direct.separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderSeparator.lean:64:0: 'WittABC.H16.Direct.isolated_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4625/4676] Replayed WittABC.TensorTransfer.T2Routing
+info: WittABC/TensorTransfer/T2Routing.lean:96:0: 'WittABC.TensorTransfer.Rectangle.via_res' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Routing.lean:168:0: 'WittABC.TensorTransfer.Masks.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Routing.lean:205:0: 'WittABC.TensorTransfer.Masks.restrict_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Routing.lean:236:0: 'WittABC.TensorTransfer.Masks.termBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/T2Routing.lean:329:0: 'WittABC.TensorTransfer.Masks.testFromCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4626/4676] Replayed WittABC.H16.DecoderCostStack
+info: WittABC/H16/DecoderCostStack.lean:62:0: 'WittABC.H16.DecoderCost.stack_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4627/4676] Replayed WittABC.H16.DecoderJetWitt
+info: WittABC/H16/DecoderJetWitt.lean:124:0: 'WittABC.H16.DecoderJet.truncate_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetWitt.lean:125:0: 'WittABC.H16.DecoderJet.witt_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetWitt.lean:126:0: 'WittABC.H16.DecoderJet.shifted_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetWitt.lean:127:0: 'WittABC.H16.DecoderJet.shifted_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetWitt.lean:128:0: 'WittABC.H16.DecoderJet.truncate_substitution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetWitt.lean:129:0: 'WittABC.H16.DecoderJet.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4628/4676] Replayed WittABC.H16.EncodingRank
+info: WittABC/H16/EncodingRank.lean:119:0: 'WittABC.H16.Encoding.project_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingRank.lean:120:0: 'WittABC.H16.Encoding.rank_of_spaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingRank.lean:121:0: 'WittABC.H16.Encoding.projected_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingRank.lean:122:0: 'WittABC.H16.Encoding.rank_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingRank.lean:123:0: 'WittABC.H16.Encoding.full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4629/4676] Replayed WittABC.H16.EncodingOverlap
+info: WittABC/H16/EncodingOverlap.lean:97:0: 'WittABC.H16.Encoding.vand_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingOverlap.lean:98:0: 'WittABC.H16.Encoding.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingOverlap.lean:99:0: 'WittABC.H16.Encoding.independent_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingOverlap.lean:100:0: 'WittABC.H16.Encoding.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4632/4747] Replayed WittABC.TensorTransfer.PriceCommon
+info: WittABC/TensorTransfer/PriceCommon.lean:36:0: 'WittABC.StackPrice.balancedEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceCommon.lean:37:0: 'WittABC.StackPrice.commonPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/TensorTransfer/PriceCommon.lean:127:0: 'WittABC.StackPrice.singleJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4633/4747] Replayed WittABC.ABC.ArrayPrefixes
+info: WittABC/ABC/ArrayPrefixes.lean:272:0: 'WittABC.StackPrice.array_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4635/4747] Replayed WittABC.H16.PrimitiveValues
+info: WittABC/H16/PrimitiveValues.lean:105:0: 'WittABC.H16.assembled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PrimitiveValues.lean:106:0: 'WittABC.H16.valueRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4636/4747] Replayed WittABC.H16.Primitive
+info: WittABC/H16/Primitive.lean:99:0: 'WittABC.H16.primitiveTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/Primitive.lean:100:0: 'WittABC.H16.primitiveReplacements61' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/Primitive.lean:101:0: 'WittABC.H16.primitiveReplacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/Primitive.lean:102:0: 'WittABC.H16.replacements' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/Primitive.lean:103:0: 'WittABC.H16.primitiveFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4637/4747] Replayed WittABC.H16.EncodingCorrection
+info: WittABC/H16/EncodingCorrection.lean:142:0: 'WittABC.H16.Encoding.red_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCorrection.lean:143:0: 'WittABC.H16.Encoding.red_H_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCorrection.lean:144:0: 'WittABC.H16.Encoding.det_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCorrection.lean:145:0: 'WittABC.H16.Encoding.red_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCorrection.lean:146:0: 'WittABC.H16.Encoding.correction_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCorrection.lean:147:0: 'WittABC.H16.Encoding.correction_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCorrection.lean:148:0: 'WittABC.H16.Encoding.correction_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCorrection.lean:149:0: 'WittABC.H16.Encoding.correction_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCorrection.lean:150:0: 'WittABC.H16.Encoding.corrected_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingCorrection.lean:151:0: 'WittABC.H16.Encoding.corrected_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4638/4747] Replayed WittABC.H16.EncodingArray
+info: WittABC/H16/EncodingArray.lean:108:0: 'WittABC.H16.Encoding.word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingArray.lean:109:0: 'WittABC.H16.Encoding.red_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingArray.lean:110:0: 'WittABC.H16.Encoding.word_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingArray.lean:111:0: 'WittABC.H16.Encoding.integer_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingArray.lean:112:0: 'WittABC.H16.Encoding.product_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingArray.lean:113:0: 'WittABC.H16.Encoding.array_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingArray.lean:114:0: 'WittABC.H16.Encoding.array_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingArray.lean:115:0: 'WittABC.H16.Encoding.array_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4639/4747] Replayed WittABC.H16.VariableFocus
+info: WittABC/H16/VariableFocus.lean:216:0: 'WittABC.StackPrice.ResidueData.visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/VariableFocus.lean:217:0: 'WittABC.StackPrice.visible_variable_focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/VariableFocus.lean:218:0: 'WittABC.StackPrice.variable_focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4640/4747] Replayed WittABC.H16.DecoderCostLocal
+info: WittABC/H16/DecoderCostLocal.lean:136:0: 'WittABC.H16.DecoderCost.cuts_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderCostLocal.lean:137:0: 'WittABC.H16.DecoderCost.splitChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderCostLocal.lean:138:0: 'WittABC.H16.DecoderCost.vert_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4641/4747] Replayed WittABC.H16.DecoderCostSlots
+info: WittABC/H16/DecoderCostSlots.lean:135:0: 'WittABC.H16.DecoderCost.full_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4642/4747] Replayed WittABC.H16.DecoderCostCuts
+info: WittABC/H16/DecoderCostCuts.lean:111:0: 'WittABC.H16.DecoderCost.cutRanks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4643/4747] Replayed WittABC.H16.DecoderCost
+info: WittABC/H16/DecoderCost.lean:77:0: 'WittABC.H16.DecoderCost.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4644/4747] Replayed WittABC.H16.DecoderJetAction
+info: WittABC/H16/DecoderJetAction.lean:107:0: 'WittABC.H16.DecoderJet.assemble_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetAction.lean:108:0: 'WittABC.H16.DecoderJet.column_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetAction.lean:109:0: 'WittABC.H16.DecoderJet.decode_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4645/4747] Replayed WittABC.H16.DecoderCostPath
+info: WittABC/H16/DecoderCostPath.lean:60:0: 'WittABC.H16.DecoderCost.splitPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4646/4747] Replayed WittABC.H16.EncodingInterpolation
+info: WittABC/H16/EncodingInterpolation.lean:153:0: 'WittABC.H16.Encoding.output_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingInterpolation.lean:154:0: 'WittABC.H16.Encoding.input_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingInterpolation.lean:155:0: 'WittABC.H16.Encoding.jet_mul_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingInterpolation.lean:156:0: 'WittABC.H16.Encoding.assembled_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingInterpolation.lean:157:0: 'WittABC.H16.Encoding.interpolation_from_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4647/4747] Replayed WittABC.H16.EncodingBlocks
+info: WittABC/H16/EncodingBlocks.lean:98:0: 'WittABC.H16.Encoding.rank_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingBlocks.lean:99:0: 'WittABC.H16.Encoding.rank_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingBlocks.lean:100:0: 'WittABC.H16.Encoding.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingBlocks.lean:101:0: 'WittABC.H16.Encoding.red_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingBlocks.lean:102:0: 'WittABC.H16.Encoding.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingBlocks.lean:103:0: 'WittABC.H16.Encoding.rank_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4648/4747] Replayed WittABC.H16.EncodingPad
+info: WittABC/H16/EncodingPad.lean:101:0: 'WittABC.H16.Encoding.repair_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingPad.lean:102:0: 'WittABC.H16.Encoding.encoded_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingPad.lean:103:0: 'WittABC.H16.Encoding.encoded_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingPad.lean:104:0: 'WittABC.H16.Encoding.rank_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingPad.lean:105:0: 'WittABC.H16.Encoding.rank_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingPad.lean:106:0: 'WittABC.H16.Encoding.encoded_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4649/4747] Replayed WittABC.H16.EncodingRepair
+info: WittABC/H16/EncodingRepair.lean:100:0: 'WittABC.H16.Encoding.rank_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingRepair.lean:101:0: 'WittABC.H16.Encoding.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingRepair.lean:102:0: 'WittABC.H16.Encoding.transfer_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingRepair.lean:103:0: 'WittABC.H16.Encoding.fixedShift_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingRepair.lean:104:0: 'WittABC.H16.Encoding.path_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4650/4747] Replayed WittABC.H16.EncodingSizes
+info: WittABC/H16/EncodingSizes.lean:83:0: 'WittABC.H16.Encoding.slot_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingSizes.lean:84:0: 'WittABC.H16.Encoding.repair_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingSizes.lean:85:0: 'WittABC.H16.Encoding.path_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/EncodingSizes.lean:86:0: 'WittABC.H16.Encoding.replacement_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4655/4747] Replayed WittABC.Project11.MeshIntegralBasic
+info: WittABC/Project11/MeshIntegralBasic.lean:200:0: 'WittABC.Project11.MeshIntegral.Span.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:201:0: 'WittABC.Project11.MeshIntegral.Span.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:202:0: 'WittABC.Project11.MeshIntegral.Span.of_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:203:0: 'WittABC.Project11.MeshIntegral.Span.of_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:204:0: 'WittABC.Project11.MeshIntegral.Span.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:205:0: 'WittABC.Project11.MeshIntegral.Span.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:206:0: 'WittABC.Project11.MeshIntegral.Span.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:207:0: 'WittABC.Project11.MeshIntegral.Span.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:208:0: 'WittABC.Project11.MeshIntegral.Span.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:209:0: 'WittABC.Project11.MeshIntegral.Span.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:210:0: 'WittABC.Project11.MeshIntegral.Span.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:211:0: 'WittABC.Project11.MeshIntegral.Span.switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:212:0: 'WittABC.Project11.MeshIntegral.Span.integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralBasic.lean:213:0: 'WittABC.Project11.MeshIntegral.mesh_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4656/4747] Replayed WittABC.Project11.DistributionSeries
+info: WittABC/Project11/DistributionSeries.lean:71:0: 'WittABC.Project11.Distribution.quintic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionSeries.lean:72:0: 'WittABC.Project11.Distribution.shifted_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4657/4747] Replayed WittABC.Project11.ShapeNumbers
+info: WittABC/Project11/ShapeNumbers.lean:83:0: 'WittABC.Project11.ShapeH16.exp_chi₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:84:0: 'WittABC.Project11.ShapeH16.exp_psi₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:85:0: 'WittABC.Project11.ShapeH16.exp_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:86:0: 'WittABC.Project11.ShapeH16.exp_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:87:0: 'WittABC.Project11.ShapeH16.exp_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:88:0: 'WittABC.Project11.ShapeH16.exp_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:89:0: 'WittABC.Project11.ShapeH16.exp_outer_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:90:0: 'WittABC.Project11.ShapeH16.exp_outer_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:91:0: 'WittABC.Project11.ShapeH16.exp_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:92:0: 'WittABC.Project11.ShapeH16.exp_loose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:93:0: 'WittABC.Project11.ShapeH16.exp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:94:0: 'WittABC.Project11.ShapeH16.exp_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeNumbers.lean:95:0: 'WittABC.Project11.ShapeH16.exp_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4658/4747] Replayed WittABC.Project11.DistributionFinite
+info: WittABC/Project11/DistributionFinite.lean:157:0: 'WittABC.Project11.Distribution.cdf_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionFinite.lean:158:0: 'WittABC.Project11.Distribution.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionFinite.lean:160:0: 'WittABC.Project11.Distribution.F_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionFinite.lean:161:0: 'WittABC.Project11.Distribution.F_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionFinite.lean:162:0: 'WittABC.Project11.Distribution.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionFinite.lean:163:0: 'WittABC.Project11.Distribution.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4659/4747] Replayed WittABC.Project11.MomentH16
+warning: WittABC/Project11/MomentH16.lean:25:66: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: WittABC/Project11/MomentH16.lean:41:66: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [4660/4747] Replayed WittABC.H16.Selected
+info: WittABC/H16/Selected.lean:117:0: 'WittABC.H16.probes_from_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4664/4747] Replayed WittABC.H16.DecoderBudget
+info: WittABC/H16/DecoderBudget.lean:102:0: 'WittABC.H16.decoder_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudget.lean:103:0: 'WittABC.H16.decoder_clocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudget.lean:164:0: 'WittABC.H16.decoder_intercept' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudget.lean:165:0: 'WittABC.H16.decoder_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudget.lean:236:0: 'WittABC.H16.decoder_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudget.lean:237:0: 'WittABC.H16.decoder_marking' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudget.lean:238:0: 'WittABC.H16.decoder_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4673/4747] Replayed WittABC.Project11.ShapeSeries
+info: WittABC/Project11/ShapeSeries.lean:96:0: 'WittABC.Project11.ShapeH16.loss_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeSeries.lean:97:0: 'WittABC.Project11.ShapeH16.quintic_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeSeries.lean:98:0: 'WittABC.Project11.ShapeH16.series_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4674/4747] Replayed WittABC.Project11.DistributionProfile
+info: WittABC/Project11/DistributionProfile.lean:90:0: 'WittABC.Project11.Distribution.profile_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4675/4747] Replayed WittABC.Project11.DistributionBounds
+info: WittABC/Project11/DistributionBounds.lean:135:0: 'WittABC.Project11.Distribution.ambient_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionBounds.lean:136:0: 'WittABC.Project11.Distribution.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionBounds.lean:168:0: 'WittABC.Project11.Distribution.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionBounds.lean:169:0: 'WittABC.Project11.Distribution.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionBounds.lean:171:0: 'WittABC.Project11.Distribution.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionBounds.lean:172:0: 'WittABC.Project11.Distribution.centre_arg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/DistributionBounds.lean:173:0: 'WittABC.Project11.Distribution.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4676/4747] Replayed WittABC.Project11.ShapeH16
+info: WittABC/Project11/ShapeH16.lean:150:0: 'WittABC.Project11.ShapeH16.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeH16.lean:151:0: 'WittABC.Project11.ShapeH16.middle_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeH16.lean:152:0: 'WittABC.Project11.ShapeH16.middle_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeH16.lean:153:0: 'WittABC.Project11.ShapeH16.middle_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeH16.lean:154:0: 'WittABC.Project11.ShapeH16.primary_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeH16.lean:155:0: 'WittABC.Project11.ShapeH16.upper_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeH16.lean:156:0: 'WittABC.Project11.ShapeH16.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeH16.lean:157:0: 'WittABC.Project11.ShapeH16.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/ShapeH16.lean:158:0: 'WittABC.Project11.ShapeH16.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4677/4747] Replayed WittABC.Project11.MomentBoundsH16
+info: WittABC/Project11/MomentBoundsH16.lean:119:0: 'WittABC.Project11.Moment.estimate_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4679/4747] Replayed WittABC.Project11.KernelPolyH16
+warning: WittABC/Project11/KernelPolyH16.lean:40:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WittABC/Project11/KernelPolyH16.lean:53:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WittABC/Project11/KernelPolyH16.lean:67:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: WittABC/Project11/KernelPolyH16.lean:73:0: 'WittABC.Project11.Moment.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4681/4747] Replayed WittABC.Project11.JointRound
+info: WittABC/Project11/JointRound.lean:122:0: 'WittABC.Project11.JointRound.slots_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointRound.lean:123:0: 'WittABC.Project11.JointRound.entry_val' depends on axioms: [propext]
+info: WittABC/Project11/JointRound.lean:124:0: 'WittABC.Project11.JointRound.entry_base' depends on axioms: [propext]
+info: WittABC/Project11/JointRound.lean:125:0: 'WittABC.Project11.JointRound.sum_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointRound.lean:126:0: 'WittABC.Project11.JointRound.reject_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointRound.lean:127:0: 'WittABC.Project11.JointRound.mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointRound.lean:128:0: 'WittABC.Project11.JointRound.reject_h16' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4682/4747] Replayed WittABC.Project11.JointRoundMass
+info: WittABC/Project11/JointRoundMass.lean:123:0: 'WittABC.Project11.JointRound.cover_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointRoundMass.lean:124:0: 'WittABC.Project11.JointRound.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointRoundMass.lean:125:0: 'WittABC.Project11.JointRound.rectangle_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointRoundMass.lean:126:0: 'WittABC.Project11.JointRound.rectangle_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointRoundMass.lean:127:0: 'WittABC.Project11.JointRound.mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointRoundMass.lean:128:0: 'WittABC.Project11.JointRound.mass_ennreal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointRoundMass.lean:129:0: 'WittABC.Project11.JointRound.event_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4683/4747] Replayed WittABC.Project11.AdaptedCharts
+info: WittABC/Project11/AdaptedCharts.lean:206:0: 'WittABC.Project11.Adapted.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/AdaptedCharts.lean:207:0: 'WittABC.Project11.Adapted.complement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/AdaptedCharts.lean:208:0: 'WittABC.Project11.Adapted.of_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4684/4747] Replayed WittABC.Project11.AdaptedCoefficients
+info: WittABC/Project11/AdaptedCoefficients.lean:266:0: 'WittABC.Project11.Adapted.slice_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/AdaptedCoefficients.lean:267:0: 'WittABC.Project11.Adapted.product_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4685/4747] Replayed WittABC.Project11.AdaptedPivots
+info: WittABC/Project11/AdaptedPivots.lean:131:0: 'WittABC.Project11.Adapted.pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/AdaptedPivots.lean:132:0: 'WittABC.Project11.Adapted.Pivots.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4686/4747] Replayed WittABC.Project11.AdaptedJoint
+info: WittABC/Project11/AdaptedJoint.lean:47:0: 'WittABC.Project11.Adapted.joint_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4687/4747] Replayed WittABC.Project11.AdaptedSlices
+info: WittABC/Project11/AdaptedSlices.lean:181:0: 'WittABC.Project11.Adapted.block_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/AdaptedSlices.lean:182:0: 'WittABC.Project11.Adapted.basis_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/AdaptedSlices.lean:183:0: 'WittABC.Project11.Adapted.slice_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/AdaptedSlices.lean:184:0: 'WittABC.Project11.Adapted.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4688/4747] Replayed WittABC.Project11.AdaptedDimension
+info: WittABC/Project11/AdaptedDimension.lean:207:0: 'WittABC.Project11.Adapted.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/AdaptedDimension.lean:208:0: 'WittABC.Project11.Adapted.standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/AdaptedDimension.lean:209:0: 'WittABC.Project11.Adapted.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4689/4747] Replayed WittABC.Project11.SquareEnergy
+info: WittABC/Project11/SquareEnergy.lean:203:0: 'WittABC.Project11.SquareH16.energy_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareEnergy.lean:204:0: 'WittABC.Project11.SquareH16.square_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareEnergy.lean:206:0: 'WittABC.Project11.SquareH16.z_homog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareEnergy.lean:207:0: 'WittABC.Project11.SquareH16.normal_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareEnergy.lean:208:0: 'WittABC.Project11.SquareH16.part_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareEnergy.lean:244:0: 'WittABC.Project11.SquareH16.psi_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareEnergy.lean:245:0: 'WittABC.Project11.SquareH16.psi_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareEnergy.lean:246:0: 'WittABC.Project11.SquareH16.psi_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4690/4747] Replayed WittABC.Project11.SquareGraded
+info: WittABC/Project11/SquareGraded.lean:134:0: 'WittABC.Project11.SquareH16.graded_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareGraded.lean:189:0: 'WittABC.Project11.SquareH16.Initial.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareGraded.lean:190:0: 'WittABC.Project11.SquareH16.Initial.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareGraded.lean:191:0: 'WittABC.Project11.SquareH16.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareGraded.lean:192:0: 'WittABC.Project11.SquareH16.Initial.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareGraded.lean:193:0: 'WittABC.Project11.SquareH16.init_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareGraded.lean:194:0: 'WittABC.Project11.SquareH16.Initial.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareGraded.lean:195:0: 'WittABC.Project11.SquareH16.Initial.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareGraded.lean:196:0: 'WittABC.Project11.SquareH16.firstPart_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareGraded.lean:197:0: 'WittABC.Project11.SquareH16.firstPart_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareGraded.lean:198:0: 'WittABC.Project11.SquareH16.square_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareGraded.lean:199:0: 'WittABC.Project11.SquareH16.square_grade_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4691/4747] Replayed WittABC.Project11.SquarePivots
+info: WittABC/Project11/SquarePivots.lean:95:0: 'WittABC.Project11.SquareH16.no_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4692/4747] Replayed WittABC.Project11.SquareFactors
+info: WittABC/Project11/SquareFactors.lean:141:0: 'WittABC.Project11.SquareH16.factor_homog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareFactors.lean:142:0: 'WittABC.Project11.SquareH16.qE' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareFactors.lean:143:0: 'WittABC.Project11.SquareH16.qScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareFactors.lean:144:0: 'WittABC.Project11.SquareH16.factor_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4693/4747] Replayed WittABC.Project11.SquareNormalize
+info: WittABC/Project11/SquareNormalize.lean:87:0: 'WittABC.Project11.SquareH16.normalize_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareNormalize.lean:88:0: 'WittABC.Project11.SquareH16.normalize_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareNormalize.lean:89:0: 'WittABC.Project11.SquareH16.power_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4694/4747] Replayed WittABC.Project11.SquareComparison
+info: WittABC/Project11/SquareComparison.lean:78:0: 'WittABC.Project11.SquareH16.rank_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4695/4747] Replayed WittABC.Project11.LaurentTaylor
+info: WittABC/Project11/LaurentTaylor.lean:94:0: 'WittABC.Project11.Laurent.Tay_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentTaylor.lean:95:0: 'WittABC.Project11.Laurent.Tay_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentTaylor.lean:96:0: 'WittABC.Project11.Laurent.Tay6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentTaylor.lean:97:0: 'WittABC.Project11.Laurent.Tay60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentTaylor.lean:98:0: 'WittABC.Project11.Laurent.tail_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentTaylor.lean:99:0: 'WittABC.Project11.Laurent.tail_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4696/4747] Replayed WittABC.Project11.LaurentExp
+info: WittABC/Project11/LaurentExp.lean:131:0: 'WittABC.Project11.Laurent.lowExp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentExp.lean:132:0: 'WittABC.Project11.Laurent.le_highExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4699/4747] Replayed WittABC.H16.DecoderBudgetSchedule
+info: WittABC/H16/DecoderBudgetSchedule.lean:120:0: 'WittABC.H16.decoder_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetSchedule.lean:121:0: 'WittABC.H16.decoder_box_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetSchedule.lean:122:0: 'WittABC.H16.decoder_box_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetSchedule.lean:123:0: 'WittABC.H16.decoder_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetSchedule.lean:170:0: 'WittABC.H16.decoder_sync_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetSchedule.lean:171:0: 'WittABC.H16.decoder_schedule_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetSchedule.lean:242:0: 'WittABC.H16.decoder_hub_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetSchedule.lean:243:0: 'WittABC.H16.decoder_first_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetSchedule.lean:244:0: 'WittABC.H16.decoder_input_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetSchedule.lean:274:0: 'WittABC.H16.decoder_schedule_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4700/4747] Replayed WittABC.H16.DecoderBudgetBoxes
+info: WittABC/H16/DecoderBudgetBoxes.lean:100:0: 'WittABC.H16.DecoderBox.width_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetBoxes.lean:101:0: 'WittABC.H16.DecoderBox.sum_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetBoxes.lean:102:0: 'WittABC.H16.DecoderBox.width_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetBoxes.lean:103:0: 'WittABC.H16.DecoderBox.width_coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetBoxes.lean:104:0: 'WittABC.H16.DecoderBox.log_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetBoxes.lean:143:0: 'WittABC.H16.decoder_grid_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetBoxes.lean:188:0: 'WittABC.H16.decoder_box_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4701/4747] Replayed WittABC.H16.DecoderJetInverse
+info: WittABC/H16/DecoderJetInverse.lean:99:0: 'WittABC.H16.DecoderJet.red_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetInverse.lean:100:0: 'WittABC.H16.DecoderJet.factor_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetInverse.lean:101:0: 'WittABC.H16.DecoderJet.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetInverse.lean:102:0: 'WittABC.H16.DecoderJet.inverse_at_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetInverse.lean:103:0: 'WittABC.H16.DecoderJet.eventually_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4702/4747] Replayed WittABC.H16.DecoderJetArithmetic
+info: WittABC/H16/DecoderJetArithmetic.lean:73:0: 'WittABC.H16.DecoderJet.decode_readable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetArithmetic.lean:74:0: 'WittABC.H16.DecoderJet.decode_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetArithmetic.lean:75:0: 'WittABC.H16.DecoderJet.error_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderJetArithmetic.lean:76:0: 'WittABC.H16.DecoderJet.h16_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4703/4747] Replayed WittABC.H16.DecoderIsolation
+info: WittABC/H16/DecoderIsolation.lean:107:0: 'WittABC.H16.Direct.scalar_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderIsolation.lean:108:0: 'WittABC.H16.Direct.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderIsolation.lean:109:0: 'WittABC.H16.Direct.decode_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4704/4747] Replayed WittABC.H16.Arithmetic
+info: WittABC/H16/Arithmetic.lean:62:0: 'WittABC.H16.arithmetic_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4705/4747] Replayed WittABC.H16.VariableArrays
+info: WittABC/H16/VariableArrays.lean:86:0: 'WittABC.H16.missing_focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4706/4747] Replayed WittABC.H16.DecoderRecovery
+info: WittABC/H16/DecoderRecovery.lean:73:0: 'WittABC.H16.Direct.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderRecovery.lean:74:0: 'WittABC.H16.Direct.recover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4707/4747] Replayed WittABC.H16.DecoderRange
+info: WittABC/H16/DecoderRange.lean:55:0: 'WittABC.H16.Direct.room_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderRange.lean:56:0: 'WittABC.H16.Direct.support_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4708/4747] Replayed WittABC.H16.DecoderAssembly
+info: WittABC/H16/DecoderAssembly.lean:106:0: 'WittABC.H16.Direct.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderAssembly.lean:107:0: 'WittABC.H16.Direct.zero_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4709/4747] Replayed WittABC.H16.DecoderResidue
+info: WittABC/H16/DecoderResidue.lean:136:0: 'WittABC.H16.Direct.scalar_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderResidue.lean:137:0: 'WittABC.H16.Direct.classical_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderResidue.lean:138:0: 'WittABC.H16.Direct.rate_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderResidue.lean:139:0: 'WittABC.H16.Direct.number_of_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderResidue.lean:140:0: 'WittABC.H16.Direct.residue_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4710/4747] Replayed WittABC.H16.DecoderBudgetFocus
+info: WittABC/H16/DecoderBudgetFocus.lean:95:0: 'WittABC.H16.visible_focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4711/4747] Replayed WittABC.H16.DecoderBudgetIdentity
+info: WittABC/H16/DecoderBudgetIdentity.lean:85:0: 'WittABC.H16.singleton_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderBudgetIdentity.lean:86:0: 'WittABC.H16.identity_focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4712/4747] Replayed WittABC.H16.DecoderMain
+info: WittABC/H16/DecoderMain.lean:62:0: 'WittABC.H16.Direct.h16_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4713/4747] Replayed WittABC.H16.DecoderCostRates
+info: WittABC/H16/DecoderCostRates.lean:115:0: 'WittABC.H16.DecoderCost.gridCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/DecoderCostRates.lean:116:0: 'WittABC.H16.DecoderCost.hubCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4714/4747] Replayed WittABC.H16.DecoderCostSchedule
+info: WittABC/H16/DecoderCostSchedule.lean:115:0: 'WittABC.H16.DecoderCost.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4715/4747] Replayed WittABC.H16.DecoderPackets
+info: WittABC/H16/DecoderPackets.lean:110:0: 'WittABC.H16.Direct.packet_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4716/4747] Replayed WittABC.H16.PolarGrid
+info: WittABC/H16/PolarGrid.lean:114:0: 'WittABC.H16.Polar.exactAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PolarGrid.lean:116:0: 'WittABC.H16.Polar.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/PolarGrid.lean:117:0: 'WittABC.H16.Polar.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4717/4747] Replayed WittABC.H16.Polar
+info: WittABC/H16/Polar.lean:104:0: 'WittABC.H16.Polar.retain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/H16/Polar.lean:105:0: 'WittABC.H16.Polar.h16_specialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4718/4747] Replayed WittABC.Project11.MeshIntegralShape
+info: WittABC/Project11/MeshIntegralShape.lean:110:0: 'WittABC.Project11.MeshIntegral.span_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralShape.lean:111:0: 'WittABC.Project11.MeshIntegral.clip_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralShape.lean:112:0: 'WittABC.Project11.MeshIntegral.span_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralShape.lean:113:0: 'WittABC.Project11.MeshIntegral.span_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4719/4747] Replayed WittABC.Project11.MeshIntegralTail
+info: WittABC/Project11/MeshIntegralTail.lean:99:0: 'WittABC.Project11.MeshIntegral.span_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralTail.lean:100:0: 'WittABC.Project11.MeshIntegral.credit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralTail.lean:101:0: 'WittABC.Project11.MeshIntegral.span_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4720/4747] Replayed WittABC.Project11.MeshIntegralH16
+info: WittABC/Project11/MeshIntegralH16.lean:95:0: 'WittABC.Project11.MeshIntegral.span_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralH16.lean:96:0: 'WittABC.Project11.MeshIntegral.span_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralH16.lean:97:0: 'WittABC.Project11.MeshIntegral.span_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralH16.lean:98:0: 'WittABC.Project11.MeshIntegral.span_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralH16.lean:99:0: 'WittABC.Project11.MeshIntegral.floorAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralH16.lean:100:0: 'WittABC.Project11.MeshIntegral.span_floorAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralH16.lean:101:0: 'WittABC.Project11.MeshIntegral.floor_sum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralH16.lean:102:0: 'WittABC.Project11.MeshIntegral.floor_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4721/4747] Replayed WittABC.Project11.MeshIntegralPieces
+info: WittABC/Project11/MeshIntegralPieces.lean:113:0: 'WittABC.Project11.MeshIntegral.floor_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4722/4747] Replayed WittABC.Project11.MeshIntegralClose
+info: WittABC/Project11/MeshIntegralClose.lean:100:0: 'WittABC.Project11.MeshIntegral.close_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralClose.lean:101:0: 'WittABC.Project11.MeshIntegral.upper_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralClose.lean:102:0: 'WittABC.Project11.MeshIntegral.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/MeshIntegralClose.lean:135:0: 'WittABC.Project11.MeshIntegral.estimated_from_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4723/4747] Replayed WittABC.Project11.JointIntegralH16
+info: WittABC/Project11/JointIntegralH16.lean:104:0: 'WittABC.Project11.Joint.pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4724/4747] Replayed WittABC.Project11.KernelBoundH16
+info: WittABC/Project11/KernelBoundH16.lean:97:0: 'WittABC.Project11.Moment.kernel_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4725/4747] Replayed WittABC.Project11.JointTiltH16
+warning: WittABC/Project11/JointTiltH16.lean:70:29: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: WittABC/Project11/JointTiltH16.lean:98:0: 'WittABC.Project11.Joint.inner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4726/4747] Replayed WittABC.Project11.JointExclusionH16
+info: WittABC/Project11/JointExclusionH16.lean:114:0: 'WittABC.Project11.Joint.credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4728/4747] Replayed WittABC.Project11.JointBoxH16
+info: WittABC/Project11/JointBoxH16.lean:123:0: 'WittABC.Project11.Joint.boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4729/4747] Replayed WittABC.Project11.JointOrderH16
+info: WittABC/Project11/JointOrderH16.lean:178:0: 'WittABC.Project11.Joint.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointOrderH16.lean:179:0: 'WittABC.Project11.Joint.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointOrderH16.lean:180:0: 'WittABC.Project11.Joint.all_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointOrderH16.lean:181:0: 'WittABC.Project11.Joint.run_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointOrderH16.lean:182:0: 'WittABC.Project11.Joint.sum_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4730/4747] Replayed WittABC.Project11.JointMassH16
+info: WittABC/Project11/JointMassH16.lean:68:0: 'WittABC.Project11.Joint.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/JointMassH16.lean:69:0: 'WittABC.Project11.Joint.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4731/4747] Replayed WittABC.Project11.SquareRestore
+info: WittABC/Project11/SquareRestore.lean:116:0: 'WittABC.Project11.SquareH16.restore_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareRestore.lean:117:0: 'WittABC.Project11.SquareH16.normalize_restored' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4732/4747] Replayed WittABC.Project11.SquareProfiles
+info: WittABC/Project11/SquareProfiles.lean:150:0: 'WittABC.Project11.SquareH16.sum_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareProfiles.lean:152:0: 'WittABC.Project11.SquareH16.output_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4733/4747] Replayed WittABC.Project11.SquareProduct
+info: WittABC/Project11/SquareProduct.lean:45:0: 'WittABC.Project11.SquareH16.product_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareProduct.lean:46:0: 'WittABC.Project11.SquareH16.pivot_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4734/4747] Replayed WittABC.Project11.SquareRank
+info: WittABC/Project11/SquareRank.lean:45:0: 'WittABC.Project11.SquareH16.rank_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/SquareRank.lean:60:0: 'WittABC.Project11.SquareH16.rank_h16' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4735/4747] Replayed WittABC.Project11.SharpIntegration
+info: WittABC/Project11/SharpIntegration.lean:28:0: 'WittABC.Project11.sharp_from_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4736/4747] Replayed WittABC.Project11.LaurentIntegral
+info: WittABC/Project11/LaurentIntegral.lean:113:0: 'WittABC.Project11.Laurent.bound_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentIntegral.lean:114:0: 'WittABC.Project11.Laurent.sums_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4737/4747] Replayed WittABC.Project11.LaurentLoss
+info: WittABC/Project11/LaurentLoss.lean:197:0: 'WittABC.Project11.Laurent.loss_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLoss.lean:198:0: 'WittABC.Project11.Laurent.loss0_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLoss.lean:199:0: 'WittABC.Project11.Laurent.loss1_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLoss.lean:200:0: 'WittABC.Project11.Laurent.loss0_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLoss.lean:201:0: 'WittABC.Project11.Laurent.loss1_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLoss.lean:202:0: 'WittABC.Project11.Laurent.H_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLoss.lean:203:0: 'WittABC.Project11.Laurent.H_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLoss.lean:205:0: 'WittABC.Project11.Laurent.loss_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4738/4747] Replayed WittABC.Project11.LaurentLists
+info: WittABC/Project11/LaurentLists.lean:151:0: 'WittABC.Project11.Laurent.list_lengths' does not depend on any axioms
+info: WittABC/Project11/LaurentLists.lean:152:0: 'WittABC.Project11.Laurent.total_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLists.lean:153:0: 'WittABC.Project11.Laurent.total_minusTau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLists.lean:154:0: 'WittABC.Project11.Laurent.total_lhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLists.lean:155:0: 'WittABC.Project11.Laurent.total_rhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLists.lean:156:0: 'WittABC.Project11.Laurent.total_posTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentLists.lean:157:0: 'WittABC.Project11.Laurent.total_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4739/4747] Replayed WittABC.Project11.LaurentCertificate
+info: WittABC/Project11/LaurentCertificate.lean:50:0: 'WittABC.Project11.Laurent.left_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/LaurentCertificate.lean:51:0: 'WittABC.Project11.Laurent.middle_check' depends on axioms: [propext]
+info: WittABC/Project11/LaurentCertificate.lean:52:0: 'WittABC.Project11.Laurent.negative_check' depends on axioms: [propext]
+info: WittABC/Project11/LaurentCertificate.lean:53:0: 'WittABC.Project11.Laurent.positive_check' depends on axioms: [propext]
+ℹ [4740/4747] Replayed WittABC.Project11.LaurentApprox
+info: WittABC/Project11/LaurentApprox.lean:157:0: 'WittABC.Project11.Laurent.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4741/4747] Replayed WittABC.Project11.HeightClosed
+info: WittABC/Project11/HeightClosed.lean:55:0: 'WittABC.Project11.Laurent.integral_h16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/HeightClosed.lean:56:0: 'WittABC.Project11.sharpFormsH16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/HeightClosed.lean:70:0: 'WittABC.Excess.H16Bound.heightClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4742/4747] Replayed WittABC.Project11.HeightMaximum
+info: WittABC/Project11/HeightMaximum.lean:33:0: 'WittABC.Excess.H16Bound.maximum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/HeightMaximum.lean:34:0: 'WittABC.Excess.H16Bound.heightMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4743/4747] Replayed WittABC.Project11.HeightComparisons
+warning: WittABC/Project11/HeightComparisons.lean:49:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: WittABC/Project11/HeightComparisons.lean:58:0: 'WittABC.Project11.Signed.enclosures_h16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Project11/HeightComparisons.lean:59:0: 'WittABC.Project11.Signed.original_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4744/4747] Built WittABC.Campana.ClosureExtra (16s)
+warning: WittABC/Campana/ClosureExtra.lean:85:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+info: WittABC/Campana/ClosureExtra.lean:89:0: 'WittABC.Campana.Extra.Assembly.sum_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/ClosureExtra.lean:90:0: 'WittABC.Campana.Extra.jetMembership' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4745/4747] Built WittABC.Campana.BoundsExtra (23s)
+info: WittABC/Campana/BoundsExtra.lean:144:0: 'WittABC.Campana.Extra.Row.cost' depends on axioms: [propext, Quot.sound]
+info: WittABC/Campana/BoundsExtra.lean:145:0: 'WittABC.Campana.Extra.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/BoundsExtra.lean:146:0: 'WittABC.Campana.Extra.placements' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/BoundsExtra.lean:147:0: 'WittABC.Campana.Extra.campana245' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/BoundsExtra.lean:148:0: 'WittABC.Campana.Extra.campana237' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WittABC/Campana/BoundsExtra.lean:149:0: 'WittABC.Campana.Extra.hyperbolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4746/4747] Built WittABC (31s)
+Build completed successfully (4747 jobs).

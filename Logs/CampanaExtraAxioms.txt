@@ -1,0 +1,57 @@
+'WittABC.Campana.Extra.Row.cost' depends on axioms: [propext, Quot.sound]
+'WittABC.Campana.Extra.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.placements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.campana245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.campana237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.hyperbolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.sum_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.jetMembership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Row.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.second_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.unit_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.second_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.Moving.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.Moving.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.Moving.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.Moving.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.Moving.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.Moving.var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.Moving.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.Moving.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.Moving.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.direct_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.sum_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.gen_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.gen_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.column_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.high_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.high_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.split_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.split_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Row.t_pos' does not depend on any axioms
+'WittABC.Campana.Extra.Row.k_pos' does not depend on any axioms
+'WittABC.Campana.Extra.Row.scale_pos' does not depend on any axioms
+'WittABC.Campana.Extra.Signature.lower' depends on axioms: [propext]
+'WittABC.Campana.Extra.Signature.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.motion_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.rel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.motion_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.rel_slot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.Assembly.sum_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.columnLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.oneRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.log_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.lifted_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.lifted_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+WittABC.Campana.Extra.campana245 (source : WittABC.Project11.Uniform) {a b c : ℕ}
+  (hs : WittABC.Campana.PrimitiveSum a b c) (ha : WittABC.Campana.Full 2 a) (hb : WittABC.Campana.Full 4 b)
+  (hc : WittABC.Campana.Full 5 c) : ↑(max (max a b) c) < WittABC.tower 3 53.754
+WittABC.Campana.Extra.campana237 (source : WittABC.Project11.Uniform) {a b c : ℕ}
+  (hs : WittABC.Campana.PrimitiveSum a b c) (ha : WittABC.Campana.Full 2 a) (hb : WittABC.Campana.Full 3 b)
+  (hc : WittABC.Campana.Full 7 c) : ↑(max (max a b) c) < WittABC.tower 3 54.065
+WittABC.Campana.Extra.hyperbolic (source : WittABC.Project11.Uniform) {x y z u v w : ℕ}
+  (h : WittABC.Campana.Hyperbolic u v w) (hs : WittABC.Campana.PrimitiveSum x y z) (hx : WittABC.Campana.Full u x)
+  (hy : WittABC.Campana.Full v y) (hz : WittABC.Campana.Full w z) : ↑(max (max x y) z) < WittABC.tower 3 54.065

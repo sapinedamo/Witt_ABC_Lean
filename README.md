@@ -1,6 +1,6 @@
 # Witt ABC Lean
 
-This Lean 4 project proves explicit upper bounds for the height of a positive coprime sum and for primitive weak Campana sums of type (3,3,4). Version 0.3.0 uses the constructions of Santiago Pineda Montoya and intermediate theorems from Project 11 of Levent Alpöge, Anonymous and Claude. Define $T_0(x)=x$ and $T_{n+1}(x)=2^{T_n(x)}$ over the reals.
+This Lean 4 project proves explicit upper bounds for the height of a positive coprime sum and for weak Campana sums with hyperbolic integral thresholds. Version 0.3.1 uses the constructions of Santiago Pineda Montoya and intermediate theorems from Project 11 of Levent Alpöge, Anonymous and Claude. Define $T_0(x)=x$ and $T_{n+1}(x)=2^{T_n(x)}$ over the reals.
 
 ## Verified bounds
 
@@ -8,10 +8,13 @@ This Lean 4 project proves explicit upper bounds for the height of a positive co
 | --- | --- | --- | --- |
 | Height, Theorem 9.2, reduced H16 row | $a,b$ are coprime positive integers, $a+b=c$, $R=\operatorname{rad}(abc)$ and $R^{42}\le c^{41}$ | $c<T_3(525.495)$ | [WittABCIndependent.heightClosed](Logs/HeightNanoda.txt) |
 | Campana, Theorem 3.1, signature (3,3,4) | $a,b,c$ are positive and pairwise coprime. One equals the sum of the other two. Every prime dividing $a$ or $b$ occurs there to exponent at least 3, and every prime dividing $c$ occurs there to exponent at least 4. | $\max(a,b,c)<T_3(53.449)$ | [WittABCIndependent.campanaClosed](Logs/ClosureNanoda.txt) |
+| Campana, Theorem 3.1, signature (2,4,5) | Positive pairwise coprime sum as above, with minimum prime exponents 2, 4 and 5 on $a,b,c$ respectively. | $\max(a,b,c)<T_3(53.754)$ | [WittABCIndependent.campana245](Logs/CampanaExtraNanoda.txt) |
+| Campana, Theorem 3.1, signature (2,3,7) | The same sum condition with minimum prime exponents 2, 3 and 7. | $\max(a,b,c)<T_3(54.065)$ | [WittABCIndependent.campana237](Logs/CampanaExtraNanoda.txt) |
+| Campana, hyperbolic signatures | The same sum condition for thresholds $2\le u\le v\le w$ with $1/u+1/v+1/w<1$. | $\max(a,b,c)<T_3(54.065)$ | [WittABCIndependent.hyperbolic](Logs/CampanaExtraNanoda.txt) |
 
-Both bounds are unconditional under the displayed integer hypotheses. The decimals are exact rational numbers. In the Height theorem the radical is the product of the distinct primes dividing $abc$. Equality in the deficit is included. The integer implication is equivalent to $c<\max\{T_3(525.495),R^{42/41}\}$. [Maximum equivalence](WittABC/Project11/HeightMaximum.lean)
+These bounds are unconditional under the displayed integer hypotheses. The decimals are exact rational numbers. In the Height theorem the radical is the product of the distinct primes dividing $abc$. Equality in the deficit is included. The integer implication is equivalent to $c<\max\{T_3(525.495),R^{42/41}\}$. [Maximum equivalence](WittABC/Project11/HeightMaximum.lean)
 
-The local Height construction proves the existence of the H16 forms. The local Campana construction proves jet membership in both placements. The final applications use intermediate Project 11 proofs. The combined exports supply all the proof arguments. Nanoda accepted 137,731 declarations for Height and 136,028 for Campana with the standard axioms `propext`, `Classical.choice` and `Quot.sound`. [Height construction](WittABC/Project11/HeightClosed.lean) · [Campana construction](WittABC/Campana/Closure334.lean) · [Height provenance](Provenance/Height.json) · [Campana provenance](Provenance/Closure.json)
+The local Height construction proves the existence of the H16 forms. The Campana proof covers every placement of the sum with its assigned threshold. The final applications use intermediate Project 11 proofs. The combined exports supply all the proof arguments. Nanoda accepted 137,731 declarations for Height and 136,028 for the first Campana signature and 136,247 for the two additional signatures and the hyperbolic consequence, with the standard axioms `propext`, `Classical.choice` and `Quot.sound`. [Height construction](WittABC/Project11/HeightClosed.lean) · [Campana construction](WittABC/Campana/Closure334.lean) · [Height provenance](Provenance/Height.json) · [Campana provenance](Provenance/CampanaExtra.json)
 
 ## Comparison with other bounds
 
@@ -51,32 +54,35 @@ Here $M=\max(a,b,c)$ for a positive pairwise coprime triple with one entry equal
 | Signature | Bound on $M$ | Derivation and verification |
 | --- | --- | --- |
 | **(3,3,4)** | **$M<T_3(53.449)$** | **Unconditional.** The one-row construction proves jet membership in both placements and the combined proof supplies prime vanishing. [Checked declaration](Logs/ClosureNanoda.txt) |
-| (2,4,5) | $M<T_3(53.754)$ | Lean checks the integer cost and the implication from the logarithmic height bound for this signature. That height bound remains a hypothesis. [Cost checks](WittABC/Campana/IntegerBounds.lean) · [Conditional implications](WittABC/ABC/Third.lean) |
-| (2,3,7) | $M<T_3(54.065)$ | The corresponding logarithmic height bound remains a hypothesis. Lean also formalizes the reduction from general hyperbolic signatures to the three signature bounds. [Hyperbolic reduction](WittABC/Campana/Hyperbolic.lean) |
+| **(2,4,5)** | **$M<T_3(53.754)$** | **Unconditional.** The combined proof verifies the manuscript’s cost $k=2500$ and applies the Project 11 vanishing proof. [Checked declaration](Logs/CampanaExtraNanoda.txt) |
+| **(2,3,7)** | **$M<T_3(54.065)$** | **Unconditional.** The combined proof uses the manuscript’s cost $k=9300$ and covers all three positions of the sum. [Checked declaration](Logs/CampanaExtraNanoda.txt) |
+| **All hyperbolic integral signatures** | **$M<T_3(54.065)$** | **Unconditional.** Sort the thresholds with their attached entries. For thresholds at least two with reciprocal sum below one, one of the three preceding rows applies. [Classification](WittABC/Campana/Hyperbolic.lean) · [Checked declaration](Logs/CampanaExtraNanoda.txt) |
 
-The mathematical sources and original verification records correspond to research commit `f556d9a05ad3966666e8546b073fb6c6ec09665c`. The publication archives contain the source tree and the proof streams for the two principal theorems.
+Version 0.3.1 incorporates the Campana proofs from research commit `9fe568e95c9c62a56f6b0c2a4785ea009246d641`. [Proof guide](Reports/CampanaExtra.md)
 
 ## Reproduce the proofs
 
-The source archive includes the fixed Lean 4.34.1 toolchain declaration, the Mathlib manifest and the vendored modules. Extract the source ZIP, open the directory containing `lakefile.lean` and run the following commands with Elan and Git installed. Lake fetches the pinned dependencies on the first build.
+The [release](https://github.com/sapinedamo/Witt_ABC_Lean/releases/tag/v0.3.1) includes source and proof archives. The source archive includes the fixed Lean 4.34.1 toolchain declaration, the Mathlib manifest and the vendored modules. Extract the source ZIP, open the directory containing `lakefile.lean` and run the following commands with Elan and Git installed. Lake fetches the pinned dependencies on the first build.
 
 ```sh
 lake build
 lake env lean Tests/Height.lean
 lake env lean Tests/Closure.lean
+lake env lean Tests/CampanaExtra.lean
 lake env leanchecker -v WittABC.Project11
 lake env leanchecker -v WittABC.Campana
 ```
 
-These commands check the Lean sources and print the local theorem signatures and axiom dependencies. To check the two closed applications, extract the companion `Witt_ABC_Lean-0.3.0-proofs.zip` **alongside the source ZIP into the same parent directory**. Both archives have the same top-level directory, `Witt_ABC_Lean/`. For a Git checkout, copy the extracted `tmp/` directory into the checkout root. Use Python 3.11 or later, the `zstandard` package, and the path to the Nanoda executable shipped with Lean 4.36.0.
+These commands check the Lean sources and print the local theorem signatures and axiom dependencies. To check the combined proofs, extract the companion `Witt_ABC_Lean-0.3.1-proofs.zip` **alongside the source ZIP into the same parent directory**. Both archives have the same top-level directory, `Witt_ABC_Lean/`. For a Git checkout, copy the extracted `tmp/` directory into the checkout root. Use Python 3.11 or later, the `zstandard` package, and the path to the Nanoda executable shipped with Lean 4.36.0.
 
 ```sh
 python -m pip install zstandard
+python Scripts/Verification/replay_campana_extra.py --checker /path/to/nanoda_bin
 python Scripts/Verification/replay_height.py --checker /path/to/nanoda_bin
 python Scripts/Verification/replay_closure.py --checker /path/to/nanoda_bin
 ```
 
-Each command checks the compressed file digests, reconstructs a proof stream and passes it to Nanoda. Allow about 5 GB of working space for the two uncompressed files together. The option `--digest-only` checks stream integrity. The verification logs above give the final declarations and checker verdicts.
+Each command checks the proof digests and runs Nanoda. The new Campana replay streams the proof. The two earlier replays can use about 5 GB of temporary disk space together. The option `--digest-only` checks stream integrity. The verification logs above give the final declarations and checker verdicts.
 
 ## Papers, citation and licensing
 

@@ -2,7 +2,7 @@ import Lake
 open Lake DSL
 
 package wittABC where
-  version := v!"0.3.0"
+  version := v!"0.3.1"
   fixedToolchain := true
 
 require mathlib from git

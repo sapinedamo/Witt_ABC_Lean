@@ -10,17 +10,19 @@ from pathlib import Path
 from array import array
 from compose_bounds11 import fullnames, emit, hashfile
 os.chdir(Path(__file__).resolve().parents[2])
-from compose_bounds11 import work, height
-certificate=work/('unshared-extension.ndjson' if height else 'composed.ndjson')
+from compose_bounds11 import work, extension_only, campana_extra
+certificate=work/('unshared-extension.ndjson' if extension_only else 'composed.ndjson')
 original=Path('tmp/Bounds11/solution.ndjson')
 out=work/('rechecked.ndjson' if os.getenv('BOUNDS11_RECHECK')=='1' else 'interned.ndjson')
+if campana_extra:
+    out = work / 'extension.ndjson'
 proof=json.loads((work/'composition.json').read_bytes())
-assert hashfile(certificate)==proof['unshared_extension_sha256' if height else 'combined_sha256']
+assert hashfile(certificate)==proof['unshared_extension_sha256' if extension_only else 'combined_sha256']
 assert hashfile(original)==proof['solution_sha256']
 N,L,E=988053,4847,35730395
 pos=original.stat().st_size
 assert pos==2008353318
-if height:
+if extension_only:
     pos=0
 # All three index sorts in the extension are local or point to original data.
 # Use the offset indices throughout, including when translating external nodes.
@@ -130,7 +132,8 @@ def intern():
     for i in proof['upstream_names'].values():nn[i]=i
     nm,lv,expr=N,L,E-1
     with out.open('wb') as g, original.open('rb') as src,certificate.open('rb') as f:
-        shutil.copyfileobj(src,g,4*1024*1024)
+        if not campana_extra:
+            shutil.copyfileobj(src,g,4*1024*1024)
         f.seek(pos)
         for b in f:
             z=loads(b)

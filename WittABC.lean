@@ -1,6 +1,6 @@
 import WittABC.ABC.Sharp
 import WittABC.Bounds11
-import WittABC.Campana.Closure334
+import WittABC.Campana.BoundsExtra
 import WittABC.Project11.ComparisonH16
 import WittABC.H16.PairTensor
 import WittABC.ABC.Ordered

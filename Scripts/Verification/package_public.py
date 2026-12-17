@@ -1,4 +1,4 @@
-"""Build the public source and proof archives for the two closed applications."""
+"""Build the public source and proof archives for the checked applications."""
 
 import hashlib
 import json
@@ -8,7 +8,7 @@ import tempfile
 from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[2]
-VERSION = "0.3.0"
+VERSION = "0.3.1"
 NAME = f"Witt_ABC_Lean-{VERSION}"
 PREFIX = "Witt_ABC_Lean/"
 BUFFER = 4 * 1024 * 1024
@@ -22,11 +22,17 @@ EVIDENCE = (
     "Logs/HeightAxioms.txt", "Logs/ClosureAxioms.txt", "Logs/HeightBoundary.txt",
     "Provenance/Height.json", "Provenance/Closure.json",
     "Independent/nanoda_height.json", "Independent/nanoda_closure.json",
-    "Tests/Height.lean", "Tests/Closure.lean",
+    "Tests/Height.lean", "Tests/Closure.lean", "Tests/CampanaExtra.lean",
+    "Provenance/AAC11.json", "Provenance/CampanaExtra.json",
+    "Independent/nanoda_campana_extra.json",
+    "Reports/CampanaExtra.md", "Reports/CampanaExtraInventory.json",
+    "Logs/CampanaExtraAxioms.txt", "Logs/CampanaExtraBuild.txt",
+    "Logs/CampanaExtraNanoda.txt", "Logs/CampanaExtraReplay.txt",
 )
 SCRIPTS = (
     "package_public.py", "replay_height.py", "replay_closure.py",
     "compose_bounds11.py", "intern_bounds11.py", "height_laurent.py",
+    "compose_campana_extra.py", "replay_campana_extra.py",
 )
 
 
@@ -49,7 +55,7 @@ def source_files():
 def proof_files():
     paths = {}
     hashes = {}
-    for section in ("Closure", "Height"):
+    for section in ("Closure", "Height", "CampanaExtra"):
         lock = json.loads((ROOT / f"Provenance/{section}.json").read_bytes())
         for file, digest in lock["compressed"].items():
             folder = "Bounds11" if file == "solution.ndjson.zst" else section

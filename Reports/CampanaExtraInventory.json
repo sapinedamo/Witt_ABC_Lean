@@ -1,0 +1,318 @@
+{
+  "scope": "Campana Theorem 3.1, two further signatures and all sorted hyperbolic integer thresholds",
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "public_theorems": 48,
+  "new_modules": 10,
+  "replayed_modules": 30,
+  "modules_sha256": {
+    "WittABC/Campana/BoundsExtra.lean": "4ef7cf7c510579ddd5f60eb6e4aa2e05e9d4879de83e50348f410013db9616ce",
+    "WittABC/Campana/ClosureExtra.lean": "75c8d42569b6afdb69ac49dc702931981b2c1c54177b47282f0bb0c18a9f6ca2",
+    "WittABC/Campana/DegreesExtra.lean": "a4a0b5ba26cbf22d423b84e9d850b836b976185f98245935b0f192211564688a",
+    "WittABC/Campana/MovingExtra.lean": "cb5b9c144c95919c4714fb73d907dfab8b1ba3ed862731c125ca287253c99da3",
+    "WittABC/Campana/OrdersExtra.lean": "da6371a0235bc3e8dd919dc21c96cb17a1682a5164cb734186aef9dd2809605f",
+    "WittABC/Campana/RelationsExtra.lean": "4000de18b5ac61749fe39c2eba8a979416e8fac2bf9917d89960b20717665121",
+    "WittABC/Campana/RowsExtra.lean": "2b22caae904dfba62ba55c1f12bb612adfa2795214572ec660f35ffc69bd8e10",
+    "WittABC/Campana/SumExtra.lean": "6e3ca19a87baf8b961d50fbd2368c01597ed5cd818090d8e648e02dfb67e2337",
+    "WittABC/Campana/TransferExtra.lean": "66212e09953b7e85922bf8b677a735bbc286cc0d69734c2fe0e7feacff2d3d1d",
+    "WittABC/Campana/WeightsExtra.lean": "2db6830feae07ee53fe0d74a7c1be7c434c23a75d3e4f0573ad6cdd1a1d84002"
+  },
+  "theorems": {
+    "BoundsExtra": [
+      "WittABC.Campana.Extra.Row.cost",
+      "WittABC.Campana.Extra.log_bound",
+      "WittABC.Campana.Extra.placements",
+      "WittABC.Campana.Extra.campana245",
+      "WittABC.Campana.Extra.campana237",
+      "WittABC.Campana.Extra.hyperbolic"
+    ],
+    "ClosureExtra": [
+      "WittABC.Campana.Extra.Assembly.sum_column",
+      "WittABC.Campana.Extra.jetMembership"
+    ],
+    "DegreesExtra": [
+      "WittABC.Campana.Extra.orders",
+      "WittABC.Campana.Extra.Row.total",
+      "WittABC.Campana.Extra.second_le",
+      "WittABC.Campana.Extra.discount",
+      "WittABC.Campana.Extra.unit_group",
+      "WittABC.Campana.Extra.second_group"
+    ],
+    "MovingExtra": [
+      "WittABC.Campana.Extra.Assembly.Moving.mono",
+      "WittABC.Campana.Extra.Assembly.Moving.add",
+      "WittABC.Campana.Extra.Assembly.Moving.sub",
+      "WittABC.Campana.Extra.Assembly.Moving.mul",
+      "WittABC.Campana.Extra.Assembly.Moving.const",
+      "WittABC.Campana.Extra.Assembly.Moving.var",
+      "WittABC.Campana.Extra.Assembly.Moving.pow",
+      "WittABC.Campana.Extra.Assembly.Moving.eval",
+      "WittABC.Campana.Extra.Assembly.Moving.carry"
+    ],
+    "OrdersExtra": [
+      "WittABC.Campana.Extra.Assembly.direct_dvd",
+      "WittABC.Campana.Extra.Assembly.sum_dvd"
+    ],
+    "RelationsExtra": [
+      "WittABC.Campana.Extra.Assembly.gen_eq",
+      "WittABC.Campana.Extra.Assembly.gen_dvd",
+      "WittABC.Campana.Extra.Assembly.quotient",
+      "WittABC.Campana.Extra.Assembly.column_mem",
+      "WittABC.Campana.Extra.Assembly.high_base",
+      "WittABC.Campana.Extra.Assembly.high_slot",
+      "WittABC.Campana.Extra.Assembly.split_base",
+      "WittABC.Campana.Extra.Assembly.split_slot"
+    ],
+    "RowsExtra": [
+      "WittABC.Campana.Extra.Row.t_pos",
+      "WittABC.Campana.Extra.Row.k_pos",
+      "WittABC.Campana.Extra.Row.scale_pos",
+      "WittABC.Campana.Extra.Signature.lower",
+      "WittABC.Campana.Extra.Signature.card"
+    ],
+    "SumExtra": [
+      "WittABC.Campana.Extra.Assembly.motion_low",
+      "WittABC.Campana.Extra.Assembly.rel_bound",
+      "WittABC.Campana.Extra.Assembly.motion_weight",
+      "WittABC.Campana.Extra.Assembly.rel_slot_bound",
+      "WittABC.Campana.Extra.Assembly.sum_test"
+    ],
+    "TransferExtra": [
+      "WittABC.Campana.Extra.columnLog",
+      "WittABC.Campana.Extra.oneRow"
+    ],
+    "WeightsExtra": [
+      "WittABC.Campana.Extra.log_group",
+      "WittABC.Campana.Extra.lifted_weight_bound",
+      "WittABC.Campana.Extra.lifted_weights"
+    ]
+  },
+  "local_axioms": {
+    "WittABC.Campana.Extra.Row.cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.log_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.placements": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.campana245": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.campana237": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.hyperbolic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.sum_column": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.jetMembership": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.orders": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Row.total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.second_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.discount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.unit_group": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.second_group": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.Moving.mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.Moving.add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.Moving.sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.Moving.mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.Moving.const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.Moving.var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.Moving.pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.Moving.eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.Moving.carry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.direct_dvd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.sum_dvd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.gen_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.gen_dvd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.column_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.high_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.high_slot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.split_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.split_slot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Row.t_pos": [],
+    "WittABC.Campana.Extra.Row.k_pos": [],
+    "WittABC.Campana.Extra.Row.scale_pos": [],
+    "WittABC.Campana.Extra.Signature.lower": [
+      "propext"
+    ],
+    "WittABC.Campana.Extra.Signature.card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.motion_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.rel_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.motion_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.rel_slot_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.Assembly.sum_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.columnLog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.oneRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.log_group": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.lifted_weight_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WittABC.Campana.Extra.lifted_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "local_input": "WittABC.Project11.Uniform",
+  "application_provenance": "Provenance/CampanaExtra.json"
+}

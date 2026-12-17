@@ -7,10 +7,11 @@ authors:
     given-names: "Santiago"
     orcid: "https://orcid.org/0000-0001-5736-6634"
     affiliation: "Universidad Nacional de Colombia, Medellín, Colombia"
-version: "0.3.0"
+version: "0.3.1"
+url: "https://github.com/sapinedamo/Witt_ABC_Lean/releases/tag/v0.3.1"
 license: Apache-2.0
 abstract: >-
-  Lean 4 formalization of two explicit height bounds. For coprime positive integers a and b with c = a + b and R = rad(abc), R^42 ≤ c^41 implies c < T3(525.495). For positive pairwise coprime a, b and c with one equal to the sum of the other two and prime exponents at least 3, 3 and 4 in the respective entries, max(a,b,c) < T3(53.449). Here T0(x) = x and T(n+1)(x) = 2^Tn(x). The combined Lean proof exports supply intermediate Project 11 results of Alpöge, Anonymous and Claude and were checked by Nanoda.
+  Lean 4 formalization of explicit height bounds for rational abc triples and weak Campana sums. For positive pairwise coprime integers with one equal to the sum of the other two, let M be their maximum. With the minimum prime exponents attached to the entries, Santiago Pineda Montoya’s Campana Theorem 3.1 gives M < T3(53.449) for (3,3,4), M < T3(53.754) for (2,4,5), and M < T3(54.065) for (2,3,7). The last bound holds for all hyperbolic integral signatures with each threshold at least two. At radical deficit 1/42, the H16 construction of Pineda Montoya’s Height paper gives c < T3(525.495). Witt ABC Lean separately deduced and formalized c < T3(582) from the logarithmic radical inequality of Project 11. The final Campana and Height proofs use internal results of Alpöge, Anonymous and Claude in Project 11. Nanoda checked the combined Lean proofs. Define T0(x) = x and T(n+1)(x) = 2^Tn(x).
 keywords:
   - Lean 4
   - formal verification

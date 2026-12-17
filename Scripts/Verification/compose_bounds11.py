@@ -1,6 +1,6 @@
 """Compose two Lean 4.34.1 proof exports, with no new axioms.
 
-Every emitted declaration, including the two final applications, must be
+Every emitted declaration, including the final applications, must be
 checked by a kernel from an empty environment. This is a proof producer,
 not a verifier. No trusted .olean files are created.
 """
@@ -16,9 +16,13 @@ root=Path(__file__).resolve().parents[2]
 os.chdir(root)
 closure = os.getenv('WITT_CLOSURE') == '1'
 height = os.getenv('WITT_HEIGHT') == '1'
-if closure and height:
+campana_extra = os.getenv('WITT_CAMPANA_EXTRA') == '1'
+if sum((closure, height, campana_extra)) > 1:
     raise ValueError("Select one proof export.")
 work=Path('tmp/Height' if height else 'tmp/Closure' if closure else 'tmp/Bounds11')
+if campana_extra:
+    work = Path('tmp/CampanaExtra')
+extension_only = height or campana_extra
 work.mkdir(exist_ok=True,parents=True)
 MIT='ec9382a9cadcf0f44730a43495d9750c1b82c78ff462b8922d9fec7925a14b36'
 URL='https://math.mit.edu/~drew/alpoge-anon-claude/exports/11-abc-roth-subspace-class-groups/AbcInequalityRationalsProved.solution.ndjson.zst'
@@ -29,6 +33,9 @@ if closure:
     targets={'campanaClosed':'WittABC.Campana.OneRow.campanaClosed'}
 if height:
     targets={'heightClosed':'WittABC.Excess.H16Bound.heightClosed'}
+if campana_extra:
+    targets = {goal: 'WittABC.Campana.Extra.' + goal
+               for goal in ('campana245', 'campana237', 'hyperbolic')}
 def hashfile(p):
     with p.open("rb") as f:
         return hashlib.file_digest(f,"sha256").hexdigest()
@@ -111,10 +118,10 @@ def compose(a,b):
         for key in ['rhs','type','value']:
             if key in d:d[key]=ex(d[key])
         for rule in d.get('rules',[]):rec(rule)
-    dst=work/('unshared-extension.ndjson' if height else 'composed.ndjson')
+    dst=work/('unshared-extension.ndjson' if extension_only else 'composed.ndjson')
     import shutil
     with a.open('rb') as incoming, dst.open('wb') as out,b.open('rb') as f:
-        if not height:
+        if not extension_only:
             shutil.copyfileobj(incoming,out,4*1024*1024)
         assert loads(next(f))==meta
         for line in f:
@@ -192,21 +199,24 @@ def compose(a,b):
             return u
         uniform=ap(proof,orig('Arithmetic.AbcPolynomialMethod.primeConditionDepCoeff'),
                     orig('Arithmetic.E.WidthExponentTheory.arithmeticInProof_60'))
-        ns='ExplicitBounds.EffectiveInequalities.RationalAbc.'
-        poly='ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.'
-        ident=orig(ns+'arithmeticInProof_103')
-        mem=ap(ns+'hkLeSelfPow',ident,ap(ns+'finrankBoundLeMulOfPosLeft',ident,
-             ap(ns+'outPrime_10',orig(ns+'aevalIdentityAeval_2'),orig(ns+'leRflUnivSig'))))
-        args={'campana53449':[uniform],
-              'height525495':[uniform,mem,orig('Arithmetic.WittCoordinateVanishing.elim'),
-                              orig(poly+'grpOverMemSubmoduleDep'),orig(poly+'rMemSubmodule'),
-                              orig(poly+'depMembership'),orig(poly+'degreeNonneg'),
-                              orig(poly+'submoduleMembership_31'),
-                              orig('Arithmetic.ChartVanishingPolynomial.mapDvdMapPow')]}
-        if closure:
-            args={'campanaClosed':[uniform]}
-        if height:
-            args={'heightClosed':args['height525495']}
+        if campana_extra:
+            args = {goal: [uniform] for goal in targets}
+        else:
+            ns='ExplicitBounds.EffectiveInequalities.RationalAbc.'
+            poly='ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.'
+            ident=orig(ns+'arithmeticInProof_103')
+            mem=ap(ns+'hkLeSelfPow',ident,ap(ns+'finrankBoundLeMulOfPosLeft',ident,
+                 ap(ns+'outPrime_10',orig(ns+'aevalIdentityAeval_2'),orig(ns+'leRflUnivSig'))))
+            args={'campana53449':[uniform],
+                  'height525495':[uniform,mem,orig('Arithmetic.WittCoordinateVanishing.elim'),
+                                  orig(poly+'grpOverMemSubmoduleDep'),orig(poly+'rMemSubmodule'),
+                                  orig(poly+'depMembership'),orig(poly+'degreeNonneg'),
+                                  orig(poly+'submoduleMembership_31'),
+                                  orig('Arithmetic.ChartVanishingPolynomial.mapDvdMapPow')]}
+            if closure:
+                args={'campanaClosed':[uniform]}
+            if height:
+                args={'heightClosed':args['height525495']}
         names+=1
         emit(out,{'in':names,'str':dict(pre=0,str='WittABCIndependent')})
         parent=names
@@ -226,12 +236,12 @@ def compose(a,b):
                upstream_names=used,
                bridge='Apply the exported internal lemmas. Keep all remaining local hypotheses.',
                applications={'WittABCIndependent.'+s:targets[s] for s in targets})
-    if height:
+    if extension_only:
         audit['unshared_extension_sha256']=audit.pop('combined_sha256')
     (work/'composition.json').write_text(json.dumps(audit,indent=2)+'\n',encoding='utf8')
     print('Kernel replay required',audit.get('combined_sha256',audit.get('unshared_extension_sha256')))
 if __name__=='__main__':
-    if closure or height:
+    if closure or extension_only:
         base=Path('tmp/Bounds11/solution.ndjson')
         if hashfile(base)!=MIT:
             raise ValueError('MIT proof export hash mismatch')
