@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+type: software
+title: "Witt ABC Lean: Formal proofs of explicit height bounds for rational abc triples and weak Campana sums"
+message: "Please cite this software version together with the manuscript for the bound used."
+authors:
+  - family-names: "Pineda Montoya"
+    given-names: "Santiago"
+    orcid: "https://orcid.org/0000-0001-5736-6634"
+    affiliation: "Universidad Nacional de Colombia, Medellín, Colombia"
+version: "0.3.0"
+license: Apache-2.0
+abstract: >-
+  Lean 4 formalization of two explicit height bounds. For coprime positive integers a and b with c = a + b and R = rad(abc), R^42 ≤ c^41 implies c < T3(525.495). For positive pairwise coprime a, b and c with one equal to the sum of the other two and prime exponents at least 3, 3 and 4 in the respective entries, max(a,b,c) < T3(53.449). Here T0(x) = x and T(n+1)(x) = 2^Tn(x). The combined Lean proof exports supply intermediate Project 11 results of Alpöge, Anonymous and Claude and were checked by Nanoda.
+keywords:
+  - Lean 4
+  - formal verification
+  - explicit abc bounds
+  - Campana points
+  - Witt vectors
+references:
+  - type: article
+    title: "Excess multiplicities and sparse coordinates in a conditional rational abc bound"
+    authors:
+      - family-names: "Pineda Montoya"
+        given-names: "Santiago"
+    year: 2026
+    url: "https://hexagonmath.org/2612.03176v1"
+  - type: unpublished
+    title: "A one-row Witt transfer and height bounds for weak Campana sums of type (3, 3, 4)"
+    authors:
+      - family-names: "Pineda Montoya"
+        given-names: "Santiago"
+    year: 2026
+  - type: software
+    title: "Witt auxiliary forms and jet decoders. Exact computational checks"
+    authors:
+      - family-names: "Pineda Montoya"
+        given-names: "Santiago"
+    doi: "10.5281/zenodo.25311007"
+  - type: software
+    title: "Alpöge–Anonymous–Claude Lean proofs, readable edition, Project 11"
+    authors:
+      - family-names: "Alpöge"
+        given-names: "Levent"
+      - name: "Anonymous"
+      - name: "Claude"
+    repository-code: "https://github.com/AndrewVSutherland/alpoge-anon-claude"
+    commit: "91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14"
+  - type: software
+    title: "OpenAI math"
+    authors:
+      - name: "OpenAI"
+    repository-code: "https://github.com/openai/math"
+    commit: "0a7d702ba75db81ba09de7600adeefcd637588c1"

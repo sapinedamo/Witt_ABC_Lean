@@ -1,0 +1,25 @@
+{
+  "export_file_path": "tmp/Height/interned.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "WittABC.tower",
+    "WittABC.radical",
+    "WittABC.Triple.rad",
+    "WittABC.Project11.sharpFormsH16",
+    "WittABCIndependent.heightClosed"
+  ],
+  "pp_to_stdout": true,
+  "pp_options": {
+    "proofs": false,
+    "width": 110
+  },
+  "print_success_message": true
+}

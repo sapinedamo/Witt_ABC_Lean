@@ -1,0 +1,86 @@
+{
+  "verified_by_this_script": false,
+  "source": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/11-abc-roth-subspace-class-groups/AbcInequalityRationalsProved.solution.ndjson.zst",
+  "solution_sha256": "ec9382a9cadcf0f44730a43495d9750c1b82c78ff462b8922d9fec7925a14b36",
+  "local_sha256": "87bf84903929d44df61436f39d5eba2561dc7188fc9296e986cecdd2e4a9af7f",
+  "combined_sha256": "3cc28e432baae95b4f06b4d9cacc6860d1c98f49194b62a7ddd02bc31376eb60",
+  "source_proof": "Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs",
+  "standard_axioms": [
+    "Classical.choice",
+    "propext",
+    "Quot.sound"
+  ],
+  "external_declarations": 135570,
+  "additional_declarations": 457,
+  "upstream_names": {
+    "Arithmetic.AbcPolynomialMethod.primeConditionDepCoeff": 854613,
+    "Arithmetic.E.WidthExponentTheory.arithmeticInProof_60": 979939,
+    "Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs": 809091,
+    "ExplicitBounds.EffectiveInequalities.RationalAbc.arithmeticInProof_103": 987214,
+    "ExplicitBounds.EffectiveInequalities.RationalAbc.aevalIdentityAeval_2": 987508,
+    "ExplicitBounds.EffectiveInequalities.RationalAbc.leRflUnivSig": 987919,
+    "ExplicitBounds.EffectiveInequalities.RationalAbc.outPrime_10": 987306,
+    "ExplicitBounds.EffectiveInequalities.RationalAbc.finrankBoundLeMulOfPosLeft": 987228,
+    "ExplicitBounds.EffectiveInequalities.RationalAbc.hkLeSelfPow": 986522,
+    "Arithmetic.WittCoordinateVanishing.elim": 985521,
+    "ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.grpOverMemSubmoduleDep": 429811,
+    "ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.rMemSubmodule": 982236,
+    "ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.depMembership": 418697,
+    "ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.degreeNonneg": 418720,
+    "ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.submoduleMembership_31": 982207,
+    "Arithmetic.ChartVanishingPolynomial.mapDvdMapPow": 984469
+  },
+  "bridge": "Apply the exported internal lemmas. Keep all remaining local hypotheses.",
+  "applications": {
+    "WittABCIndependent.campanaClosed": "WittABC.Campana.OneRow.campanaClosed"
+  },
+  "source_bytes": 2008353318,
+  "interned_sha256": "e5d8aa44edaf5b49636aa768639824c6efa681cba205fde02d442a696df00d29",
+  "compressed": {
+    "local.ndjson.zst": "b8621c45c06f5b38c99ea1a98e64857f045609812afffd652b736068ca967379",
+    "extension.ndjson.zst": "ada07c5785f078fb207c37df8abe083aa974a0b493dfe026c3b076aaf6925b95",
+    "solution.ndjson.zst": "93d2ecfe69becca686e68d6018a5afec25c70abeca63ffa98186fb4de61604f3"
+  },
+  "config": "Independent/nanoda_closure.json",
+  "checker": "Nanoda, distributed with Lean 4.36.0",
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "export_command": "lake env lean4export WittABC.Campana.Closure334 -- WittABC.Campana.OneRow.campanaClosed",
+  "checked_declarations": 136028,
+  "checked_log": "Logs/ClosureNanoda.txt",
+  "replay_script": "Scripts/Verification/replay_closure.py",
+  "result": "The composed Campana theorem has only the integer hypotheses. Height is excluded from this export.",
+  "note": "The producer shares a source index with Bounds11. Only the three dependencies in uniform_inputs are applied to construct the Uniform proof for this endpoint.",
+  "uniform_inputs": [
+    "Arithmetic.AbcPolynomialMethod.primeConditionDepCoeff",
+    "Arithmetic.E.WidthExponentTheory.arithmeticInProof_60",
+    "Arithmetic.AbcPolynomialMethod.uniformPrimeVanishing_of_lifting_inputs"
+  ],
+  "checker_sha256": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+  "exporter_sha256": "5f60948f6a2b51406263f15c5f973e13ced3e6f3616157836ed844b04aa74e95",
+  "manuscripts": {
+    "Manuscripts/Final/Campana_334_Witt.pdf": "7b5fddc0862cc62f836a4d5c779dc6b203d4974a629df6bc9100aa7156165d16",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/papers/Height/main.tex": "d4d1b719e83f8fa39f9214d6c40aea98a2134dbdb691938d81e90d8d42bc202d",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/papers/Height/main.pdf": "bb7e035d0f36cd369526ac1ee3e00e3e9c18baa134524e4a7fd4927af3f9a495"
+  },
+  "height_numerics": {
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/aac_independent.py": "61058ffa2ffef236a0f8c3dca1f9ec69ccb627f1516f966448f9c88b229bbed6",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/alt.py": "44b86ea50d8b2effd250e42375c573c221e2f08e61e6ebf90172ad5483a380fd",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/alt16.py": "4bc25de65b39f1509a880f988f8ca1af92f0d181a6efb17bc4d62baa7765c8d9",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/asymmetric.py": "3076ac2f87f0ff6f8d0a82da0b961b8686fbdce4152b806f808e5f1fa34357e8",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/audit_examples.py": "9f1706ebddfd9c5b2d822bfa2ce326028eae6975e34708487339a5a6f5fcbb0c",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/certify.py": "9e58099f3e8223e2f60480ea03e9f368ae7bb17ed2cc8b7953d1201bb7939c43",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/check16.py": "e7c6665b4225e0ad3edda16bc22bd6d6806fe160517c13e902e587476869d296",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/examples.py": "1438d273d7311293e813cb06cad8fc6ca992a113b5114713cb2558497ed12b34",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/floor_check.py": "4730b4f68c1d7316796b07d31210dd0eda210b85d61e70b1af8df9560d8f6639",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/grid.py": "ed07118e4d8bfe13387af0e7a0ea981ad7ee039d2dc2a584af70ed99292f47f2",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/local_inputs.py": "8ae79b9ab4da5944f52beb652a2b1c5afd7e159cb942aeedc6b3b53abe434e74",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/reflection16central.py": "4411232619f2a9bfab400d257234f2354e5dca108670686916791abe154e552a",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/reflection4.py": "8de1e8ccd04d73fac23603dea205e535fc6865eed330ce120df2b66cc99cc6e5",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/replay.py": "6032ddd6fc3113fd19cdef8bd7ae23378fbf9fa01fbb06373043f064a8d79d5b",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/rounded_margins.py": "f1d3dc46a8645c4cf340b7e232283ec7b378edaee38cbb76af461af492c5e392",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/uniform.py": "42a4c09e0a0aa4f7b0cdd9dc8b7550267790ec639e5a44862adfdd2a8349b713",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/verify_aac.py": "893c639d392bd2f4a4020d675020bed85a6685c4a0f905d41f53b2637aa8cdbb",
+    "Manuscripts/Final/Witt_ABC_Zenodo_3.0.0/height/verify_bridge.py": "133c41a171147d9a8f0b67fe568617c1a11746c86b1d0729daa01e30a6b8901c"
+  },
+  "log_sha256": "ef2d5c4c069d873a138adfff2b4eeac4e0f0e32f91b51e20f4e8ef03bf4b2e3c"
+}

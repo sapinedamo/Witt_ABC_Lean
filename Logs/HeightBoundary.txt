@@ -1,0 +1,5 @@
+Upstream theorem 988046 abc_and_logarithmicRadicalBound body 35730382
+Upstream theorem 988047 abcInequalityRationals body 35730386
+Upstream theorem 988049 theoremProved body 35730388
+No final ABC declaration, proof body or later upstream expression is referenced by the extension.
+Combined SHA-256 7bcf27fbe51c7870ab8b5a9617601cd868472a368273c13336c00bdc25cf9dbd

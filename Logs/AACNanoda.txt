@@ -1,0 +1,55 @@
+def WittABC.radical (n : Nat) : Nat := Finset.prod (Nat.primeFactors n) (fun (a : Nat) => a)
+
+def WittABC.Triple.rad (self : WittABC.Triple) : Nat :=
+  WittABC.radical
+    (HMul.hMul (HMul.hMul (WittABC.Triple.a self) (WittABC.Triple.b self)) (WittABC.Triple.c self))
+
+def WittABC.tower (a._@._internal._hyg.0 : Nat) (a._@._internal._hyg.0 : Real) : Real :=
+  Nat.brecOn a._@._internal._hyg.0 WittABC.tower._f a._@._internal._hyg.0
+
+def WittABC.Transport.PairTransfer :
+  Sort 0 :=
+  forall (t : WittABC.Triple) (δ : Real),
+  LT.lt (OfNat.ofNat 0) δ → LT.lt δ (OfNat.ofNat 1) → WittABC.Triple.deficit t δ → LT.lt
+    (Nat.cast (WittABC.Triple.c t)) (WittABC.tower (OfNat.ofNat 3) (WittABC.Transport.bestPair δ))
+
+def WittABC.Transport.TheoremA :
+  Sort 0 :=
+  forall (t : WittABC.Triple) (δ : Real),
+  LT.lt (OfNat.ofNat 0) δ → LT.lt δ (OfNat.ofNat 1) → WittABC.Triple.deficit t δ → (forall (S :
+      WittABC.Transport.Selection),
+  LT.lt (Nat.cast (WittABC.Triple.c t)) (WittABC.tower (OfNat.ofNat 3) (WittABC.Transport.U S δ)))
+
+theorem WittABCIndependent.pairTransfer : WittABC.Transport.PairTransfer := _
+
+theorem WittABCIndependent.theoremA : WittABC.Transport.TheoremA := _
+
+theorem WittABCIndependent.abc582 :
+  forall (t : WittABC.Triple),
+  LE.le (HPow.hPow (WittABC.Triple.rad t) (OfNat.ofNat 42))
+      (HPow.hPow (WittABC.Triple.c t) (OfNat.ofNat 41)) →
+  LT.lt (Nat.cast (WittABC.Triple.c t)) (WittABC.tower (OfNat.ofNat 3) (OfNat.ofNat 582)) :=
+  _
+
+theorem WittABCIndependent.abc10 :
+  forall (t : WittABC.Triple),
+  LE.le (HPow.hPow (WittABC.Triple.rad t) (OfNat.ofNat 42))
+      (HPow.hPow (WittABC.Triple.c t) (OfNat.ofNat 41)) →
+  LT.lt (Nat.cast (WittABC.Triple.c t)) (WittABC.tower (OfNat.ofNat 4) (OfNat.ofNat 10)) :=
+  _
+
+theorem WittABCIndependent.abc1561 :
+  forall (t : WittABC.Triple),
+  LE.le (HPow.hPow (WittABC.Triple.rad t) (OfNat.ofNat 42))
+      (HPow.hPow (WittABC.Triple.c t) (OfNat.ofNat 41)) →
+  LT.lt (Nat.cast (WittABC.Triple.c t)) (WittABC.tower (OfNat.ofNat 4) (OfNat.ofNat 1561)) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 135672 declarations with no errors

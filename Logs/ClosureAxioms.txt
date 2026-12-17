@@ -1,0 +1,220 @@
+WittABC.Campana.OneRow.jetMembership : WittABC.Campana.OneRow.JetMembership
+WittABC.Campana.OneRow.campanaClosed (source : WittABC.Project11.Uniform) {a b c : ℕ}
+  (hs : WittABC.Campana.PrimitiveSum a b c) (ha : WittABC.Campana.Full 3 a) (hb : WittABC.Campana.Full 3 b)
+  (hc : WittABC.Campana.Full 4 c) : ↑(max (max a b) c) < WittABC.tower 3 53.449
+WittABC.Project11.Signed.sharpForms_of_comparisons
+  (chart :
+    ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+      WittABC.Project11.Signed.Required p →
+        ∀ (i : Fin 3),
+          WittABC.H16.adapted
+            (WittABC.Project11.InitialH16.charts p WittABC.Height.rowH16.s
+              (ArithmeticProofFramework.ResidueGeometry.PrimeFieldClosure p))
+            (WittABC.Project11.Signed.degree p / 3) i)
+  (rank :
+    ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+      WittABC.Project11.Signed.Required p →
+        ∀ k ≤ WittABC.Project11.Signed.degree p / 3,
+          0.968 < WittABC.H16.centre WittABC.Height.rowH16.s (WittABC.Project11.Signed.degree p / 3) k →
+            WittABC.Project11.Signed.RankAt p WittABC.Height.rowH16.s (WittABC.Project11.Signed.degree p / 3) k
+              (ArithmeticProofFramework.ResidueGeometry.PrimeFieldClosure p))
+  (numeric :
+    ∀ (p : ℕ) [Fact (Nat.Prime p)],
+      WittABC.Project11.Signed.Required p →
+        WittABC.Project11.Signed.Enclosures p WittABC.Height.rowH16.s (WittABC.Project11.Signed.degree p / 3)) :
+  WittABC.Project11.SharpForms WittABC.Height.rowH16.r (WittABC.Height.rowH16.s - 1) WittABC.Height.rowH16.d
+    WittABC.Height.rowH16.N
+def WittABC.Campana.OneRow.JetMembership : Prop :=
+∀ (m x : Fin 3 → ℕ),
+  WittABC.Campana.OneRow.Signature m →
+    (∀ (i : Fin 3), WittABC.Campana.Full (m i) (x i)) →
+      x 0 + x 1 = x 2 →
+        ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+          930 < p →
+            ∀ (T : Polynomial ℤ),
+              (Polynomial.X + 1) ^ p - Polynomial.X ^ p - 1 = Polynomial.C ↑p * T →
+                have c :=
+                  Polynomial.map (Int.castRingHom (ArithmeticProofFramework.ResidueGeometry.PrimeFieldClosure p)) T;
+                ∀ (d₀ d₁ d₂ D : ℕ),
+                  WittABC.Campana.OneRow.Orders m p d₀ d₁ d₂ D →
+                    ∀ (e : ℕ),
+                      e = D ∨ e = D + 1 →
+                        ∀ (A B : Polynomial (ArithmeticProofFramework.ResidueGeometry.PrimeFieldClosure p)),
+                          A.natDegree ≤ e - d₁ →
+                            B.natDegree ≤ e - 2 * p →
+                              Polynomial.X ^ d₀ ∣ A →
+                                (Polynomial.X + 1) ^ d₂ ∣ A + c * B →
+                                  WittABC.Campana.OneRow.lifted m p e A B ^ 24 ∈
+                                    (WittABC.Campana.OneRow.input m x).space 2 930 1 p
+def WittABC.Project11.SharpForms : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun r m d N =>
+  ∀ (p : ℕ) [inst : Fact (Nat.Prime p)],
+    r < p →
+      Arithmetic.WittCoordinateVanishing.factorialInProof_5 2 m N < p →
+        ∃ P,
+          P ≠ 0 ∧
+            P ∈
+                ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.submoduleDep_2 p
+                  (ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.depInProof 2 (m + 1))
+                  (ArithmeticProofFramework.ResidueGeometry.PrimeFieldClosure p) 1 ↑N ∧
+              (∀ (j : Fin 2),
+                  P ∈
+                    ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.submoduleDep p
+                      (ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.depInProof 2 (m + 1))
+                      (ArithmeticProofFramework.ResidueGeometry.PrimeFieldClosure p)
+                      (ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.valuationLtOne_2 {j})
+                      (↑N - ↑d - 1)) ∧
+                ∀ (v : Fin 3) (e : ℕ),
+                  1 ≤ e →
+                    e ≤ r →
+                      MvPolynomial.X (ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.succPos m) ^
+                          ((e - 1) * (d * p ^ m)) ∣
+                        (ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.ev
+                            (ArithmeticProofFramework.ResidueGeometry.PrimeFieldClosure p)
+                            (ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.depInProof 2 (m + 1))
+                            (ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.sigInProof p
+                              (ArithmeticProofFramework.ResidueGeometry.PrimeFieldClosure p) m v e))
+                          P
+def WittABC.Project11.Signed.RankAt : (p s : ℕ) →
+  ℕ → ℕ → [NeZero s] → [Fact (Nat.Prime p)] → (K : Type) → [Field K] → Prop :=
+fun p s N k [NeZero s] [Fact (Nat.Prime p)] K [Field K] =>
+  ∀ (l : ℕ),
+    (∑ u, if WittABC.Project11.Signed.rejected p N u ∧ WittABC.H16.profileEnergy p u < l then 1 else 0) ≤
+      WittABC.H16.levelBlock p s N K none k l - WittABC.H16.levelBlock p s N K (some 0) k l
+def WittABC.Project11.Signed.Enclosures : ℕ → (s : ℕ) → ℕ → [NeZero s] → Prop :=
+fun p s N [NeZero s] =>
+  ∃ x y z R Z',
+    1.294900091 ≤ x ∧
+      -41574926e-9 ≤ y ∧
+        z ≤ 1.253619191 ∧
+          51671914e-9 ≤ R ∧
+            4314192e-9 ≤ Z' ∧
+              WittABC.Project11.Signed.Scalar p s N R ∧
+                x + y - z + WittABC.Project11.squareCredit R Z' -
+                    WittABC.Project11.comparisonLoss s (WittABC.H16.bed s N) ≤
+                  (∑ k ∈ Finset.range (N + 1), WittABC.Project11.Signed.floorAt R s (WittABC.H16.centre s N k)) /
+                    WittABC.H16.bed s N
+'WittABC.Campana.OneRow.hom_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.eval_sumCarry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.hom_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.hom_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.carry_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.hom_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.hom_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.sum_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.jetMembership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.campanaClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.direct_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.sum_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.Moving.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.Moving.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.Moving.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.Moving.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.Moving.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.Moving.var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.Moving.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.Moving.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.Moving.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.gen_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.gen_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.column_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.high_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.high_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.split_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.split_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.mul_one_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.add_one_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.mono_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.base_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.slotOne_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.rel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.rel_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.wt_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.baseWt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.slotWt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.baseWt1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.slotWt1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.log_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.motion_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.rel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.motion_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.rel_slot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.eval_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Assembly.sum_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.lifted_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.lifted_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.X₀' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.X₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.homog_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.OneRow.Wt.homog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.H16.PairTensor.flip_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.H16.PairTensor.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.H16.PairTensor.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.H16.PairTensor.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.H16.PairTensor.independent_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.H16.PairTensor.input_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.H16.PairTensor.shear_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.H16.PairTensor.tensor_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.Signed.sharpForms_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.squareCredit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.comparisonLoss_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.credit_degree' depends on axioms: [propext]
+'WittABC.Project11.estimated_h16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.IndependentFactor.truncated_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.IndependentFactor.col_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.IndependentFactor.add_independent_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.sharpForms_of_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.InitialH16.sharpForms_of_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.InitialH16.sharpForms_of_estimated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.mesh_h16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.mesh_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.mesh_losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.mesh_cdf_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.Signed.reflected_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.Signed.from_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.ReflectionH16.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.ReflectionH16.double_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.ReflectionH16.weight_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.ReflectionH16.score_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.ReflectionH16.leading_eq_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.ReflectionH16.leading_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.ReflectionH16.leading_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.ReflectionH16.leading_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.ReflectionH16.secondary_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.ReflectionH16.higher_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.Signed.middle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.Signed.block_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.Signed.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.Signed.cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.Signed.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.Signed.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.TwoPoint.order_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.TwoPoint.order_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.TwoPoint.input_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.TwoPoint.output_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.TwoPoint.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.TwoPoint.basis_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.TwoPoint.rows_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.TwoPoint.rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.TwoPoint.cutoff_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.TwoPoint.rank_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.TwoPoint.reflected_exponent' depends on axioms: [propext]
+'WittABC.Project11.UniH16.mass_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.UniH16.base_zero' depends on axioms: [propext]
+'WittABC.Project11.UniH16.unique_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.UniH16.decode_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.UniH16.decode_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.UniH16.energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.UniH16.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.univariate_h16' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,43 @@
+{
+  "title": "Witt ABC Lean: Formal proofs of explicit height bounds for rational abc triples and weak Campana sums",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Pineda Montoya, Santiago",
+      "affiliation": "Universidad Nacional de Colombia, Medellín, Colombia",
+      "orcid": "0000-0001-5736-6634"
+    }
+  ],
+  "description": "<p>Version 0.3.0. Lean 4 formalization of two explicit height bounds. For coprime positive integers a and b with c = a + b and R = rad(abc), R^42 ≤ c^41 implies c &lt; T3(525.495). For positive pairwise coprime a, b and c with one equal to the sum of the other two and prime exponents at least 3, 3 and 4 in the respective entries, max(a,b,c) &lt; T3(53.449). Here T0(x) = x and T(n+1)(x) = 2^Tn(x). The combined Lean proof exports supply intermediate Project 11 results of Alpöge, Anonymous and Claude and were checked by Nanoda.</p><p>The source archive contains the Lake project. The companion proof archive contains the replay inputs for both closed applications. Extract both archives in the same parent directory and follow the README.</p>",
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "explicit abc bounds",
+    "Campana points",
+    "Witt vectors"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25311007",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://hexagonmath.org/2612.03176v1",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14",
+      "relation": "requires",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1",
+      "relation": "requires",
+      "resource_type": "software"
+    }
+  ]
+}
