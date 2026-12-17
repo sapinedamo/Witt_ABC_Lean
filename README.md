@@ -40,7 +40,7 @@ Here the same deficit gives a bound written $c<T_4(m)$. The identity $T_4(m)=T_3
 | Yao, rows M and J | 32,855 and 16,745, respectively | Yao reports formal verification of the moment estimate in row M. Row J uses a joint count and an interval calculation. [Yao, Theorem 1.2 and §20](https://hexagonmath.org/2612.01748v1) |
 | Pineda Montoya, earlier Witt auxiliary forms | 4,985 | Corollary 55.5 uses the transfer inputs of the precursor's Theorem A. [Witt auxiliary forms](https://hexagonmath.org/2612.02109v1) |
 | Pineda Montoya, *Transport*, two-colour H16 calculation | 1,561 | Lean checks the numerical ceiling. The height implication is also checked through the independent Project 11 route. The general direct decoder construction remains open. [Numerical ceiling](WittABC/ABC/Sharp.lean) · [Transport, §14](https://hexagonmath.org/2612.03188v1) |
-| Independent Project 11 route | 10 | The export proves $c<T_3(582)$ and $c<T_4(10)$ at the same deficit. Indeed $582<2^{10}$. [Checked declarations](Logs/AACNanoda.txt) |
+| Witt ABC Lean, corollary of Project 11 | 10 | In *Witt ABC Lean*, we deduced and formalized $c<T_3(582)$ at deficit $1/42$ from the logarithmic radical inequality of Alpöge, Anonymous and Claude (Project 11). Since $582<2^{10}$, this gives $c<T_4(10)$. Pineda Montoya's *Height* paper obtains the stronger bound $c<T_3(525.495)$ using its H16 construction. [Corollary in Lean](WittABC/ABC/LogRadical.lean#L156) · [Checked corollary](Logs/AACNanoda.txt) · [Checked Height bound](Logs/HeightNanoda.txt) |
 
 The earlier export also proves the height assertions `PairTransfer` and `TheoremA` over their stated deficits. [Transport signatures](Logs/AACNanoda.txt)
 
