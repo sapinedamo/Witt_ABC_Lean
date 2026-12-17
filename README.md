@@ -13,11 +13,46 @@ Both bounds are unconditional under the displayed integer hypotheses. The decima
 
 The local Height construction proves the existence of the H16 forms. The local Campana construction proves jet membership in both placements. The final applications use intermediate Project 11 proofs. The combined exports supply all the proof arguments. Nanoda accepted 137,731 declarations for Height and 136,028 for Campana with the standard axioms `propext`, `Classical.choice` and `Quot.sound`. [Height construction](WittABC/Project11/HeightClosed.lean) · [Campana construction](WittABC/Campana/Closure334.lean) · [Height provenance](Provenance/Height.json) · [Campana provenance](Provenance/Closure.json)
 
-### Other results and their scope
+## Comparison with other bounds
 
-* **Height 525.867** follows at the same deficit by monotonicity. The manuscript's separate calculation retaining every exponent coordinate and its general table have additional transfer hypotheses.
-* **Transport 1561** holds at the same deficit. An earlier, separate export applies the logarithmic radical estimate of Project 11 to give $c<T_3(582)<T_4(10)<T_4(1561)$. That export also proves the height assertions `PairTransfer` and `TheoremA`. The unrestricted direct packet and decoder construction remains open. [Transport signatures](Logs/AACNanoda.txt)
-* **Campana 53.754 and 54.065** have certified integer cost calculations for signatures (2,4,5) and (2,3,7). Applying those constants to the corresponding primitive sums still requires their logarithmic height bounds. [Cost checks](WittABC/Campana/IntegerBounds.lean) · [Conditional implications](WittABC/ABC/Third.lean)
+### Rational abc triples at deficit 1/42
+
+All rows in this table use the same positive coprime sum $a+b=c$ and the same hypothesis $R^{42}\le c^{41}$, where $R=\operatorname{rad}(abc)$. The column headed $u$ gives a strict bound $c<T_3(u)$. A smaller $u$ gives a smaller height bound. The last column records the evidence for each method.
+
+| Source and method | $u$ in $c<T_3(u)$ | Derivation and verification |
+| --- | ---: | --- |
+| Alpöge, Anonymous and Claude, public rational theorem at $n=41$ | 583 | Substituting the deficit into the product bound gives $c\le T_3(582)^{1764}<T_3(583)$. [Public statement](https://math.mit.edu/~drew/alpoge-anon-claude/project-11/logs/AbcInequalityRationals.lean) |
+| Project 11, internal logarithmic radical estimate | 582 | The earlier combined Lean export proves the strict cutoff directly. [Checked declaration](Logs/AACNanoda.txt) |
+| Pineda Montoya, *Height*, intermediate exponent and explicit cost at the original parameters | 562.21 and 557.78, respectively | The paper extracts two thresholds from intermediate Project 11 estimates. Lean checks the corresponding integer comparisons. [Baseline calculations](WittABC/ExplicitConstants/Height.lean) |
+| *Height*, reflected form and then smaller weight | 528 and 526.6, respectively | The manuscript derives these thresholds using binary elimination and the original scalar input. [Height, §§3–4 and 9.3](https://hexagonmath.org/2612.03176v1) |
+| *Height*, H16 with all factor coordinates | 525.867 | The full-coordinate derivation in Theorem 9.2 has transfer hypotheses. The numerical bound also follows unconditionally by monotonicity from the next row. |
+| **Height, H16 with factor coordinates removed** | **525.495** | **Unconditional.** The combined proof constructs the H16 forms and supplies the required Project 11 lemmas. [Checked declaration](Logs/HeightNanoda.txt) |
+
+The reduction from 582 to 525.495 is **56.505 in the top argument of the same three-level tower**. The public product estimate at $n=40$ has a different form, $c\le T_3(570)R^{42/41}$. At the boundary $R^{42}=c^{41}$, its radical factor equals $c$. [Height, §9.3](https://hexagonmath.org/2612.03176v1)
+
+### Four-level tower comparisons
+
+Here the same deficit gives a bound written $c<T_4(m)$. The identity $T_4(m)=T_3(2^m)$ converts between the two tables.
+
+| Source and method | $m$ in $c<T_4(m)$ | Derivation and verification |
+| --- | ---: | --- |
+| OpenAI effective radical theorem, as evaluated by Yiran Yao | 134,400,002 | Yao's extraction from the formal logarithmic radical bound. [OpenAI source](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/Main.lean) |
+| Yao, rows M and J | 32,855 and 16,745, respectively | Yao reports formal verification of the moment estimate in row M. Row J uses a joint count and an interval calculation. [Yao, Theorem 1.2 and §20](https://hexagonmath.org/2612.01748v1) |
+| Pineda Montoya, earlier Witt auxiliary forms | 4,985 | Corollary 55.5 uses the transfer inputs of the precursor's Theorem A. [Witt auxiliary forms](https://hexagonmath.org/2612.02109v1) |
+| Pineda Montoya, *Transport*, two-colour H16 calculation | 1,561 | Lean checks the numerical ceiling. The height implication is also checked through the independent Project 11 route. The general direct decoder construction remains open. [Numerical ceiling](WittABC/ABC/Sharp.lean) · [Transport, §14](https://hexagonmath.org/2612.03188v1) |
+| Independent Project 11 route | 10 | The export proves $c<T_3(582)$ and $c<T_4(10)$ at the same deficit. Indeed $582<2^{10}$. [Checked declarations](Logs/AACNanoda.txt) |
+
+The earlier export also proves the height assertions `PairTransfer` and `TheoremA` over their stated deficits. [Transport signatures](Logs/AACNanoda.txt)
+
+### Weak Campana sums
+
+Here $M=\max(a,b,c)$ for a positive pairwise coprime triple with one entry equal to the sum of the others. A signature $(i,j,k)$ requires every prime factor of each entry to occur there with exponent at least $i$, $j$ or $k$, respectively. The signatures therefore specify different classes of triples.
+
+| Signature | Bound on $M$ | Derivation and verification |
+| --- | --- | --- |
+| **(3,3,4)** | **$M<T_3(53.449)$** | **Unconditional.** The one-row construction proves jet membership in both placements and the combined proof supplies prime vanishing. [Checked declaration](Logs/ClosureNanoda.txt) |
+| (2,4,5) | $M<T_3(53.754)$ | Lean checks the integer cost and the implication from the logarithmic height bound for this signature. That height bound remains a hypothesis. [Cost checks](WittABC/Campana/IntegerBounds.lean) · [Conditional implications](WittABC/ABC/Third.lean) |
+| (2,3,7) | $M<T_3(54.065)$ | The corresponding logarithmic height bound remains a hypothesis. Lean also formalizes the reduction from general hyperbolic signatures to the three signature bounds. [Hyperbolic reduction](WittABC/Campana/Hyperbolic.lean) |
 
 The mathematical sources and original verification records correspond to research commit `f556d9a05ad3966666e8546b073fb6c6ec09665c`. The publication archives contain the source tree and the proof streams for the two principal theorems.
 
