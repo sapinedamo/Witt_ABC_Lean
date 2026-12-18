@@ -89,8 +89,15 @@ theorem bits (n : ℕ) : Fits n (n.log2+1) := by
 
 end Fits
 
-def exponent (a s n bk bx : ℕ) : ℕ :=
-  let c := (2*s+3)*((4*s+2)*a)
+/-- The argument of the pairwise criterion before the outer integer reduction. -/
+abbrev pairBudget := towerConstantsSize_3 (constantFamilyComparisonConstant_2 arithmeticInProof_7)
+
+/-- Here a is a bound on the enlarged carriers. -/
+def countedBudget (a s n k : ℕ) : ℕ :=
+  (10^4 * k^8 * (pairBudget a s n (1000*k^8) + 1))^2
+
+def countedExponent (a s n bk bx : ℕ) : ℕ :=
+  let c := (2*s+3)*a
   let z := sqrtLog (c*n)
   let bu := (4*s+12)*bx
   let bv := ((4*s+14)*(c*n)+10*(s+2))*bx
@@ -102,9 +109,10 @@ def exponent (a s n bk bx : ℕ) : ℕ :=
   2*(14+8*bk+(bf+1))+1
 
 set_option maxHeartbeats 1000000
-theorem cost_bound {a s n k bk bx : ℕ} (hk : Fits k bk)
-    (hx : Fits (2 * (1000 * k^8) + 2) bx) : Fits (budget a s n k + 2) (exponent a s n bk bx) := by
-  let c := (2*s+3)*((4*s+2)*a)
+theorem countedCost {a s n k bk bx : ℕ} (hk : Fits k bk)
+    (hx : Fits (2 * (1000 * k^8) + 2) bx) :
+    Fits (countedBudget a s n k + 2) (countedExponent a s n bk bx) := by
+  let c := (2*s+3)*a
   let z := sqrtLog (c*n)
   have hu := hx.pow (4*s+12)
   have hv := hx.pow ((4*s+14)*(c*n)+10*(s+2))
@@ -120,11 +128,19 @@ theorem cost_bound {a s n k bk bx : ℕ} (hk : Fits k bk)
   have hb := (((show Fits (10^4) 14 by unfold Fits; decide).mul (hk.pow 8)).mul hf.inc).pow 2
   exact hb.incTwo (by omega)
 
+def exponent (a s n bk bx : ℕ) : ℕ :=
+  countedExponent ((4*s+2)*a) s n bk bx
+
+theorem cost_bound {a s n k bk bx : ℕ} (hk : Fits k bk)
+    (hx : Fits (2 * (1000 * k^8) + 2) bx) : Fits (budget a s n k + 2) (exponent a s n bk bx) :=
+  countedCost (a := (4*s+2)*a) hk hx
+
 theorem campanaCost : Fits (budget 10 1 2 930 + 2) (Campana.heightExponent 10 930) := by
   have he : Campana.heightExponent 10 930 = exponent 10 1 2 10 90 := by decide +kernel
   rw [he]
   exact cost_bound (by unfold Fits; decide) (by unfold Fits; decide)
 
+#print axioms countedCost
 #print axioms cost_bound
 #print axioms campanaCost
 end WittABC.Project11

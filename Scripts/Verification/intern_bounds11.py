@@ -10,11 +10,11 @@ from pathlib import Path
 from array import array
 from compose_bounds11 import fullnames, emit, hashfile
 os.chdir(Path(__file__).resolve().parents[2])
-from compose_bounds11 import work, extension_only, campana_extra
+from compose_bounds11 import work, extension_only, campana_extra, counted
 certificate=work/('unshared-extension.ndjson' if extension_only else 'composed.ndjson')
 original=Path('tmp/Bounds11/solution.ndjson')
 out=work/('rechecked.ndjson' if os.getenv('BOUNDS11_RECHECK')=='1' else 'interned.ndjson')
-if campana_extra:
+if campana_extra or counted:
     out = work / 'extension.ndjson'
 proof=json.loads((work/'composition.json').read_bytes())
 assert hashfile(certificate)==proof['unshared_extension_sha256' if extension_only else 'combined_sha256']
@@ -86,6 +86,7 @@ def intern():
             elif 'ie' in z:ek.setdefault(exprkey(z),z['ie'])
     print('Extension',len(nk),len(lk),len(ek),flush=True)
     known={}
+    upstream_exprs=set()
     n,l,e={0:0},{0:0},array('I',[0])*E
     nn,ll,ee={0:0},{0:0},{}
     with original.open('rb') as f:
@@ -95,7 +96,9 @@ def intern():
             if b.startswith(b'{"app"'):
                 a,c=A.match(b).groups()
                 # The membership proof is already a subexpression of the final MIT proof.
-                if j >= 35730339: known[(int(a),int(c))]=j
+                if j >= 35730339 or (counted and int(a) in upstream_exprs and int(c) in upstream_exprs):
+                    known[(int(a),int(c))]=j
+                    upstream_exprs.add(j)
                 u=e[int(a)]
                 if u and (v:=e[int(c)]) and (x:=ek.get((u,v))):
                     e[j]=x
@@ -118,6 +121,7 @@ def intern():
             elif 'ie' in z:
                 if 'const' in z and z['const']['name'] in proof['upstream_names'].values():
                     known[exprkey(z)]=j
+                    upstream_exprs.add(j)
                 assert z['ie']==j
                 j+=1
                 try:convert(z,n,l,e)
@@ -132,7 +136,7 @@ def intern():
     for i in proof['upstream_names'].values():nn[i]=i
     nm,lv,expr=N,L,E-1
     with out.open('wb') as g, original.open('rb') as src,certificate.open('rb') as f:
-        if not campana_extra:
+        if not (campana_extra or counted):
             shutil.copyfileobj(src,g,4*1024*1024)
         f.seek(pos)
         for b in f:

@@ -1,0 +1,38 @@
+{
+  "use_stdin": true,
+  "num_threads": 3,
+  "unknown_pp_declar_hard_error": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "WittABC.tower",
+    "WittABC.Campana.Full",
+    "WittABC.Campana.PrimitiveSum",
+    "WittABC.Campana.Hyperbolic",
+    "WittABC.Triple.rad",
+    "WittABC.radical",
+    "WittABC.Project11.Counted",
+    "WittABCIndependent.assembleCounted",
+    "WittABCIndependent.heightCounted",
+    "WittABCIndependent.campana334Refined",
+    "WittABCIndependent.campana245Refined",
+    "WittABCIndependent.campana237Refined",
+    "WittABCIndependent.hyperbolicRefined",
+    "WittABCIndependent.campana334Merged",
+    "WittABCIndependent.campana245Merged",
+    "WittABCIndependent.campana237Merged",
+    "WittABCIndependent.hyperbolicMerged"
+  ],
+  "pp_to_stdout": true,
+  "pp_options": {
+    "proofs": false,
+    "width": 110
+  },
+  "print_success_message": true
+}

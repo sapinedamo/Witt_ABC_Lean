@@ -24,14 +24,22 @@ theorem orders (hm : Signature r m) (hp : r.k < p) :
   let D := p + s/2
   have hw : (r.t:ℝ) * (D+1 : ℕ) ≤ r.W*p := by
     cases r
-    · have h : 40000 * (D+1) ≤ 81041*p := by
+    case s245 | refined245 =>
+      have h : 40000 * (D+1) ≤ 81041*p := by
         rcases hm with rfl|rfl|rfl <;> norm_num [D,s,d,Row.k] at hp ⊢ <;> omega
       have h' : (40000:ℝ) * (D+1 : ℕ) ≤ 81041*p := by exact_mod_cast h
       norm_num [Row.t,Row.W] at h' ⊢
       linarith
-    · have h : 84000 * (D+1) ≤ 169023*p := by
+    case s237 | refined237 =>
+      have h : 84000 * (D+1) ≤ 169023*p := by
         rcases hm with rfl|rfl|rfl <;> norm_num [D,s,d,Row.k] at hp ⊢ <;> omega
       have h' : (84000:ℝ) * (D+1 : ℕ) ≤ 169023*p := by exact_mod_cast h
+      norm_num [Row.t,Row.W] at h' ⊢
+      linarith
+    case refined334 =>
+      have h : 24000 * (D+1) ≤ 49060*p := by
+        rcases hm with rfl|rfl|rfl <;> norm_num [D,s,d,Row.k] at hp ⊢ <;> omega
+      have h' : (24000:ℝ) * (D+1 : ℕ) ≤ 49060*p := by exact_mod_cast h
       norm_num [Row.t,Row.W] at h' ⊢
       linarith
   refine ⟨d 0,d 1 + (s+1)%2,d 2,D,?_⟩

@@ -1,5 +1,6 @@
 * text=auto eol=lf
 *.pdf binary
 *.zip binary
+*.zst binary
 *.json text eol=lf
 *.lean text eol=lf

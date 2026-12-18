@@ -56,7 +56,7 @@ set_option maxRecDepth 8192
 theorem exponent_eq :
     let b := kBits rowH16.r m rowH16.N
     exponent a 2 (m+1) b (11+8*b) = J := by
-  simp only [exponent, AbcPolynomialMethod.sqrtLog, ← Nat.log2_eq_log_two]
+  simp only [exponent, countedExponent, AbcPolynomialMethod.sqrtLog, ← Nat.log2_eq_log_two]
   decide +kernel
 
 theorem cost : Fits (budget (3*(rowH16.r-rowH16.deleted)+5) 2 (m+1)

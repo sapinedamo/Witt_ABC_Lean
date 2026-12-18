@@ -14,8 +14,9 @@ from the work of Levent Alpöge, Anonymous and Claude. The readable edition
 is by Andrew V. Sutherland and collaborators, revision
 91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14. Vendor/Project11/LICENSE and
 Vendor/Project11/NOTICE give the upstream license and copyright notices.
-Provenance/Height.json and Provenance/Closure.json identify the proof inputs
-and the translations into the combined applications.
+Provenance/Height.json, Provenance/Closure.json, Provenance/CampanaExtra.json
+and Provenance/Counted.json identify the proof inputs and the translations
+into the combined applications.
 https://github.com/AndrewVSutherland/alpoge-anon-claude/tree/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14
 
 Lean, Mathlib and their dependencies retain their respective licenses and

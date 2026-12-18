@@ -52,16 +52,20 @@ def restore(path, archive, expected):
         transfer(archive, expected, out)
 
 
-def verify(lock, checker):
+def verify(lock, checker, *, proof_extension=None):
     solution = upstream_archive()
-    extension = WORK / "extension.ndjson.zst"
+    extension = proof_extension or WORK / "extension.ndjson.zst"
     local = WORK / "local.ndjson.zst"
     if sha256(CONFIG) != lock["config_sha256"]:
         raise ValueError("Unexpected Nanoda configuration")
-    for path in (solution, extension, local):
-        if sha256(path) != lock["compressed"][path.name]:
-            raise ValueError(f"Compressed SHA-256 mismatch for {path}")
-    transfer(local, lock["local_sha256"])
+    if sha256(solution) != lock["compressed"]["solution.ndjson.zst"]:
+        raise ValueError("Compressed SHA-256 mismatch for the Project 11 export")
+    if sha256(extension) != lock["compressed"]["extension.ndjson.zst"]:
+        raise ValueError("Compressed SHA-256 mismatch for the proof extension")
+    if proof_extension is None:
+        if sha256(local) != lock["compressed"][local.name]:
+            raise ValueError("Compressed SHA-256 mismatch for the local producer input")
+        transfer(local, lock["local_sha256"])
 
     def feed(out):
         combined = hashlib.sha256()

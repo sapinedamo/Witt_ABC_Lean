@@ -1,8 +1,26 @@
 # Witt ABC Lean
 
-This Lean 4 project proves explicit upper bounds for the height of a positive coprime sum and for weak Campana sums with hyperbolic integral thresholds. Version 0.3.1 uses the constructions of Santiago Pineda Montoya and intermediate theorems from Project 11 of Levent Alpöge, Anonymous and Claude. Define $T_0(x)=x$ and $T_{n+1}(x)=2^{T_n(x)}$ over the reals.
+This Lean 4 project proves explicit upper bounds for the height of a positive coprime sum and for weak Campana sums with hyperbolic integral thresholds. The project uses the constructions of Santiago Pineda Montoya and intermediate theorems from Project 11 of Levent Alpöge, Anonymous and Claude. Define $T_0(x)=x$ and $T_{n+1}(x)=2^{T_n(x)}$ over the reals.
 
-## Verified bounds
+## Sharper bounds on main
+
+The following improvements use the same integer hypotheses as the named results below. Here $M$ is the maximum of the three entries and $R=\operatorname{rad}(abc)$. All decimals denote exact rationals.
+
+| Case | Previous bound | New bound | Final declaration under `WittABCIndependent` |
+| --- | --- | --- | --- |
+| Height, positive coprime $a+b=c$, $R^{42}\le c^{41}$ | $c<T_3(525.495)$ | **$c<T_3(525.339)$** | `heightCounted` |
+| Weak Campana $(3,3,4)$ | $M<T_3(53.449)$ | **$M<T_3(51.784)$** | `campana334Merged` |
+| Weak Campana $(2,4,5)$ | $M<T_3(53.754)$ | **$M<T_3(52.017)$** | `campana245Merged` |
+| Weak Campana $(2,3,7)$ | $M<T_3(54.065)$ | **$M<T_3(52.276)$** | `campana237Merged` |
+| Every sorted hyperbolic integral signature | $M<T_3(54.065)$ | **$M<T_3(52.276)$** | `hyperbolicMerged` |
+
+The weak Campana hypotheses require positive pairwise coprime integers with one equal to the sum of the other two. Each prime dividing an entry has at least the indicated multiplicity in that entry. All placements and units are covered. These estimates give finite search bounds. They leave the classification of solutions open.
+
+We count the variables actually introduced by the Project 11 reduction. Height also uses a tighter factorial estimate. For Campana the two direct columns combine into one column of multiplicity two, while the sum keeps its own jet condition. [Proof guide and replay](Reports/Counted.md) · [Checked final declarations](Logs/CountedNanoda.txt) · [Provenance](Provenance/Counted.json)
+
+For six more restrictive signatures the [two-root method](https://github.com/sapinedamo/fermat-powerful-lean/blob/2f34d5917fff29afd71f2371bf80c4d90eca372c/FULL_PAIRS.md) gives single powers of two, including $M<2^{166}$ for $(2,6,6)$ and $M<2^{98}$ for $(2,10,10)$. That proof uses OpenAI's proved cyclic comparison.
+
+## Previously verified bounds through v0.3.1
 
 | Paper | Hypotheses | Conclusion | Checked declaration |
 | --- | --- | --- | --- |
@@ -30,6 +48,7 @@ All rows in this table use the same positive coprime sum $a+b=c$ and the same hy
 | *Height*, reflected form and then smaller weight | 528 and 526.6, respectively | The manuscript derives these thresholds using binary elimination and the original scalar input. [Height, §§3–4 and 9.3](https://hexagonmath.org/2612.03176v1) |
 | *Height*, H16 with all factor coordinates | 525.867 | The full-coordinate derivation in Theorem 9.2 has transfer hypotheses. The numerical bound also follows unconditionally by monotonicity from the next row. |
 | **Height, H16 with factor coordinates removed** | **525.495** | **Unconditional.** The combined proof constructs the H16 forms and supplies the required Project 11 lemmas. [Checked declaration](Logs/HeightNanoda.txt) |
+| **Witt ABC Lean, refined H16** | **525.339** | Count the enlarged carriers in the Project 11 reduction and estimate the factorial by logarithmic increments. [Proof](WittABC/Project11/HeightCounted.lean) · [Kernel check](Logs/CountedNanoda.txt) |
 
 The reduction from 582 to 525.495 is **56.505 in the top argument of the same three-level tower**. The public product estimate at $n=40$ has a different form, $c\le T_3(570)R^{42/41}$. At the boundary $R^{42}=c^{41}$, its radical factor equals $c$. [Height, §9.3](https://hexagonmath.org/2612.03176v1)
 
@@ -47,7 +66,7 @@ Here the same deficit gives a bound written $c<T_4(m)$. The identity $T_4(m)=T_3
 
 The earlier export also proves the height assertions `PairTransfer` and `TheoremA` over their stated deficits. [Transport signatures](Logs/AACNanoda.txt)
 
-### Weak Campana sums
+### Weak Campana sums through v0.3.1
 
 Here $M=\max(a,b,c)$ for a positive pairwise coprime triple with one entry equal to the sum of the others. A signature $(i,j,k)$ requires every prime factor of each entry to occur there with exponent at least $i$, $j$ or $k$, respectively. The signatures therefore specify different classes of triples.
 
@@ -60,7 +79,11 @@ Here $M=\max(a,b,c)$ for a positive pairwise coprime triple with one entry equal
 
 Version 0.3.1 incorporates the Campana proofs from research commit `9fe568e95c9c62a56f6b0c2a4785ea009246d641`. [Proof guide](Reports/CampanaExtra.md)
 
-## Reproduce the proofs
+## Reproduce the current proofs
+
+Use the [current proof guide](Reports/Counted.md) with a checkout of this commit and the pinned upstream proof. The combined proof stream has a separate kernel check. The older release archives below predate these improvements.
+
+## Reproduce the earlier releases
 
 The [release](https://github.com/sapinedamo/Witt_ABC_Lean/releases/tag/v0.3.1) includes source and proof archives. The source archive includes the fixed Lean 4.34.1 toolchain declaration, the Mathlib manifest and the vendored modules. Extract the source ZIP, open the directory containing `lakefile.lean` and run the following commands with Elan and Git installed. Lake fetches the pinned dependencies on the first build.
 
@@ -92,4 +115,4 @@ Each command checks the proof digests and runs Nanoda. The new Campana replay st
 * Santiago Pineda Montoya, *A one-row Witt transfer and height bounds for weak Campana sums of type (3, 3, 4)*, 16 December 2026 manuscript.
 * Santiago Pineda Montoya, *Witt auxiliary forms and jet decoders. Exact computational checks*. This DOI identifies the companion deposit of four manuscripts and their computations. [Zenodo record](https://doi.org/10.5281/zenodo.25311007)
 
-Cite the software version and the paper for the bound you use. The software metadata identifies the author by ORCID. ChatGPT and Codex assisted with the mathematical development, drafting and formalization. [Citation file](CITATION.cff) · [Rights and upstream credits](NOTICE) · [Apache License 2.0](LICENSE)
+For the refinements on main, cite the exact commit together with the original manuscripts. The release citation and ZIP files describe v0.3.1. The software metadata identifies the author by ORCID. ChatGPT and Codex assisted with the mathematical development, drafting and formalization. [Citation file](CITATION.cff) · [Rights and upstream credits](NOTICE) · [Apache License 2.0](LICENSE)

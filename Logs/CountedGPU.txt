@@ -1,0 +1,8 @@
+CUDA NVIDIA GeForce RTX 3050 6GB Laptop GPU CuPy 14.2.0
+Search per row: k=1..10000, epsilon=1..143 thousandths. Exploratory only.
+(3, 3, 4) k=920 W=49.060 columns=3 a=23 bits=(374173,5791) J=4692244529668539 top=52.060
+(2, 4, 5) k=2447 W=81.041 columns=3 a=24 bits=(439438,6514) J=5466005557839101 top=52.280
+(2, 3, 7) k=9102 W=169.023 columns=3 a=25 bits=(526303,7484) J=6490117326692863 top=52.528
+(3, 3, 4) k=920 W=49.060 columns=2 a=19 bits=(309568,5790) J=3876331583899329 top=51.784
+(2, 4, 5) k=2447 W=81.041 columns=2 a=20 bits=(366704,6513) J=4555158725005633 top=52.017
+(2, 3, 7) k=9102 W=169.023 columns=2 a=21 bits=(442652,7483) J=5451898332453561 top=52.276

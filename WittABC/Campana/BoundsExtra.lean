@@ -44,24 +44,26 @@ private theorem base_eval {r : Row} {m x : Fin 3 → ℕ} (p : ℕ) [Fact p.Prim
   change ((↑(coord (m i) (x i) j) : ℤ) : WittVector p (PrimeFieldClosure p)).coeff 0 ^ _ = _
   rw [eq, Int.cast_natCast]
 
-/-- The same prime annihilates both admissible powers, contrary to Lemma 3.2. -/
-theorem log_bound (source : Uniform) {r : Row} {m x : Fin 3 → ℕ}
+/-- A single admissible prime annihilating both powers contradicts Lemma 3.2.
+This obstruction uses neither the budget nor the height estimate. -/
+theorem no_vanishing_family {r : Row} {m x : Fin 3 → ℕ}
     (hm : Signature r m) (hf : ∀ i, Full (m i) (x i))
-    (hs : x 0 + x 1 = x 2) (hab : Nat.Coprime (x 0) (x 1)) :
-    log (x 2) < 2 ^ heightExponent r.dim r.k := by
-  by_contra! bad
-  have hscale : (1:ℝ) ≤ r.scale := by exact_mod_cast r.scale_pos
-  have hJ : (budget r.dim 1 2 r.k : ℝ) ≤ r.scale * log (x 2) :=
-    ((cast_cost r.cost).trans bad).trans (le_mul_of_one_le_left (log_natCast_nonneg _) hscale)
-  obtain ⟨p,hp,havoid,hp',vanish⟩ := (input r m x).prime source hm.card
-    (by cases r <;> simp [Row.dim]) (by cases r <;> simp [Row.dim])
-    (by cases r <;> decide) (by cases r <;> decide) (by decide)
-    (by cases r <;> decide) (by cases r <;> decide) hJ (oneRow hm hf hs hab)
+    (hs : x 0 + x 1 = x 2)
+    (family : ∀ (p : ℕ) [Fact p.Prime], OneRow.RingAt m p → Prop)
+    (member_of : ∀ {p : ℕ} [Fact p.Prime] {T : Polynomial ℤ},
+      (Polynomial.X+1)^p-Polynomial.X^p-1=Polynomial.C (p:ℤ)*T →
+      ∀ {a b d D : ℕ}, Orders r m p a b d D → ∀ e, e = D ∨ e = D+1 →
+      ∀ U V : Polynomial (PrimeFieldClosure p), U.natDegree ≤ e-b → V.natDegree ≤ e-2*p →
+      Polynomial.X^a ∣ U → (Polynomial.X+1)^d ∣ U + T.map (Int.castRingHom _)*V →
+      family p (lifted m p e U V ^ r.t)) :
+    ¬ ∃ (p : ℕ) (_ : Fact p.Prime), ¬ (p:ℤ) ∣ (input r m x).avoid ∧ r.k < p ∧
+      ∀ F, family p F → (input r m x).atPoint 2 p F = 0 := by
+  rintro ⟨p,hp,havoid,hp',vanish⟩
   obtain ⟨T,hT⟩ := exists_integral_carry hp.out
   let c := T.map (Int.castRingHom (PrimeFieldClosure p))
   have hc := carry_derivative (PrimeFieldClosure p) hp.out.pos hT
   obtain ⟨a,b,d,D,hD⟩ := orders hm hp'
-  have member := jetMembership hm hf hs hT hD
+  have member := member_of hT hD
   have ⟨ha,hb,hd,ht,he,_⟩ := hD
   obtain ⟨A,B,hA,hB,hx,hz,hA',hB',hx',hz',hne⟩ := exists_pair (p := p)
     (m := D-b) (n := D-2*p) (by omega) (by omega) (by omega) (by omega) ha hd c hc
@@ -98,21 +100,49 @@ theorem log_bound (source : Uniform) {r : Row} {m x : Fin 3 → ℕ}
   · exact h (kill (D+1) (.inr rfl) _ _ (by omega : (secondConstant p A B).natDegree ≤ D+1-b)
       (by omega : (secondLinear B).natDegree ≤ D+1-2*p) hx' hz')
 
+theorem no_vanishing_prime {r : Row} {m x : Fin 3 → ℕ}
+    (hm : Signature r m) (hf : ∀ i, Full (m i) (x i))
+    (hs : x 0 + x 1 = x 2) :
+    ¬ ∃ (p : ℕ) (_ : Fact p.Prime), ¬ (p:ℤ) ∣ (input r m x).avoid ∧ r.k < p ∧
+      ∀ F ∈ (input r m x).space 2 r.k 1 p, (input r m x).atPoint 2 p F = 0 :=
+  no_vanishing_family hm hf hs (fun p _ F => F ∈ (input r m x).space 2 r.k 1 p)
+    (jetMembership hm hf hs)
+
+theorem log_bound (source : Uniform) {r : Row} {m x : Fin 3 → ℕ}
+    (hm : Signature r m) (hf : ∀ i, Full (m i) (x i))
+    (hs : x 0 + x 1 = x 2) (hab : Nat.Coprime (x 0) (x 1)) :
+    log (x 2) < 2 ^ heightExponent r.dim r.k := by
+  by_contra! bad
+  have hscale : (1:ℝ) ≤ r.scale := by exact_mod_cast r.scale_pos
+  have hJ : (budget r.dim 1 2 r.k : ℝ) ≤ r.scale * log (x 2) :=
+    ((cast_cost r.cost).trans bad).trans (le_mul_of_one_le_left (log_natCast_nonneg _) hscale)
+  exact no_vanishing_prime hm hf hs ((input r m x).prime source hm.card
+    (by cases r <;> simp [Row.dim]) (by cases r <;> simp [Row.dim])
+    (by cases r <;> decide) (by cases r <;> decide) (by decide)
+    (by cases r <;> decide) (by cases r <;> decide) hJ (oneRow hm hf hs hab))
+
 /-- Keep each threshold attached to its integer when choosing the two summands. -/
-theorem placements (source : Uniform) {r : Row} {u v w : ℕ}
+theorem placements_of_log_bound {r : Row} {u v w J : ℕ}
+    (bound : ∀ {m x : Fin 3 → ℕ}, Signature r m → (∀ i, Full (m i) (x i)) →
+      x 0 + x 1 = x 2 → Nat.Coprime (x 0) (x 1) → log (x 2) < 2^J)
     (hw : Signature r ![v,u,w]) (hv : Signature r ![w,u,v]) (hu : Signature r ![w,v,u]) :
-    Cap u v w (heightExponent r.dim r.k) := by
+    Cap u v w J := by
   intro a b c hs ha hb hc
   obtain ⟨hab,hac,hbc,h|h|h⟩ := hs
   · rw [show max (max a b) c = c by omega]
-    apply log_bound source (x := ![b,a,c]) hw _ ((Nat.add_comm b a).trans h) hab.symm
+    apply bound (x := ![b,a,c]) hw _ ((Nat.add_comm b a).trans h) hab.symm
     intro i; fin_cases i <;> assumption
   · rw [show max (max a b) c = b by omega]
-    apply log_bound source (x := ![c,a,b]) hv _ ((Nat.add_comm c a).trans h) hac.symm
+    apply bound (x := ![c,a,b]) hv _ ((Nat.add_comm c a).trans h) hac.symm
     intro i; fin_cases i <;> assumption
   · rw [show max (max a b) c = a by omega]
-    apply log_bound source (x := ![c,b,a]) hu _ ((Nat.add_comm c b).trans h) hbc.symm
+    apply bound (x := ![c,b,a]) hu _ ((Nat.add_comm c b).trans h) hbc.symm
     intro i; fin_cases i <;> assumption
+
+theorem placements (source : Uniform) {r : Row} {u v w : ℕ}
+    (hw : Signature r ![v,u,w]) (hv : Signature r ![w,u,v]) (hu : Signature r ![w,v,u]) :
+    Cap u v w (heightExponent r.dim r.k) :=
+  placements_of_log_bound (log_bound source) hw hv hu
 
 theorem campana245 (source : Uniform) {a b c : ℕ}
     (hs : PrimitiveSum a b c) (ha : Full 2 a) (hb : Full 4 b) (hc : Full 5 c) :

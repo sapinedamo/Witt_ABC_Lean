@@ -1,0 +1,88 @@
+def WittABC.Project11.Counted : Prop :=
+∃ P, Arithmetic.RationalAbc.UniformCriterionBudget P WittABC.Project11.pairBudget ∧ WittABC.Project11.Reduction P
+structure WittABC.Triple : Type
+number of parameters: 0
+fields:
+  WittABC.Triple.a : ℕ
+  WittABC.Triple.b : ℕ
+  WittABC.Triple.c : ℕ
+  WittABC.Triple.a_pos : 0 < self.a
+  WittABC.Triple.b_pos : 0 < self.b
+  WittABC.Triple.coprime : self.a.Coprime self.b
+  WittABC.Triple.sum : self.a + self.b = self.c
+constructor:
+  WittABC.Triple.mk (a b c : ℕ) (a_pos : 0 < a) (b_pos : 0 < b) (coprime : a.Coprime b) (sum : a + b = c) :
+    WittABC.Triple
+def WittABC.Campana.Full : ℕ → ℕ → Prop :=
+fun m x => 0 < x ∧ ∀ (p : ℕ), Nat.Prime p → p ∣ x → p ^ m ∣ x
+def WittABC.Campana.PrimitiveSum : ℕ → ℕ → ℕ → Prop :=
+fun x y z => x.Coprime y ∧ x.Coprime z ∧ y.Coprime z ∧ (x + y = z ∨ x + z = y ∨ y + z = x)
+def WittABC.Campana.Hyperbolic : ℕ → ℕ → ℕ → Prop :=
+fun u v w => 2 ≤ u ∧ u ≤ v ∧ v ≤ w ∧ 1 / ↑u + 1 / ↑v + 1 / ↑w < 1
+WittABC.Excess.H16Bound.heightCounted : WittABC.Project11.Counted →
+  Arithmetic.RationalAbc.PrimePlaceCarrierCondition_3 →
+    Arithmetic.WittCoordinateVanishing.MvPolynomialCertIsHomogeneousData →
+      WittABC.Project11.Graded →
+        WittABC.Project11.Lift →
+          WittABC.Project11.DepDerivative →
+            WittABC.Project11.NonnegativeDegree →
+              WittABC.Project11.JetDerivative →
+                Arithmetic.ChartVanishingPolynomial.PrimeCharPCondition_78 →
+                  ∀ (t : WittABC.Triple), t.rad ^ 42 ≤ t.c ^ 41 → ↑t.c < WittABC.tower 3 525.339
+WittABC.Campana.Merged.campana334Merged : WittABC.Project11.Counted →
+  ∀ {a b c : ℕ},
+    WittABC.Campana.PrimitiveSum a b c →
+      WittABC.Campana.Full 3 a →
+        WittABC.Campana.Full 3 b → WittABC.Campana.Full 4 c → ↑(max (max a b) c) < WittABC.tower 3 51.784
+WittABC.Campana.Merged.campana245Merged : WittABC.Project11.Counted →
+  ∀ {a b c : ℕ},
+    WittABC.Campana.PrimitiveSum a b c →
+      WittABC.Campana.Full 2 a →
+        WittABC.Campana.Full 4 b → WittABC.Campana.Full 5 c → ↑(max (max a b) c) < WittABC.tower 3 52.017
+WittABC.Campana.Merged.campana237Merged : WittABC.Project11.Counted →
+  ∀ {a b c : ℕ},
+    WittABC.Campana.PrimitiveSum a b c →
+      WittABC.Campana.Full 2 a →
+        WittABC.Campana.Full 3 b → WittABC.Campana.Full 7 c → ↑(max (max a b) c) < WittABC.tower 3 52.276
+WittABC.Campana.Merged.hyperbolicMerged : WittABC.Project11.Counted →
+  ∀ {x y z u v w : ℕ},
+    WittABC.Campana.Hyperbolic u v w →
+      WittABC.Campana.PrimitiveSum x y z →
+        WittABC.Campana.Full u x →
+          WittABC.Campana.Full v y → WittABC.Campana.Full w z → ↑(max (max x y) z) < WittABC.tower 3 52.276
+'WittABC.Project11.countedCost' depends on axioms: [propext, Quot.sound]
+'WittABC.Project11.assembleCounted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.countCarriers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.System.primeCounted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.H16.refinedFactorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.H16.refinedBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Project11.H16.refinedRounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Excess.H16Bound.cutoffOfCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Excess.H16Bound.heightCounted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.no_vanishing_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Extra.placements_of_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Refined.groupedCost' depends on axioms: [propext, Quot.sound]
+'WittABC.Campana.Refined.cost334' depends on axioms: [propext, Quot.sound]
+'WittABC.Campana.Refined.cost245' depends on axioms: [propext, Quot.sound]
+'WittABC.Campana.Refined.cost237' depends on axioms: [propext, Quot.sound]
+'WittABC.Campana.Refined.campana334Refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Refined.campana245Refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Refined.campana237Refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Refined.hyperbolicRefined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.directDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.directCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.directHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.directGen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.directMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.cost334' depends on axioms: [propext, Quot.sound]
+'WittABC.Campana.Merged.cost245' depends on axioms: [propext, Quot.sound]
+'WittABC.Campana.Merged.cost237' depends on axioms: [propext, Quot.sound]
+'WittABC.Campana.Merged.campana334Merged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.campana245Merged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.campana237Merged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittABC.Campana.Merged.hyperbolicMerged' depends on axioms: [propext, Classical.choice, Quot.sound]

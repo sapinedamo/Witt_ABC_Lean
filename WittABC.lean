@@ -30,5 +30,7 @@ import WittABC.H16.FormsQuintic
 import WittABC.H16.Polar
 import WittABC.Transport.Asymptotics
 import WittABC.Project11.HeightComparisons
+import WittABC.Project11.HeightCounted
+import WittABC.Campana.Merged
 
 /-! Integrated proof boundary. See Reports/TransportAudit.md for the follow-up. -/

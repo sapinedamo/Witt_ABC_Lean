@@ -17,12 +17,15 @@ os.chdir(root)
 closure = os.getenv('WITT_CLOSURE') == '1'
 height = os.getenv('WITT_HEIGHT') == '1'
 campana_extra = os.getenv('WITT_CAMPANA_EXTRA') == '1'
-if sum((closure, height, campana_extra)) > 1:
+counted = os.getenv('WITT_COUNTED') == '1'
+if sum((closure, height, campana_extra, counted)) > 1:
     raise ValueError("Select one proof export.")
 work=Path('tmp/Height' if height else 'tmp/Closure' if closure else 'tmp/Bounds11')
 if campana_extra:
     work = Path('tmp/CampanaExtra')
-extension_only = height or campana_extra
+if counted:
+    work = Path('tmp/Counted')
+extension_only = height or campana_extra or counted
 work.mkdir(exist_ok=True,parents=True)
 MIT='ec9382a9cadcf0f44730a43495d9750c1b82c78ff462b8922d9fec7925a14b36'
 URL='https://math.mit.edu/~drew/alpoge-anon-claude/exports/11-abc-roth-subspace-class-groups/AbcInequalityRationalsProved.solution.ndjson.zst'
@@ -36,6 +39,14 @@ if height:
 if campana_extra:
     targets = {goal: 'WittABC.Campana.Extra.' + goal
                for goal in ('campana245', 'campana237', 'hyperbolic')}
+if counted:
+    proof = 'ExplicitBounds.IntegerPointReduction.maxInProof_61'
+    targets = {'assembleCounted': 'WittABC.Project11.assembleCounted',
+               'heightCounted': 'WittABC.Excess.H16Bound.heightCounted'}
+    targets.update({goal: 'WittABC.Campana.Refined.' + goal for goal in
+                    ('campana334Refined','campana245Refined','campana237Refined','hyperbolicRefined')})
+    targets.update({goal: 'WittABC.Campana.Merged.' + goal for goal in
+                    ('campana334Merged','campana245Merged','campana237Merged','hyperbolicMerged')})
 def hashfile(p):
     with p.open("rb") as f:
         return hashlib.file_digest(f,"sha256").hexdigest()
@@ -197,8 +208,27 @@ def compose(a,b):
             u=orig(n)
             for x in args:u=app(u,x)
             return u
-        uniform=ap(proof,orig('Arithmetic.AbcPolynomialMethod.primeConditionDepCoeff'),
-                    orig('Arithmetic.E.WidthExponentTheory.arithmeticInProof_60'))
+        ns = 'Arithmetic.AbcPolynomialMethod.'
+        if counted:
+            dep = orig(ns+'primeConditionDepCoeff')
+            width = orig('Arithmetic.E.WidthExponentTheory.arithmeticInProof_60')
+            # Follow the original tower construction to the pair criterion.
+            # Keep the reduction to integer points separate so its carriers
+            # are counted before any enlargement by a common upper bound.
+            lifting = orig(ns+'arithmeticInProof_7')
+            rule = ap(ns+'arithmeticCondition_19',orig(ns+'maxUnfold'),
+                      ap(ns+'arithmeticCondition_10',width))
+            card = ap(ns+'cardLeSelfPow',dep,lifting,rule)
+            family = ap(ns+'constantFamilyComparisonConstant_2',lifting)
+            pairs = ap('ExplicitBounds.AtomDepTheory_2.letILarge',
+                       orig('Arithmetic.WittCoordinateVanishing.arithmeticInProof_46'),family,card)
+            counted_args = [orig('Arithmetic.E.PairwiseIsCoprimeCondition'),pairs,orig(proof)]
+            uniform = const(goals['assembleCounted'][0])
+            for x in counted_args:
+                uniform = app(uniform,x)
+        else:
+            uniform=ap(proof,orig('Arithmetic.AbcPolynomialMethod.primeConditionDepCoeff'),
+                       orig('Arithmetic.E.WidthExponentTheory.arithmeticInProof_60'))
         if campana_extra:
             args = {goal: [uniform] for goal in targets}
         else:
@@ -217,6 +247,10 @@ def compose(a,b):
                 args={'campanaClosed':[uniform]}
             if height:
                 args={'heightClosed':args['height525495']}
+            if counted:
+                hargs = args['height525495']
+                args = {goal: [uniform] for goal in targets}
+                args.update(assembleCounted=counted_args, heightCounted=hargs)
         names+=1
         emit(out,{'in':names,'str':dict(pre=0,str='WittABCIndependent')})
         parent=names
